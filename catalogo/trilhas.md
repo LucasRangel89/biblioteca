@@ -12,7 +12,9 @@ As trilhas 1 a 20 vieram da "versão 3" do catálogo e ficam como chegaram. As t
 a partir do acervo. As trilhas 37 em diante acrescentam os roteiros e alternativas aprovados; há listas curtas e livres,
 e as trilhas 62 e 63 oferecem versões baseadas no acervo sem alterar as trilhas 18 e 15. Em 20/12/2026,
 os livros novos do PC foram encaixados (36, 35, 47 e as novas 69–73), os pares 62/18 e 63/15 foram
-desduplicados, o trio 53/64/65 foi diferenciado e a 54 assumiu-se como lista de autor.
+desduplicados, o trio 53/64/65 foi diferenciado e a 54 assumiu-se como lista de autor. Ainda em 20/12/2026,
+as HQs ganharam trilhas próprias (72–79), a 66 do Batman e a 61 foram reformuladas e entraram as híbridas
+80–82; no painel, cada trilha é sinalizada como de livros, de HQs ou híbrida, com filtro por tipo.
 
 ## 1. Antes da Palavra: neandertais, origens e o que nos fez humanos
 
@@ -986,20 +988,21 @@ Uma seleção de autoconhecimento que termina em reflexão sobre solidão e escu
 8. Solidão | Anthony Storr
 9. O Palhaço e o Psicanalista | Christian Dunker e Cláudio Thebas
 
-## 61. A mesma história em dois formatos
+## 61. Distopia em dois formatos
 
 `#trilha-do-texto-aos-quadrinhos`
 
-Leia cada original junto da adaptação e compare o que muda em ponto de vista, ritmo e imagem.
+Distopias em pares de prosa e quadrinhos — 1984, O Conto da Aia e A estrada lado a lado com as adaptações — e dois fechos que dispensam par: V de Vingança, que nasceu desenhado, e Ensaio sobre a cegueira, que resiste a qualquer imagem. Compare o que muda em ponto de vista, ritmo e imagem quando a mesma história troca de formato.
 
 1. 1984 | George Orwell
 2. 1984 (em quadrinhos) | George Orwell e Fido Nesti
-3. A Revolução dos Bichos | George Orwell
-4. A Revolução dos Bichos (em quadrinhos) | George Orwell, Lillo Parra e Chairim Arrais
-5. Androides Sonham com Ovelhas Elétricas? | Philip K. Dick
-6. Androides Sonham com Ovelhas Elétricas? (em quadrinhos) | Philip K. Dick e Tony Parker
-7. O Conto da Aia | Margaret Atwood
-8. O Conto da Aia (em quadrinhos) | Margaret Atwood e Renée Nault
+3. O Conto da Aia | Margaret Atwood
+4. O Conto da Aia (em quadrinhos) | Margaret Atwood e Renée Nault
+5. A estrada | Cormac McCarthy
+6. A Estrada (HQ) | Manu Larcenet
+7. Fahrenheit 451 | Ray Bradbury
+8. V de Vingança | Alan Moore e David Lloyd
+9. Ensaio sobre a cegueira | José Saramago
 
 ## 62. Sentido e Como Viver
 
@@ -1051,18 +1054,21 @@ Ficção científica, fantasia e escrita com Le Guin. Terramar é uma série: co
 6. Os Despossuídos | Ursula K. Le Guin
 7. Sem Tempo a Perder | Ursula K. Le Guin
 
-## 66. Batman: leituras independentes
+## 66. Batman: o cavaleiro em crise
 
 `#trilha-batman-leituras`
 
-Uma seleção de diferentes versões do personagem; não pressupõe cronologia única. Algumas histórias fazem parte de continuidades ou sequências que podem exigir leituras anteriores.
+Do detetive ao mito quebrado: uma trilha com arco pelos títulos nomeados do acervo, do Charada de Ano Um ao Cavaleiro das Trevas de Frank Miller, passando pelas versões alternativas dos anos 89 e pelo Batman Absoluto. A pasta Batman do acervo fica como leitura de fundo, fora da ordem; não pressupõe cronologia única.
 
-1. Batman Absoluto | Scott Snyder e Nick Dragotta
-2. Batman: Padrões Sombrios | Dan Watters e Hayden Sherman
-3. O Túmulo do Batman | Warren Ellis e Bryan Hitch
-4. Batman: O Último Cavaleiro da Terra | Scott Snyder e Greg Capullo
-5. Batman '89 | Sam Hamm e Joe Quinones
-6. Batman '89: Ecos | Sam Hamm e Joe Quinones
+1. Charada: Ano Um | Paul Dano e Stevan Subic
+2. Grandes Astros: Batman | Scott Snyder e John Romita Jr.
+3. Batman: Padrões Sombrios | Dan Watters e Hayden Sherman
+4. O Túmulo do Batman | Warren Ellis e Bryan Hitch
+5. Batman Absoluto | Scott Snyder e Nick Dragotta
+6. Batman '89 | Sam Hamm e Joe Quinones
+7. Batman '89: Ecos | Sam Hamm e Joe Quinones
+8. Batman: O Último Cavaleiro da Terra | Scott Snyder e Greg Capullo
+9. Batman: O Cavaleiro das Trevas III – A Raça Superior | Frank Miller, Brian Azzarello e Andy Kubert
 
 ## 67. Existencialismo e Liberdade: condenados a ser livres
 
@@ -1135,3 +1141,164 @@ A maior pasta do acervo além do Batman: os clássicos adultos de Alan Moore e N
 6. Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque
 7. Os Invisíveis | Grant Morrison
 8. Hellboy | Mike Mignola
+
+## 72. Terror sobrenatural: o oculto tem endereço
+
+`#trilha-terror-sobrenatural`
+
+O horror de série longa do acervo, quase inteiro: investigadores do sobrenatural, do folclore americano ao apocalipse. Hellboy e o B.P.D.P. abrem, Monstro do Pântano e Hellblazer aprofundam, e Preacher fecha no excesso.
+
+1. Hellboy | Mike Mignola
+2. B.P.D.P.: O Diabo que Você Conhece | Mike Mignola, Scott Allie e Laurence Campbell
+3. Monstro do Pântano | Vários autores
+4. Hellblazer | Vários autores
+5. Condado Maldito | Cullen Bunn e Tyler Crook
+6. Infiel | Pornsak Pichetshote e Aaron Campbell
+7. Black Hole | Charles Burns
+8. Preacher | Garth Ennis e Steve Dillon
+
+## 73. Lovecraft em quadrinhos
+
+`#trilha-lovecraft-quadrinhos`
+
+O núcleo lovecraftiano desenhado do acervo, das adaptações brasileiras ao Alan Moore de O Pátio, com a biografia desenhada como fecho.
+
+1. Ar Frio (em quadrinhos) | Romeu Martins, Val Oliveira e Sandro Zambi
+2. Nas Montanhas da Loucura (em quadrinhos) | H.P. Lovecraft
+3. Trilogia Lovecraft | (autor não informado)
+4. O Pátio | Alan Moore e Jacen Burrows
+5. Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque
+6. Lovecraft | Hans Rodionoff, Keith Giffen e Enrique Breccia
+
+## 74. Ficção científica desenhada: futuros em disputa
+
+`#trilha-fc-desenhada`
+
+Do clássico europeu ao mangá e à ficção científica chinesa contemporânea: o acervo cobre sessenta anos do gênero em quadrinhos, de Jack Kirby a Liu Cixin.
+
+1. 2001: Uma Odisseia no Espaço (em quadrinhos) | Jack Kirby
+2. O Incal Negro (O Incal, vol. 1) | Alejandro Jodorowsky e Moebius
+3. Depois do Incal | Alejandro Jodorowsky e Moebius
+4. Akira | Katsuhiro Otomo
+5. Androides Sonham com Ovelhas Elétricas? (em quadrinhos) | Philip K. Dick e Tony Parker
+6. Castelo de Areia | Pierre Oscar Lévy e Frederik Peeters
+7. Celestia | Manuele Fior
+8. Astronauta: Assimetria (Graphic MSP) | Danilo Beyruth
+9. Astronauta: Entropia (Graphic MSP) | Danilo Beyruth
+10. Os Futuros de Liu Cixin | Liu Cixin e outros
+
+## 75. Distopia e poder em quadrinhos
+
+`#trilha-distopia-quadrinhos`
+
+O poder desenhado: das fábulas de Orwell ao jornalismo gonzo de Transmetropolitan, fechando com a estrada de Larcenet, onde o poder já acabou e sobrou o pai e o filho.
+
+1. A Revolução dos Bichos (em quadrinhos) | George Orwell, Lillo Parra e Chairim Arrais
+2. 1984 (em quadrinhos) | George Orwell e Fido Nesti
+3. V de Vingança | Alan Moore e David Lloyd
+4. O Conto da Aia (em quadrinhos) | Margaret Atwood e Renée Nault
+5. Ex Machina | Brian K. Vaughan e Tony Harris
+6. Transmetropolitan | Warren Ellis e Darick Robertson
+7. Império Secreto | Nick Spencer e outros
+8. A Estrada (HQ) | Manu Larcenet
+
+## 76. Brasil em quadrinhos
+
+`#trilha-brasil-quadrinhos`
+
+Uma trilha forte sem sair do país: da formação histórica de Casa-Grande & Senzala ao sertão de Gatilho, das Graphic MSP ao realismo de Marcello Quintanilha, fechando com Daytripper.
+
+1. Casa-Grande & Senzala em Quadrinhos | Gilberto Freyre
+2. Trilogia Gatilho | Carlos Estefan e Pedro Mauro
+3. Papa-Capim: Noite Branca (Graphic MSP) | Marcela Godoy e Renato Guedes
+4. Penadinho: Vida (Graphic MSP) | Paulo Crumbim e Cristina Eiko
+5. Louco: Fuga (Graphic MSP) | Rogério Coelho
+6. Ogiva | Bruno Zago e Guilherme Petreca
+7. Luzes de Niterói | Marcello Quintanilha
+8. Talco de Vidro | Marcello Quintanilha
+9. Tungstênio | Marcello Quintanilha
+10. Daytripper | Fábio Moon e Gabriel Bá
+
+## 77. Memória, guerra e testemunho
+
+`#trilha-memoria-guerra-testemunho`
+
+Quadrinhos de testemunho: o Holocausto de Maus, a Palestina de Sacco, as mulheres de conforto de A Espera e as memórias íntimas de Pílulas Azuis e Meu Amigo Dahmer.
+
+1. Maus | Art Spiegelman
+2. Palestina | Joe Sacco
+3. A Espera | Keum Suk Gendry-Kim
+4. A Chegada | Shaun Tan
+5. Pílulas Azuis | Frederik Peeters
+6. Meu Amigo Dahmer | Derf Backderf
+7. O Relatório de Brodeck | Manu Larcenet
+
+## 78. Mangá: o Japão em espelho
+
+`#trilha-manga-japao-espelho`
+
+Do Japão feudal de Lobo Solitário e Miyamoto Musashi à Neo-Tóquio de Akira e ao suspense de 20th Century Boys: o país se olhando em dois tempos.
+
+1. Lobo Solitário | Kazuo Koike e Goseki Kojima
+2. Miyamoto Musashi | Shotaro Ishinomori
+3. O Último Voo das Borboletas | Kan Takahama
+4. Akira | Katsuhiro Otomo
+5. 20th Century Boys | Naoki Urasawa
+
+## 79. Fantasia fora do mapa
+
+`#trilha-fantasia-fora-do-mapa`
+
+Fantasia desenhada longe do cânone: o mito nórdico de Siegfried, o Conan de Howard, os mundos de Elfos e Anões, o pós-apocalipse mágico de Coda e as fábulas exiladas de Bill Willingham.
+
+1. Siegfried | Alex Alice
+2. Conan: A Torre do Elefante | Robert E. Howard
+3. Rei Conan: Lobos Além da Fronteira | Timothy Truman e Tomás Giorello
+4. Elfos | Vários autores
+5. Anões | Nicolas Jarry e outros
+6. Coda | Simon Spurrier e Matías Bergara
+7. Lugar Nenhum (em quadrinhos) | Neil Gaiman, Mike Carey e Glenn Fabry
+8. Deuses Americanos (em quadrinhos) | Neil Gaiman, P. Craig Russell e Scott Hampton
+9. Fábulas | Bill Willingham e Mark Buckingham
+
+## 80. Horror cósmico: Lovecraft em prosa e desenho
+
+`#trilha-horror-cosmico`
+
+Lovecraft nos dois formatos: a prosa abre, o desenho responde, e Alan Moore e Neil Gaiman mostram o que o horror cósmico vira um século depois. A biografia desenhada fecha a conversa.
+
+1. O Chamado de Cthulhu | H.P. Lovecraft
+2. Ar Frio (em quadrinhos) | Romeu Martins, Val Oliveira e Sandro Zambi
+3. Antologia H.P. Lovecraft | H.P. Lovecraft
+4. Nas Montanhas da Loucura (em quadrinhos) | H.P. Lovecraft
+5. O Pátio | Alan Moore e Jacen Burrows
+6. Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque
+7. Lovecraft | Hans Rodionoff, Keith Giffen e Enrique Breccia
+
+## 81. História e memória: o passado em dois formatos
+
+`#trilha-historia-memoria-formatos`
+
+O passado contado em prosa e em desenho: Harari e Freyre com suas adaptações lado a lado, e o testemunho desenhado de Spiegelman, Sacco e Keum Suk Gendry-Kim.
+
+1. Sapiens: Uma Breve História da Humanidade | Yuval Noah Harari
+2. Sapiens (em quadrinhos) | Yuval Noah Harari, David Vandermeulen e Daniel Casanave
+3. Casa-Grande & Senzala | Gilberto Freyre
+4. Casa-Grande & Senzala em Quadrinhos | Gilberto Freyre
+5. Maus | Art Spiegelman
+6. Palestina | Joe Sacco
+7. A Espera | Keum Suk Gendry-Kim
+
+## 82. Ficção científica: a conversa entre prosa e desenho
+
+`#trilha-fc-prosa-desenho`
+
+A ficção científica atravessando formatos: Lem, Gibson e Dick em prosa, Dick de novo desenhado, e os futuros de Otomo e Liu Cixin antes do fecho com Duna.
+
+1. Solaris | Stanisław Lem
+2. Neuromancer | William Gibson
+3. Androides Sonham com Ovelhas Elétricas? | Philip K. Dick
+4. Androides Sonham com Ovelhas Elétricas? (em quadrinhos) | Philip K. Dick e Tony Parker
+5. Akira | Katsuhiro Otomo
+6. Os Futuros de Liu Cixin | Liu Cixin e outros
+7. Duna | Frank Herbert

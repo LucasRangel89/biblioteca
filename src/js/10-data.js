@@ -94,7 +94,8 @@ const camadaDe = t => CAMADAS.find(c => t.startsWith(c.p + '-') && c.v[t.slice(c
 const ehCamada = t => !!camadaDe(t) || t.startsWith('trilha-');
 /* Trilhas de leitura (catalogo/trilhas.md): roteiros com os livros em ordem. Quem diz que um livro está na trilha é o
    marcador dele (#trilha-…); a lista da trilha diz a ordem. linhas = chaves das linhas do catálogo (ver chaveCat). */
-const TRILHAS = TRILHAS_DADOS.map(([tag, nome, desc, linhas], i) => ({ n: i + 1, tag, nome, curto: nome.split(':')[0].trim(), desc, linhas: linhas.map(j => norm(CATALOGO[j][0]) + '|' + norm(CATALOGO[j][1])) }));
+const ROTULO_TRILHA_TIPO = { livros: 'Livros', hqs: 'HQs', hibrida: 'Híbrida' };   // tipo derivado dos itens #HQ (ver ler_trilhas, em tools/build_catalog.py)
+const TRILHAS = TRILHAS_DADOS.map(([tag, nome, desc, linhas, tipo], i) => ({ n: i + 1, tag, nome, curto: nome.split(':')[0].trim(), desc, tipo: tipo || 'livros', linhas: linhas.map(j => norm(CATALOGO[j][0]) + '|' + norm(CATALOGO[j][1])) }));
 for (const t of TRILHAS) { ROTULO_TAG[t.tag] = 'trilha: ' + t.curto; ROTULO_CURTO[t.tag] = t.curto; DICA_TAG[t.tag] = t.nome; }
 GRUPOS_TAG.push(['Trilhas de leitura', TRILHAS.map(t => t.tag)], ['Pendências', ['verificar', 'sem-pt']], ['Suas marcas', ['analise']]);
 const TAG_ANALISE = 'analise';                      // "possui análise": posto no painel, na ficha do livro

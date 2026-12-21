@@ -169,7 +169,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Ismael | Daniel Quinn | #F #filosofia #ecologia #d2 #e2 #top #rel-imortais #q-o-que-e-humano #q-natureza-e-civilizacao #clima-subversivo #papel-ponte #tenho-digital #trilha-origens |
 | Neandertal: À Procura de Genomas Perdidos | Svante Pääbo | #NF #ciencia #neandertal #biologia #pre-historia #d2 #e2 #rel-imortais #q-o-que-e-humano #trilha-origens |
 | Kindred: Neanderthal Life, Love, Death and Art | Rebecca Wragg Sykes | #NF #neandertal #ciencia #sem-pt #pre-historia #d2 #e2 #rel-imortais #q-o-que-e-humano #trilha-origens |
-| Sapiens: Uma Breve História da Humanidade | Yuval Noah Harari | #NF #historia #antropologia #d1 #e2 #rel-imortais #tenho-digital #q-o-que-e-humano #q-natureza-e-civilizacao #papel-porta-de-entrada #papel-contraponto #trilha-portas-de-entrada |
+| Sapiens: Uma Breve História da Humanidade | Yuval Noah Harari | #NF #historia #antropologia #d1 #e2 #rel-imortais #tenho-digital #q-o-que-e-humano #q-natureza-e-civilizacao #papel-porta-de-entrada #papel-contraponto #trilha-historia-memoria-formatos #trilha-portas-de-entrada |
 | Armas, Germes e Aço | Jared Diamond | #NF #historia #antropologia #d2 #e3 #q-natureza-e-civilizacao #trilha-geopolitica #trilha-origens |
 | Círculo dos Dias | Ken Follett | #F #pre-historia #romance-historico #d1 #e2 #rel-cornwell #clima-aventura #ponte-historia-e-ficcao |
 
@@ -183,17 +183,17 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | O Fim da Infância | Arthur C. Clarke | #F #ficcao-cientifica #classico #d2 #e2 #rel-asimov-clarke #tenho-digital #cenario-espaco-profundo #trilha-ficcao-cientifica-classica |
 | Eu, Robô | Isaac Asimov | #F #ficcao-cientifica #ia #classico #contos #d1 #e2 #rel-asimov-clarke #tenho-digital #papel-porta-de-entrada #ponte-ia-e-humanidade #trilha-ficcao-cientifica-classica #trilha-maquinas-que-pensam |
 | Crônicas Marcianas | Ray Bradbury | #F #ficcao-cientifica #classico #contos #d1 #e2 |
-| Fahrenheit 451 | Ray Bradbury | #F #distopia #classico #d1 #e1 #tenho-digital #q-liberdade-e-obediencia #papel-leitura-relampago #trilha-distopias #trilha-relampago |
+| Fahrenheit 451 | Ray Bradbury | #F #distopia #classico #d1 #e1 #tenho-digital #q-liberdade-e-obediencia #papel-leitura-relampago #trilha-distopias #trilha-do-texto-aos-quadrinhos #trilha-relampago |
 | Um Estranho numa Terra Estranha | Robert A. Heinlein | #F #ficcao-cientifica #classico #d2 #e3 #tenho-digital #trilha-ficcao-cientifica-de-gente |
 | Nós | Ievguêni Zamiátin | #F #distopia #classico #d2 #e1 #tenho-digital #q-liberdade-e-obediencia #cenario-russia #trilha-distopias |
 | Piquenique na Estrada | Irmãos Strugatski | #F #ficcao-cientifica #classico #d2 #e1 #q-alteridade-e-contato |
-| Duna | Frank Herbert | #F #ficcao-cientifica #politica #classico #d2 #e3 #top #tenho-digital #clima-aventura #cenario-espaco-profundo #trilha-ficcao-cientifica-classica |
-| Neuromancer | William Gibson | #F #ficcao-cientifica #ia #d2 #e2 #tenho-digital #ponte-ia-e-humanidade #cenario-futuro-proximo #trilha-ficcao-cientifica-classica |
+| Duna | Frank Herbert | #F #ficcao-cientifica #politica #classico #d2 #e3 #top #tenho-digital #clima-aventura #cenario-espaco-profundo #trilha-fc-prosa-desenho #trilha-ficcao-cientifica-classica |
+| Neuromancer | William Gibson | #F #ficcao-cientifica #ia #d2 #e2 #tenho-digital #ponte-ia-e-humanidade #cenario-futuro-proximo #trilha-fc-prosa-desenho #trilha-ficcao-cientifica-classica |
 | Hyperion | Dan Simmons | #F #ficcao-cientifica #d2 #e3 #tenho-digital #clima-aventura #cenario-espaco-profundo #trilha-ficcao-cientifica-de-gente |
 | O Problema dos Três Corpos | Cixin Liu | #F #ficcao-cientifica #asia #d2 #e2 #tenho-digital #clima-cerebral #cenario-espaco-profundo #trilha-ficcao-cientifica-classica #trilha-leste-asiatico |
-| Androides Sonham com Ovelhas Elétricas? | Philip K. Dick | #F #ficcao-cientifica #consciencia #classico #d1 #e1 #tenho-digital #q-o-que-e-humano #ponte-ia-e-humanidade #cenario-futuro-proximo #trilha-do-texto-aos-quadrinhos #trilha-ficcao-cientifica-de-gente |
+| Androides Sonham com Ovelhas Elétricas? | Philip K. Dick | #F #ficcao-cientifica #consciencia #classico #d1 #e1 #tenho-digital #q-o-que-e-humano #ponte-ia-e-humanidade #cenario-futuro-proximo #trilha-fc-prosa-desenho #trilha-ficcao-cientifica-de-gente |
 | O Homem do Castelo Alto | Philip K. Dick | #F #historia-alternativa #classico #d2 #e2 #q-realidade-e-percepcao |
-| Solaris | Stanisław Lem | #F #ficcao-cientifica #consciencia #filosofia #classico #d2 #e2 #top #rel-imortais #tenho-digital #q-o-que-e-humano #q-realidade-e-percepcao #q-alteridade-e-contato #clima-onirico #papel-ponte #ponte-literatura-e-neurociencia #ponte-ficcao-e-filosofia #cenario-espaco-profundo #trilha-alteridade #trilha-ficcao-cientifica-classica #trilha-mente-e-cerebro |
+| Solaris | Stanisław Lem | #F #ficcao-cientifica #consciencia #filosofia #classico #d2 #e2 #top #rel-imortais #tenho-digital #q-o-que-e-humano #q-realidade-e-percepcao #q-alteridade-e-contato #clima-onirico #papel-ponte #ponte-literatura-e-neurociencia #ponte-ficcao-e-filosofia #cenario-espaco-profundo #trilha-alteridade #trilha-fc-prosa-desenho #trilha-ficcao-cientifica-classica #trilha-mente-e-cerebro |
 | A Mão Esquerda da Escuridão | Ursula K. Le Guin | #F #ficcao-cientifica #genero #antropologia #classico #d2 #e2 #rel-imortais #tenho-digital #q-alteridade-e-contato #trilha-alteridade #trilha-le-guin-mundos-e-ideias |
 | Os Despossuídos | Ursula K. Le Guin | #F #ficcao-cientifica #politica #utopia #classico #d2 #e2 #rel-imortais #tenho-digital #q-alteridade-e-contato #ponte-ficcao-e-filosofia #cenario-espaco-profundo #trilha-ficcao-cientifica-de-gente #trilha-le-guin-mundos-e-ideias |
 | Floresta é o Nome do Mundo | Ursula K. Le Guin | #F #ficcao-cientifica #colonialismo #ecologia #classico #d1 #e1 #rel-imortais #tenho-digital #q-alteridade-e-contato #q-natureza-e-civilizacao #ponte-ecologia-e-colonialismo #trilha-alteridade #trilha-le-guin-mundos-e-ideias |
@@ -219,9 +219,9 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Klara e o Sol | Kazuo Ishiguro | #F #ia #contemporaneo #d1 #e2 #q-o-que-e-humano #clima-melancolico #ponte-literatura-e-neurociencia #ponte-ia-e-humanidade #cenario-futuro-proximo #tenho-digital #trilha-maquinas-que-pensam |
 | Não Me Abandone Jamais | Kazuo Ishiguro | #F #ficcao-cientifica #etica #contemporaneo #d1 #e2 #top #tenho-digital #q-o-que-e-humano #clima-melancolico #ponte-ia-e-humanidade #cenario-futuro-proximo #trilha-ficcao-cientifica-de-gente |
 | Frankenstein | Mary Shelley | #F #gotico #ficcao-cientifica #classico #d2 #e2 #q-o-que-e-humano #papel-ponte #ponte-ciencia-e-fe |
-| A Estrada | Cormac McCarthy | #F #distopia #contemporaneo #d1 #e1 #top #rel-imortais #q-natureza-e-civilizacao #clima-melancolico #clima-emocionante #papel-porta-de-entrada #papel-leitura-relampago #cenario-futuro-proximo #tenho-digital #trilha-relampago |
+| A Estrada | Cormac McCarthy | #F #distopia #contemporaneo #d1 #e1 #top #rel-imortais #q-natureza-e-civilizacao #clima-melancolico #clima-emocionante #papel-porta-de-entrada #papel-leitura-relampago #cenario-futuro-proximo #tenho-digital #trilha-do-texto-aos-quadrinhos #trilha-relampago |
 | Admirável Mundo Novo | Aldous Huxley | #F #distopia #classico #d2 #e2 #tenho-digital #q-liberdade-e-obediencia #trilha-distopias |
-| A Revolução dos Bichos | George Orwell | #F #distopia #politica #classico #d1 #e1 #tenho-digital #q-liberdade-e-obediencia #clima-subversivo #papel-leitura-relampago #trilha-distopias #trilha-do-texto-aos-quadrinhos |
+| A Revolução dos Bichos | George Orwell | #F #distopia #politica #classico #d1 #e1 #tenho-digital #q-liberdade-e-obediencia #clima-subversivo #papel-leitura-relampago #trilha-distopias |
 | O Conto da Aia | Margaret Atwood | #F #distopia #genero #autoritarismo #d1 #e2 #tenho-digital #q-liberdade-e-obediencia #clima-subversivo #ponte-corpo-e-poder #cenario-futuro-proximo #trilha-corpo-genero-poder #trilha-distopias #trilha-do-texto-aos-quadrinhos |
 | Os Cães da Peste | Richard Adams | #F #etica #d2 #e2 #q-o-que-e-humano |
 | The Mandibles | Lionel Shriver | #F #distopia #economia #sem-pt #d2 #e3 #cenario-futuro-proximo |
@@ -273,7 +273,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Sidarta | Hermann Hesse | #F #espiritualidade #classico #d1 #e1 #q-sentido-e-como-viver #clima-contemplativo #papel-leitura-relampago #tenho-digital #trilha-relampago |
 | O Lobo da Estepe | Hermann Hesse | #F #existencialismo #psicologia #classico #d2 #e2 #q-identidade-e-eu |
 | A Insustentável Leveza do Ser | Milan Kundera | #F #existencialismo #d2 #e2 #tenho-digital #q-sentido-e-como-viver #trilha-sentido-e-como-viver |
-| Ensaio sobre a Cegueira | José Saramago | #F #distopia #etica #d2 #e2 #top #q-liberdade-e-obediencia #clima-claustrofobico #ponte-literatura-e-neurociencia #tenho-digital #trilha-distopias |
+| Ensaio sobre a Cegueira | José Saramago | #F #distopia #etica #d2 #e2 #top #q-liberdade-e-obediencia #clima-claustrofobico #ponte-literatura-e-neurociencia #tenho-digital #trilha-distopias #trilha-do-texto-aos-quadrinhos |
 | O Homem Duplicado | José Saramago | #F #identidade #d1 #e2 #q-identidade-e-eu |
 | O Perfume | Patrick Süskind | #F #romance-historico #d1 #e2 |
 | Lolita | Vladimir Nabokov | #F #classico #d2 #e2 #clima-cru-e-chocante #clima-subversivo |
@@ -369,7 +369,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Desonra | J.M. Coetzee | #F #africa #d2 #e1 #q-culpa-e-justica #clima-cru-e-chocante |
 | Homem Invisível | Ralph Ellison | #F #raca #classico #d2 #e3 #q-identidade-e-eu |
 | O Vendido | Paul Beatty | #F #raca #humor #d3 #e2 #clima-subversivo #clima-comico |
-| Maus | Art Spiegelman | #HQ #guerra #testemunho #d1 #e2 #tenho-digital #papel-leitura-relampago #cenario-guerra-mundial #trilha-quadrinhos-para-gente-grande |
+| Maus | Art Spiegelman | #HQ #guerra #testemunho #d1 #e2 #tenho-digital #papel-leitura-relampago #cenario-guerra-mundial #trilha-historia-memoria-formatos #trilha-memoria-guerra-testemunho #trilha-quadrinhos-para-gente-grande |
 | A Cidade das Damas | Christine de Pizan | #F #genero #medieval #classico #d2 #e2 #clima-subversivo #ponte-corpo-e-poder #trilha-corpo-genero-poder |
 | Os Anéis de Saturno | W.G. Sebald | #F #memoria #historia #d3 #e2 #q-memoria-e-esquecimento #clima-melancolico |
 | Um Equilíbrio Delicado | Rohinton Mistry | #F #asia #autoritarismo #d2 #e3 |
@@ -466,7 +466,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | A Terra da Noite | William Hope Hodgson | #F #horror #ficcao-cientifica #classico #d3 #e3 #rel-widows-bay #papel-desafio |
 | Nas Montanhas da Loucura | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #top #tenho-fisico #rel-widows-bay |
 | A Sombra sobre Innsmouth | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #top #tenho-fisico #rel-widows-bay #clima-claustrofobico #papel-porta-de-entrada #cenario-nova-inglaterra #cenario-cidade-pequena #trilha-lovecraft-widows-bay |
-| O Chamado de Cthulhu | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #top #tenho-fisico #rel-widows-bay #tenho-digital |
+| O Chamado de Cthulhu | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #top #tenho-fisico #rel-widows-bay #tenho-digital #trilha-horror-cosmico |
 | O Horror de Dunwich | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #rel-widows-bay #cenario-nova-inglaterra #cenario-cidade-pequena #trilha-lovecraft-widows-bay |
 | O Caso de Charles Dexter Ward | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #rel-widows-bay #tenho-digital #cenario-nova-inglaterra |
 | Um Sussurro nas Trevas | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #rel-widows-bay #cenario-nova-inglaterra |
@@ -704,7 +704,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Longa Caminhada até a Liberdade | Nelson Mandela | #NF #biografia #africa #politica #d1 #e3 |
 | O Estupro de Nanquim | Iris Chang | #NF #guerra #historia #asia #d2 #e2 #clima-cru-e-chocante #cenario-guerra-mundial |
 | A Sangue Frio | Truman Capote | #NF #testemunho #misterio #classico #d1 #e2 #q-culpa-e-justica #clima-cru-e-chocante |
-| Casa-Grande & Senzala | Gilberto Freyre | #NF #BR #historia #sociologia #classico #d3 #e3 #tenho-digital #papel-contraponto #trilha-brasil-profundo |
+| Casa-Grande & Senzala | Gilberto Freyre | #NF #BR #historia #sociologia #classico #d3 #e3 #tenho-digital #papel-contraponto #trilha-brasil-profundo #trilha-historia-memoria-formatos |
 | Raízes do Brasil | Sérgio Buarque de Holanda | #NF #BR #historia #sociologia #classico #d2 #e2 #tenho-digital #trilha-brasil-profundo |
 | Formação do Brasil Contemporâneo | Caio Prado Júnior | #NF #BR #historia #economia #classico #d3 #e2 #tenho-digital #trilha-brasil-profundo |
 | O Povo Brasileiro | Darcy Ribeiro | #NF #BR #antropologia #historia #d2 #e3 #tenho-digital #papel-porta-de-entrada #trilha-brasil-profundo |
@@ -882,11 +882,11 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Título | Autor | Tags |
 |---|---|---|
 | 18 Dias | Grant Morrison | #HQ #fantasia #mitologia #d2 #e1 #tenho-digital |
-| 1984 (em quadrinhos) | George Orwell e Fido Nesti | #HQ #distopia #adaptacao #politica #classico #d1 #e2 #tenho-digital #trilha-do-texto-aos-quadrinhos |
+| 1984 (em quadrinhos) | George Orwell e Fido Nesti | #HQ #distopia #adaptacao #politica #classico #d1 #e2 #tenho-digital #trilha-distopia-quadrinhos #trilha-do-texto-aos-quadrinhos |
 | 20 Mil Léguas Submarinas: Edição Comentada e Ilustrada | Júlio Verne | #F #ficcao-cientifica #aventura #classico #d1 #e2 #tenho-digital |
-| 2001: Uma Odisseia no Espaço (em quadrinhos) | Jack Kirby | #HQ #ficcao-cientifica #adaptacao #d1 #e2 #tenho-digital |
+| 2001: Uma Odisseia no Espaço (em quadrinhos) | Jack Kirby | #HQ #ficcao-cientifica #adaptacao #d1 #e2 #tenho-digital #trilha-fc-desenhada |
 | 2001 Uma odisseia no espaço (Odisseia no espaço, 1) | Clarke Arthur C., Fernandes Fábio | #F #ficcao-cientifica #tenho-digital |
-| 20th Century Boys | Naoki Urasawa | #HQ #manga #ficcao-cientifica #misterio #asia #d1 #e3 #tenho-digital |
+| 20th Century Boys | Naoki Urasawa | #HQ #manga #ficcao-cientifica #misterio #asia #d1 #e3 #tenho-digital #trilha-manga-japao-espelho |
 | A Cidade do Sol | Tommaso Campanella | #F #utopia #filosofia #classico #d2 #e1 #tenho-digital |
 | A Cidade Inteira Dorme | Ray Bradbury | #F #contos #ficcao-cientifica #horror #d1 #e1 #tenho-digital |
 | A Cidade Perdida de Marte | Ray Bradbury | #F #ficcao-cientifica #contos #d1 #e1 #tenho-digital |
@@ -907,7 +907,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | A Nuvem | Neal Shusterman | #F #ficcao-cientifica #distopia #d1 #e2 #tenho-digital |
 | A Quinta Estação | N.K. Jemisin | #F #fantasia #ficcao-cientifica #d2 #e2 #tenho-digital #trilha-fantasia-de-folego |
 | A Redenção do Anjo Caído | Fabio Baptista | #F #fantasia #BR #d1 #e2 #tenho-digital |
-| A Revolução dos Bichos (em quadrinhos) | George Orwell, Lillo Parra e Chairim Arrais | #HQ #adaptacao #distopia #politica #classico #BR #d1 #e1 #tenho-digital #trilha-do-texto-aos-quadrinhos |
+| A Revolução dos Bichos (em quadrinhos) | George Orwell, Lillo Parra e Chairim Arrais | #HQ #adaptacao #distopia #politica #classico #BR #d1 #e1 #tenho-digital #trilha-distopia-quadrinhos |
 | A Saga de Elric, Livro 1 | Michael Moorcock | #F #fantasia #classico #d1 #e3 #tenho-digital |
 | A Saga de Elric, Livro 2 | Michael Moorcock | #F #fantasia #classico #d1 #e3 #tenho-digital |
 | A Senhora do Império | Raymond E. Feist e Janny Wurts | #F #fantasia #d1 #e3 #tenho-digital |
@@ -916,13 +916,13 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | A Torre | Jan Kounen, Omar Ladgham e Mr Fab | #HQ #ficcao-cientifica #distopia #d1 #e1 #tenho-digital |
 | A Última Colônia | John Scalzi | #F #ficcao-cientifica #d1 #e2 #tenho-digital |
 | Abaddon | Christophe Bec e Robert Carey | #HQ #ficcao-cientifica #horror #d1 #e1 #tenho-digital |
-| Akira | Katsuhiro Otomo | #HQ #manga #ficcao-cientifica #distopia #classico #asia #d2 #e3 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| Akira | Katsuhiro Otomo | #HQ #manga #ficcao-cientifica #distopia #classico #asia #d2 #e3 #tenho-digital #trilha-fc-desenhada #trilha-fc-prosa-desenho #trilha-manga-japao-espelho #trilha-quadrinhos-para-gente-grande |
 | Alerta de Risco | Neil Gaiman | #F #fantasia #contos #d1 #e2 #tenho-digital |
 | Alerta Vermelho | Martha Wells | #F #ficcao-cientifica #d1 #e1 #tenho-digital |
 | Aliens: Labyrinth | Jim Woodring e Kilian Plunkett | #HQ #ficcao-cientifica #horror #d1 #e1 #tenho-digital |
 | Amanhã | Leo, Rodolphe e Louis Alloing | #HQ #ficcao-cientifica #d1 #e1 #tenho-digital |
-| Androides Sonham com Ovelhas Elétricas? (em quadrinhos) | Philip K. Dick e Tony Parker | #HQ #ficcao-cientifica #adaptacao #d2 #e3 #tenho-digital #trilha-do-texto-aos-quadrinhos |
-| Anões | Nicolas Jarry e outros | #HQ #fantasia #d1 #e3 #tenho-digital |
+| Androides Sonham com Ovelhas Elétricas? (em quadrinhos) | Philip K. Dick e Tony Parker | #HQ #ficcao-cientifica #adaptacao #d2 #e3 #tenho-digital #trilha-fc-desenhada #trilha-fc-prosa-desenho |
+| Anões | Nicolas Jarry e outros | #HQ #fantasia #d1 #e3 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Antologia da Literatura Fantástica | Jorge Luis Borges, Adolfo Bioy Casares e Silvina Ocampo | #F #contos #fantasia #antologia #classico #latam #d2 #e2 #tenho-digital |
 | As Brigadas Fantasma | John Scalzi | #F #ficcao-cientifica #d1 #e2 #tenho-digital |
 | As Crônicas de Âmbar, tomo I | Roger Zelazny | #F #fantasia #classico #d1 #e3 #tenho-digital |
@@ -932,13 +932,13 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | As Sombras de Si Mesmo (Mistborn: Segunda Era, vol. 2) | Brandon Sanderson | #F #fantasia #d1 #e2 #tenho-digital |
 | As Trevas de Sethanon | Raymond E. Feist | #F #fantasia #d1 #e2 #tenho-digital |
 | Asgard | Xavier Dorison e Ralph Meyer | #HQ #fantasia #mitologia #medieval #d1 #e1 #tenho-digital |
-| Astronauta: Assimetria (Graphic MSP) | Danilo Beyruth | #HQ #ficcao-cientifica #BR #d1 #e1 #tenho-digital |
-| Astronauta: Entropia (Graphic MSP) | Danilo Beyruth | #HQ #ficcao-cientifica #BR #d1 #e1 #tenho-digital |
+| Astronauta: Assimetria (Graphic MSP) | Danilo Beyruth | #HQ #ficcao-cientifica #BR #d1 #e1 #tenho-digital #trilha-fc-desenhada |
+| Astronauta: Entropia (Graphic MSP) | Danilo Beyruth | #HQ #ficcao-cientifica #BR #d1 #e1 #tenho-digital #trilha-fc-desenhada |
 | Batman | Vários autores | #HQ #super-herois #d1 #e3 #tenho-digital |
 | Batman '89 | Sam Hamm e Joe Quinones | #HQ #super-herois #d1 #e1 #tenho-digital #trilha-batman-leituras |
 | Batman '89: Ecos | Sam Hamm e Joe Quinones | #HQ #super-herois #d1 #e1 #tenho-digital #trilha-batman-leituras |
 | Batman Absoluto | Scott Snyder e Nick Dragotta | #HQ #super-herois #d1 #e2 #tenho-digital #trilha-batman-leituras |
-| Batman: O Cavaleiro das Trevas III – A Raça Superior | Frank Miller, Brian Azzarello e Andy Kubert | #HQ #super-herois #d1 #e2 #tenho-digital |
+| Batman: O Cavaleiro das Trevas III – A Raça Superior | Frank Miller, Brian Azzarello e Andy Kubert | #HQ #super-herois #d1 #e2 #tenho-digital #trilha-batman-leituras |
 | Batman: O Último Cavaleiro da Terra | Scott Snyder e Greg Capullo | #HQ #super-herois #distopia #d1 #e1 #tenho-digital #trilha-batman-leituras |
 | Batman: Padrões Sombrios | Dan Watters e Hayden Sherman | #HQ #super-herois #policial #d1 #e2 #tenho-digital #trilha-batman-leituras |
 | Bomba X | Vincent Brugeas e outros | #HQ #guerra #historia #d1 #e1 #tenho-digital |
@@ -947,17 +947,17 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Caçadores de Trolls | Guillermo del Toro e Daniel Kraus | #F #fantasia #horror #d1 #e2 #tenho-digital |
 | Calamidade | Brandon Sanderson | #F #ficcao-cientifica #super-herois #d1 #e2 #tenho-digital |
 | Cama de Gato | Kurt Vonnegut | #F #ficcao-cientifica #humor #classico #d2 #e2 #tenho-digital |
-| Castelo de Areia | Pierre Oscar Lévy e Frederik Peeters | #HQ #ficcao-cientifica #misterio #d2 #e1 #tenho-digital |
+| Castelo de Areia | Pierre Oscar Lévy e Frederik Peeters | #HQ #ficcao-cientifica #misterio #d2 #e1 #tenho-digital #trilha-fc-desenhada |
 | Cavaleiro vs. Samurai | David Dastmalchian e Fede Mele | #HQ #fantasia #aventura #d1 #e1 #tenho-digital |
 | Cavalgada dos Quadrinhos Amaldiçoados | Vários autores | #HQ #horror #antologia #d1 #e2 #tenho-digital |
-| Celestia | Manuele Fior | #HQ #ficcao-cientifica #d2 #e2 #tenho-digital |
-| Charada: Ano Um | Paul Dano e Stevan Subic | #HQ #super-herois #policial #d1 #e2 #tenho-digital |
+| Celestia | Manuele Fior | #HQ #ficcao-cientifica #d2 #e2 #tenho-digital #trilha-fc-desenhada |
+| Charada: Ano Um | Paul Dano e Stevan Subic | #HQ #super-herois #policial #d1 #e2 #tenho-digital #trilha-batman-leituras |
 | Ciclo Terramar (volume único) | Ursula K. Le Guin | #F #fantasia #classico #d1 #e3 #tenho-digital |
 | Cirurgião X | Sara Kenney e John Watkiss | #HQ #ficcao-cientifica #medicina #d1 #e1 #tenho-digital |
-| Coda | Simon Spurrier e Matías Bergara | #HQ #fantasia #d1 #e2 #tenho-digital |
+| Coda | Simon Spurrier e Matías Bergara | #HQ #fantasia #d1 #e2 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Coleção Oficial de Graphic Novels Marvel (Salvat) | Vários autores | #HQ #super-herois #d1 #e3 #tenho-digital |
 | Conan | Robert E. Howard | #F #fantasia #contos #classico #d1 #e2 #tenho-digital |
-| Conan: A Torre do Elefante | Robert E. Howard | #HQ #fantasia #adaptacao #d1 #e1 #tenho-digital |
+| Conan: A Torre do Elefante | Robert E. Howard | #HQ #fantasia #adaptacao #d1 #e1 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Conan, o Bárbaro (em quadrinhos) | Vários autores | #HQ #fantasia #d1 #e3 #tenho-digital |
 | Conan, o Bárbaro, Livro 1 | Robert E. Howard | #F #fantasia #contos #classico #d1 #e3 #tenho-digital #trilha-polpa-e-espada |
 | Conan, o Bárbaro, Livro 2 | Robert E. Howard | #F #fantasia #contos #classico #d1 #e3 #tenho-digital #trilha-polpa-e-espada |
@@ -978,8 +978,8 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Deadpool Mata o Universo Marvel | Cullen Bunn e Dalibor Talajić | #HQ #super-herois #humor #d1 #e1 #tenho-digital |
 | Deadpool vs. Velho Logan | Declan Shalvey e Mike Henderson | #HQ #super-herois #d1 #e1 #tenho-digital |
 | Death Dealer: Mercador da Morte | Mitch Iverson e Stefano Martino | #HQ #fantasia #d1 #e1 #tenho-digital |
-| Depois do Incal | Alejandro Jodorowsky e Moebius | #HQ #ficcao-cientifica #d2 #e1 #tenho-digital |
-| Deuses Americanos (em quadrinhos) | Neil Gaiman, P. Craig Russell e Scott Hampton | #HQ #fantasia #adaptacao #d1 #e3 #tenho-digital #trilha-hqs-alem-do-canone |
+| Depois do Incal | Alejandro Jodorowsky e Moebius | #HQ #ficcao-cientifica #d2 #e1 #tenho-digital #trilha-fc-desenhada |
+| Deuses Americanos (em quadrinhos) | Neil Gaiman, P. Craig Russell e Scott Hampton | #HQ #fantasia #adaptacao #d1 #e3 #tenho-digital #trilha-fantasia-fora-do-mapa #trilha-hqs-alem-do-canone |
 | Dinossauros! | Arthur C. Clarke | #F #ficcao-cientifica #antologia #contos #d1 #e2 #rel-asimov-clarke #tenho-digital |
 | Doadores de Sono | Karen Russell | #F #ficcao-cientifica #distopia #d2 #e1 #tenho-digital |
 | Doutor Destino | Christopher Cantwell e Salvador Larroca | #HQ #super-herois #d1 #e2 #tenho-digital |
@@ -987,7 +987,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Dragões do Crepúsculo do Outono | Margaret Weis e Tracy Hickman | #F #fantasia #d1 #e2 #tenho-digital |
 | Earthdivers | Stephen Graham Jones e Davide Gianfelice | #HQ #ficcao-cientifica #historia-alternativa #d1 #e2 #tenho-digital |
 | Elantris | Brandon Sanderson | #F #fantasia #d1 #e3 #tenho-digital |
-| Elfos | Vários autores | #HQ #fantasia #d1 #e3 #tenho-digital |
+| Elfos | Vários autores | #HQ #fantasia #d1 #e3 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Elric de Melniboné | Michael Moorcock | #F #fantasia #classico #d1 #e1 #tenho-digital |
 | Elric: Stormbringer | Michael Moorcock e P. Craig Russell | #HQ #fantasia #adaptacao #d1 #e1 #tenho-digital |
 | Encontro com Rama | Arthur C. Clarke | #F #ficcao-cientifica #classico #d2 #e1 #rel-asimov-clarke #tenho-digital |
@@ -998,8 +998,8 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Especial: As Espadas | (autor não informado) | #HQ #fantasia #d1 #e1 #verificar #tenho-digital |
 | Estação Perdido | China Miéville | #F #fantasia #ficcao-cientifica #d3 #e3 #tenho-digital |
 | Estado Elétrico | Simon Stålenhag | #F #ficcao-cientifica #distopia #d1 #e1 #tenho-digital |
-| Ex Machina | Brian K. Vaughan e Tony Harris | #HQ #super-herois #politica #d2 #e3 #tenho-digital |
-| Fábulas | Bill Willingham e Mark Buckingham | #HQ #fantasia #d1 #e3 #tenho-digital |
+| Ex Machina | Brian K. Vaughan e Tony Harris | #HQ #super-herois #politica #d2 #e3 #tenho-digital #trilha-distopia-quadrinhos |
+| Fábulas | Bill Willingham e Mark Buckingham | #HQ #fantasia #d1 #e3 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Febre Tifoide | Clay McLeod Chapman | #HQ #super-herois #d1 #e1 #tenho-digital |
 | Ficção de Polpa: Aventura! | Samir Machado de Machado (org.) | #F #antologia #contos #aventura #BR #d1 #e2 #tenho-digital |
 | Ficção de Polpa, vol. 1 | Samir Machado de Machado (org.) | #F #antologia #contos #ficcao-cientifica #horror #BR #d1 #e2 #tenho-digital #trilha-polpa-e-espada |
@@ -1009,7 +1009,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Galápagos | Kurt Vonnegut | #F #ficcao-cientifica #humor #d2 #e2 #tenho-digital |
 | Gamora | Nicole Perlman e Marco Checchetto | #HQ #super-herois #ficcao-cientifica #d1 #e1 #tenho-digital |
 | Gavião Arqueiro | Vários autores | #HQ #super-herois #d1 #e2 #tenho-digital |
-| Grandes Astros: Batman | Scott Snyder e John Romita Jr. | #HQ #super-herois #d1 #e2 #tenho-digital |
+| Grandes Astros: Batman | Scott Snyder e John Romita Jr. | #HQ #super-herois #d1 #e2 #tenho-digital #trilha-batman-leituras |
 | Grandes Clássicos DC | Vários autores | #HQ #super-herois #classico #d1 #e3 #tenho-digital |
 | Groo | Sergio Aragonés e Mark Evanier | #HQ #fantasia #humor #d1 #e3 #tenho-digital |
 | Guerra Civil II | Brian Michael Bendis e David Marquez | #HQ #super-herois #d1 #e2 #tenho-digital |
@@ -1026,7 +1026,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Holy Avenger | Marcelo Cassaro e Erica Awano | #HQ #fantasia #manga #BR #d1 #e3 #tenho-digital |
 | Homem-Aranha: Entre Trovões | Christopher L. Bennett | #F #super-herois #d1 #e2 #tenho-digital |
 | Horizonte Negro | Philippe Pelaez e Benjamin Blasco-Martinez | #HQ #ficcao-cientifica #d1 #e1 #tenho-digital |
-| Império Secreto | Nick Spencer e outros | #HQ #super-herois #politica #d1 #e2 #tenho-digital |
+| Império Secreto | Nick Spencer e outros | #HQ #super-herois #politica #d1 #e2 #tenho-digital #trilha-distopia-quadrinhos |
 | Incríveis X-Men (2025) | Jed MacKay e Mahmud Asrar | #HQ #super-herois #d1 #e2 #tenho-digital |
 | Infinito | Jonathan Hickman | #HQ #super-herois #ficcao-cientifica #d2 #e2 #tenho-digital |
 | Inumanos vs. X-Men | Charles Soule e Jeff Lemire | #HQ #super-herois #d1 #e2 #tenho-digital |
@@ -1042,7 +1042,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Lone Sloane | Philippe Druillet | #HQ #ficcao-cientifica #classico #d2 #e1 #tenho-digital |
 | Longshot Salva o Universo Marvel | Christopher Hastings e Jacopo Camagni | #HQ #super-herois #humor #d1 #e1 #tenho-digital |
 | Lua de Sangue (Dreamblood, vol. 1) | N.K. Jemisin | #F #fantasia #d2 #e2 #tenho-digital |
-| Lugar Nenhum (em quadrinhos) | Neil Gaiman, Mike Carey e Glenn Fabry | #HQ #fantasia #adaptacao #d1 #e2 #tenho-digital |
+| Lugar Nenhum (em quadrinhos) | Neil Gaiman, Mike Carey e Glenn Fabry | #HQ #fantasia #adaptacao #d1 #e2 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Mago: Aprendiz | Raymond E. Feist | #F #fantasia #d1 #e2 #tenho-digital #trilha-fantasia-de-folego |
 | Mago: Espinho de Prata | Raymond E. Feist | #F #fantasia #d1 #e2 #tenho-digital |
 | Mago: Mestre | Raymond E. Feist | #F #fantasia #d1 #e2 #tenho-digital |
@@ -1069,7 +1069,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | O Ceifador | Neal Shusterman | #F #ficcao-cientifica #distopia #d1 #e2 #tenho-digital |
 | O Cerco | Brian Michael Bendis e Olivier Coipel | #HQ #super-herois #d1 #e1 #tenho-digital |
 | O Céu de Pedra | N.K. Jemisin | #F #fantasia #ficcao-cientifica #d2 #e2 #tenho-digital |
-| O Conto da Aia (em quadrinhos) | Margaret Atwood e Renée Nault | #HQ #distopia #adaptacao #genero #d1 #e1 #tenho-digital #trilha-do-texto-aos-quadrinhos |
+| O Conto da Aia (em quadrinhos) | Margaret Atwood e Renée Nault | #HQ #distopia #adaptacao #genero #d1 #e1 #tenho-digital #trilha-distopia-quadrinhos #trilha-do-texto-aos-quadrinhos |
 | O Conto de Zoe | John Scalzi | #F #ficcao-cientifica #d1 #e2 #tenho-digital |
 | O Coração é o Último a Morrer | Margaret Atwood | #F #distopia #humor #d1 #e2 #tenho-digital |
 | O Dia das Trífides | John Wyndham | #F #ficcao-cientifica #classico #d1 #e2 #tenho-digital |
@@ -1080,7 +1080,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | O Fim de Todas as Coisas | John Scalzi | #F #ficcao-cientifica #d1 #e2 #tenho-digital |
 | O Grande Silêncio e Outras Histórias | Ted Chiang | #F #contos #ficcao-cientifica #d2 #e1 #tenho-digital |
 | O Império Final (Mistborn, vol. 1) | Brandon Sanderson | #F #fantasia #d1 #e3 #tenho-digital #trilha-fantasia-de-folego |
-| O Incal Negro (O Incal, vol. 1) | Alejandro Jodorowsky e Moebius | #HQ #ficcao-cientifica #classico #d2 #e1 #tenho-digital |
+| O Incal Negro (O Incal, vol. 1) | Alejandro Jodorowsky e Moebius | #HQ #ficcao-cientifica #classico #d2 #e1 #tenho-digital #trilha-fc-desenhada |
 | O Inimigo do Mundo (Trilogia da Tormenta, vol. 1) | Leonel Caldela | #F #fantasia #BR #d1 #e3 #tenho-digital |
 | O Livro do Silêncio (Deuses de Dois Mundos, vol. 1) | P.J. Pereira | #F #fantasia #religiao #BR #d1 #e2 #tenho-digital |
 | O Livro e a Espada | Antoine Rouaud | #F #fantasia #d1 #e2 #tenho-digital |
@@ -1100,12 +1100,12 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | O Timbre | Neal Shusterman | #F #ficcao-cientifica #distopia #d1 #e3 #tenho-digital |
 | O Túmulo do Batman | Warren Ellis e Bryan Hitch | #HQ #super-herois #d1 #e2 #tenho-digital #trilha-batman-leituras |
 | O Último Deus | Phillip Kennedy Johnson e Riccardo Federici | #HQ #fantasia #d1 #e2 #tenho-digital |
-| Ogiva | Bruno Zago e Guilherme Petreca | #HQ #ficcao-cientifica #BR #d1 #e1 #tenho-digital |
+| Ogiva | Bruno Zago e Guilherme Petreca | #HQ #ficcao-cientifica #BR #d1 #e1 #tenho-digital #trilha-brasil-quadrinhos |
 | Oryx e Crake | Margaret Atwood | #F #ficcao-cientifica #distopia #d2 #e2 #tenho-digital |
 | Os Braceletes da Perdição (Mistborn: Segunda Era, vol. 3) | Brandon Sanderson | #F #fantasia #d1 #e2 #tenho-digital |
 | Os Cem Mil Reinos (Trilogia Legado, vol. 1) | N.K. Jemisin | #F #fantasia #d1 #e2 #tenho-digital |
 | Os Fabulosos X-Men | Vários autores | #HQ #super-herois #d1 #e2 #tenho-digital |
-| Os Futuros de Liu Cixin | Liu Cixin e outros | #HQ #ficcao-cientifica #adaptacao #asia #d1 #e3 #tenho-digital |
+| Os Futuros de Liu Cixin | Liu Cixin e outros | #HQ #ficcao-cientifica #adaptacao #asia #d1 #e3 #tenho-digital #trilha-fc-desenhada #trilha-fc-prosa-desenho |
 | Os Invisíveis | Grant Morrison | #HQ #ficcao-cientifica #fantasia #d3 #e3 #tenho-digital #trilha-hqs-alem-do-canone |
 | Os Pequenos Guardiões | David Petersen | #HQ #fantasia #aventura #d1 #e2 #tenho-digital |
 | Os Reinos Partidos (Trilogia Legado, vol. 2) | N.K. Jemisin | #F #fantasia #d1 #e2 #tenho-digital |
@@ -1121,7 +1121,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Rapa Nui | Mikaël e Fabrizio Russo | #HQ #aventura #historia #d1 #e1 #tenho-digital |
 | Reconhecimento de Padrões | William Gibson | #F #ficcao-cientifica #thriller #d2 #e2 #tenho-digital #trilha-thrillers-de-ideias |
 | Recursão | Blake Crouch | #F #ficcao-cientifica #thriller #d1 #e2 #tenho-digital #trilha-thrillers-de-ideias |
-| Rei Conan: Lobos Além da Fronteira | Timothy Truman e Tomás Giorello | #HQ #fantasia #d1 #e1 #tenho-digital |
+| Rei Conan: Lobos Além da Fronteira | Timothy Truman e Tomás Giorello | #HQ #fantasia #d1 #e1 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | Reino do Amanhã | Mark Waid e Alex Ross | #HQ #super-herois #classico #d2 #e1 #tenho-digital |
 | Renascimento | Fred Duval e Emem | #HQ #ficcao-cientifica #d1 #e2 #tenho-digital |
 | Ronin | Frank Miller | #HQ #ficcao-cientifica #classico #d2 #e2 #tenho-digital |
@@ -1134,7 +1134,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Senhor das Estrelas | Vários autores | #HQ #super-herois #ficcao-cientifica #d1 #e2 #tenho-digital |
 | Seres Mágicos e Histórias Sombrias | Neil Gaiman (org.) | #F #contos #fantasia #antologia #d1 #e2 #tenho-digital |
 | Sheltered | Ed Brisson e Johnnie Christmas | #HQ #thriller #distopia #d1 #e2 #tenho-digital |
-| Siegfried | Alex Alice | #HQ #fantasia #mitologia #d1 #e2 #tenho-digital |
+| Siegfried | Alex Alice | #HQ #fantasia #mitologia #d1 #e2 #tenho-digital #trilha-fantasia-fora-do-mapa |
 | SilverHawks | Ed Brisson e George Kambadais | #HQ #ficcao-cientifica #super-herois #d1 #e2 #tenho-digital |
 | Skinbreaker | Robert Kirkman e David Finch | #HQ #fantasia #d1 #e2 #tenho-digital |
 | Skulldigger e o Garoto Esqueleto | Jeff Lemire e Tonci Zonjic | #HQ #super-herois #policial #d1 #e1 #tenho-digital |
@@ -1161,7 +1161,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Tokyo Ghost | Rick Remender e Sean Murphy | #HQ #ficcao-cientifica #distopia #d1 #e2 #tenho-digital |
 | Tormenta de Fogo | Brandon Sanderson | #F #ficcao-cientifica #super-herois #d1 #e2 #tenho-digital |
 | Torneio dos Campeões | Vários autores | #HQ #super-herois #d1 #e1 #tenho-digital |
-| Transmetropolitan | Warren Ellis e Darick Robertson | #HQ #ficcao-cientifica #politica #humor #d2 #e3 #tenho-digital |
+| Transmetropolitan | Warren Ellis e Darick Robertson | #HQ #ficcao-cientifica #politica #humor #d2 #e3 #tenho-digital #trilha-distopia-quadrinhos |
 | Trilogia da Fundação (box: Fundação · Fundação e Império · Segunda Fundação) | Isaac Asimov | #F #ficcao-cientifica #classico #d2 #e3 #rel-asimov-clarke #tenho-digital |
 | Trilogia do Sprawl (box: Neuromancer · Count Zero · Mona Lisa Overdrive) | William Gibson | #F #ficcao-cientifica #classico #d2 #e3 #tenho-digital |
 | Trilogia dos Guardiões: Volume Único | I.M. Martins | #F #fantasia #BR #d1 #e3 #tenho-digital |
@@ -1171,7 +1171,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Uma Desolação Chamada Paz | Arkady Martine | #F #ficcao-cientifica #d2 #e2 #tenho-digital |
 | Uma Lembrança Chamada Império | Arkady Martine | #F #ficcao-cientifica #d2 #e2 #tenho-digital |
 | Utopia | Thomas More | #F #utopia #filosofia #politica #classico #d2 #e1 #tenho-digital |
-| V de Vingança | Alan Moore e David Lloyd | #HQ #distopia #politica #classico #d2 #e2 #tenho-digital #trilha-hqs-alem-do-canone #trilha-quadrinhos-para-gente-grande |
+| V de Vingança | Alan Moore e David Lloyd | #HQ #distopia #politica #classico #d2 #e2 #tenho-digital #trilha-distopia-quadrinhos #trilha-do-texto-aos-quadrinhos #trilha-hqs-alem-do-canone #trilha-quadrinhos-para-gente-grande |
 | Vencer o Dragão | Barbara Hambly | #F #fantasia #d1 #e2 #tenho-digital |
 | Viagem ao Centro da Terra (em quadrinhos) | Júlio Verne | #HQ #adaptacao #ficcao-cientifica #aventura #classico #d1 #e1 #tenho-digital |
 | Viagem Fantástica | Isaac Asimov | #F #ficcao-cientifica #classico #d1 #e2 #rel-asimov-clarke #tenho-digital |
@@ -1275,7 +1275,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Contos Completos | José Donoso | #F #contos #latam #d2 #e3 #tenho-digital |
 | Contos do Nascer da Terra | Mia Couto | #F #contos #africa #d2 #e1 #tenho-digital #trilha-mia-couto |
 | Crônicas de Bustos Domecq / Novos Contos de Bustos Domecq | Jorge Luis Borges e Adolfo Bioy Casares | #F #contos #humor #policial #latam #d2 #e2 #tenho-digital |
-| Daytripper | Fábio Moon e Gabriel Bá | #HQ #morte #BR #d1 #e2 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| Daytripper | Fábio Moon e Gabriel Bá | #HQ #morte #BR #d1 #e2 #tenho-digital #trilha-brasil-quadrinhos #trilha-quadrinhos-para-gente-grande |
 | De Onde Eles Vêm | Jeferson Tenório | #F #raca #contemporaneo #BR #RS #d1 #e1 #tenho-digital #trilha-porto-alegre-hoje |
 | Dois Mortos e a Morte e Outras Histórias | Tanto Tupiassu | #F #contos #BR #d1 #e1 #tenho-digital |
 | Doramar ou a Odisseia: Histórias | Itamar Vieira Junior | #F #contos #BR #d2 #e1 #tenho-digital |
@@ -1291,8 +1291,8 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Levantado do Chão | José Saramago | #F #contemporaneo #portugal #d3 #e2 #tenho-digital |
 | Lituma nos Andes | Mario Vargas Llosa | #F #contemporaneo #latam #d2 #e2 #tenho-digital |
 | Livro de Sonhos | Jorge Luis Borges | #F #contos #antologia #latam #d2 #e1 #tenho-digital #trilha-labirintos-de-borges |
-| Louco: Fuga (Graphic MSP) | Rogério Coelho | #HQ #BR #d1 #e1 #tenho-digital |
-| Luzes de Niterói | Marcello Quintanilha | #HQ #BR #d1 #e2 #tenho-digital |
+| Louco: Fuga (Graphic MSP) | Rogério Coelho | #HQ #BR #d1 #e1 #tenho-digital #trilha-brasil-quadrinhos |
+| Luzes de Niterói | Marcello Quintanilha | #HQ #BR #d1 #e2 #tenho-digital #trilha-brasil-quadrinhos |
 | Manual Prático do Ódio | Ferréz | #F #BR #d1 #e2 #tenho-digital |
 | Memórias de Minhas Putas Tristes | Gabriel García Márquez | #F #contemporaneo #latam #d1 #e1 #tenho-digital |
 | Memórias Póstumas de Brás Cubas (Literatura Brasileira em Quadrinhos, vol. 2) | Machado de Assis, Maria Sonia Barbosa e Sebastião Seabra | #HQ #adaptacao #classico #BR #d1 #e1 #tenho-digital |
@@ -1319,7 +1319,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Os Prisioneiros | Rubem Fonseca | #F #contos #BR #d2 #e1 #tenho-digital |
 | Pai, Pai | João Silvério Trevisan | #NF #biografia #testemunho #BR #d2 #e1 #tenho-digital |
 | Pássaros na Boca e Sete Casas Vazias: Contos Reunidos | Samanta Schweblin | #F #contos #horror #latam #d2 #e2 #tenho-digital |
-| Penadinho: Vida (Graphic MSP) | Paulo Crumbim e Cristina Eiko | #HQ #BR #d1 #e1 #tenho-digital |
+| Penadinho: Vida (Graphic MSP) | Paulo Crumbim e Cristina Eiko | #HQ #BR #d1 #e1 #tenho-digital #trilha-brasil-quadrinhos |
 | Pequenas Criaturas | Rubem Fonseca | #F #contos #BR #d2 #e2 #tenho-digital |
 | Percatempos: Tudo que Faço Quando Não Sei o que Fazer | Gregorio Duvivier | #F #humor #poesia #BR #d1 #e1 #tenho-digital #trilha-poesia-em-vozes |
 | Quincas Borba (em quadrinhos) | Machado de Assis | #HQ #adaptacao #classico #BR #d1 #e1 #tenho-digital |
@@ -1327,11 +1327,11 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Romance Negro | Rubem Fonseca | #F #policial #contos #BR #d2 #e1 #tenho-digital |
 | Salvar o Fogo | Itamar Vieira Junior | #F #contemporaneo #BR #d2 #e2 #tenho-digital |
 | Sete Monstros Brasileiros | Braulio Tavares | #F #contos #fantasia #horror #BR #d1 #e1 #tenho-digital #trilha-pesadelos-de-papel |
-| Talco de Vidro | Marcello Quintanilha | #HQ #BR #d2 #e1 #tenho-digital |
+| Talco de Vidro | Marcello Quintanilha | #HQ #BR #d2 #e1 #tenho-digital #trilha-brasil-quadrinhos |
 | Todos os Contos | Clarice Lispector | #F #contos #classico #BR #d3 #e3 #tenho-digital |
 | Todos os Contos de Machado de Assis (box) | Machado de Assis | #F #contos #classico #BR #d2 #e3 #tenho-digital |
 | Tudo é Rio | Carla Madeira | #F #contemporaneo #BR #d1 #e1 #tenho-digital |
-| Tungstênio | Marcello Quintanilha | #HQ #policial #BR #d2 #e1 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| Tungstênio | Marcello Quintanilha | #HQ #policial #BR #d2 #e1 #tenho-digital #trilha-brasil-quadrinhos #trilha-quadrinhos-para-gente-grande |
 | Um Rio Chamado Tempo, uma Casa Chamada Terra | Mia Couto | #F #africa #d2 #e1 #tenho-digital #trilha-mia-couto |
 | Um Sonho de Três Noites | Tiago Cabral | #F #contos #BR #d1 #e1 #tenho-digital |
 | Vagamundo | Eduardo Galeano | #F #contos #latam #d1 #e1 #tenho-digital |
@@ -1343,9 +1343,9 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 |---|---|---|
 | 1Q84, vol. 1 | Haruki Murakami | #F #fantasia #contemporaneo #asia #d2 #e2 #tenho-digital |
 | 20 Contos de Truman Capote | Truman Capote | #F #contos #classico #d2 #e2 #tenho-digital |
-| A Chegada | Shaun Tan | #HQ #fantasia #d1 #e1 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| A Chegada | Shaun Tan | #HQ #fantasia #d1 #e1 #tenho-digital #trilha-memoria-guerra-testemunho #trilha-quadrinhos-para-gente-grande |
 | A Dissociação | Nadia Yala Kisukidi | #F #contemporaneo #africa #d2 #e2 #tenho-digital |
-| A Espera | Keum Suk Gendry-Kim | #HQ #guerra #historia #asia #d1 #e1 #tenho-digital #trilha-leste-asiatico |
+| A Espera | Keum Suk Gendry-Kim | #HQ #guerra #historia #asia #d1 #e1 #tenho-digital #trilha-historia-memoria-formatos #trilha-leste-asiatico #trilha-memoria-guerra-testemunho |
 | A Extraordinária Cozinha dos Livros | Kim Jee-Hye | #F #contemporaneo #asia #d1 #e2 #tenho-digital |
 | A Fábrica | Hiroko Oyamada | #F #contemporaneo #asia #d2 #e1 #tenho-digital |
 | A Inconveniente Loja de Conveniência | Kim Ho-yeon | #F #contemporaneo #asia #d1 #e2 #tenho-digital |
@@ -1368,7 +1368,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Jerusalém | Alan Moore | #F #fantasia #contemporaneo #d3 #e3 #tenho-digital |
 | Mas em que mundo tu vive | José Falero | #F #contos #tenho-digital #trilha-porto-alegre-hoje |
 | Meridiano de Sangue | Cormac McCarthy | #F #faroeste #classico #d3 #e2 #tenho-digital |
-| Meu Amigo Dahmer | Derf Backderf | #HQ #biografia #d1 #e1 #tenho-digital |
+| Meu Amigo Dahmer | Derf Backderf | #HQ #biografia #d1 #e1 #tenho-digital #trilha-memoria-guerra-testemunho |
 | Nossa Senhora do Nilo | Scholastique Mukasonga | #F #contemporaneo #africa #d2 #e1 #tenho-digital |
 | Noturnos: Histórias de Música e Anoitecer | Kazuo Ishiguro | #F #contos #contemporaneo #d1 #e1 #tenho-digital |
 | O Desertor | Abdulrazak Gurnah | #F #colonialismo #africa #d2 #e2 #tenho-digital |
@@ -1378,10 +1378,10 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | O Museu do Silêncio | Yoko Ogawa | #F #contemporaneo #asia #d2 #e2 #tenho-digital |
 | O Pássaro Pintado | Jerzy Kosinski | #F #guerra #europa-leste #d2 #e1 #tenho-digital #trilha-depois-da-batalha |
 | O que Lhes Restou | Ghassan Kanafani | #F #guerra #d2 #e1 #tenho-digital #trilha-depois-da-batalha |
-| O Relatório de Brodeck | Manu Larcenet | #HQ #adaptacao #guerra #d2 #e2 #tenho-digital |
+| O Relatório de Brodeck | Manu Larcenet | #HQ #adaptacao #guerra #d2 #e2 #tenho-digital #trilha-memoria-guerra-testemunho |
 | Onde Vivem as Monstras | Aoko Matsuda | #F #contos #fantasia #genero #asia #d2 #e1 #tenho-digital |
 | Os Impostos | (autor não informado) | #HQ #d1 #e1 #verificar #tenho-digital |
-| Pílulas Azuis | Frederik Peeters | #HQ #biografia #medicina #d1 #e1 #tenho-digital |
+| Pílulas Azuis | Frederik Peeters | #HQ #biografia #medicina #d1 #e1 #tenho-digital #trilha-memoria-guerra-testemunho |
 | Primeira Pessoa do Singular | Haruki Murakami | #F #contos #asia #d2 #e1 #tenho-digital |
 | Rádio Imaginação | Seiko Ito | #F #asia #d2 #e1 #tenho-digital |
 | Relatos de um Gato Viajante | Hiro Arikawa | #F #contemporaneo #asia #d1 #e1 #tenho-digital |
@@ -1411,24 +1411,24 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Herança de Sangue (Guerra das Rosas, vol. 3) | Conn Iggulden | #F #romance-historico #medieval #guerra #d1 #e2 #tenho-digital #trilha-rosas-e-espadas |
 | Ira Dei | Vincent Brugeas e Ronan Toulhoat | #HQ #romance-historico #medieval #d1 #e2 #tenho-digital #trilha-historia-desenhada |
 | Kingmaker: Uma Jornada no Inverno | Toby Clements | #F #romance-historico #medieval #guerra #d1 #e3 #tenho-digital #trilha-rosas-e-espadas |
-| Lobo Solitário | Kazuo Koike e Goseki Kojima | #HQ #manga #romance-historico #classico #asia #d2 #e3 #tenho-digital #trilha-imperios-e-conquistadores |
+| Lobo Solitário | Kazuo Koike e Goseki Kojima | #HQ #manga #romance-historico #classico #asia #d2 #e3 #tenho-digital #trilha-imperios-e-conquistadores #trilha-manga-japao-espelho |
 | M, o Homem da Providência | Antonio Scurati | #F #romance-historico #autoritarismo #d3 #e3 #tenho-digital |
 | Matadouro-cinco (BRAZ 2019) [= Slaughterhouse-Five (1969)] | Kurt Vonnegut | #F #romance-historico #tenho-digital |
 | Mestre da Guerra: Uma Lenda Forjada em Batalha | David Gilman | #F #romance-historico #medieval #guerra #d1 #e2 #tenho-digital #trilha-rosas-e-espadas |
-| Miyamoto Musashi | Shotaro Ishinomori | #HQ #manga #biografia #romance-historico #asia #d1 #e2 #tenho-digital #trilha-imperios-e-conquistadores |
+| Miyamoto Musashi | Shotaro Ishinomori | #HQ #manga #biografia #romance-historico #asia #d1 #e2 #tenho-digital #trilha-imperios-e-conquistadores #trilha-manga-japao-espelho |
 | O Abandono da Fé | Toby Clements | #F #romance-historico #medieval #guerra #d1 #e3 #tenho-digital #trilha-rosas-e-espadas |
 | O Cirurgião de Almas | Luis Zueco | #F #romance-historico #medicina #d1 #e2 #tenho-digital |
 | O Espelho e a Luz | Hilary Mantel | #F #romance-historico #renascimento #d3 #e3 #tenho-digital #trilha-catedrais-e-cortes |
 | O Forte | Bernard Cornwell | #F #romance-historico #guerra #d1 #e2 #rel-cornwell #tenho-digital |
 | O Portão dos Mortos | David Gilman | #F #romance-historico #medieval #guerra #d1 #e2 #tenho-digital #trilha-rosas-e-espadas |
 | O Procurador | Gianfranco Manfredi e Pedro Mauro | #HQ #romance-historico #d1 #e1 #tenho-digital |
-| O Último Voo das Borboletas | Kan Takahama | #HQ #manga #romance-historico #asia #d1 #e1 #tenho-digital #trilha-historia-desenhada |
+| O Último Voo das Borboletas | Kan Takahama | #HQ #manga #romance-historico #asia #d1 #e1 #tenho-digital #trilha-historia-desenhada #trilha-manga-japao-espelho |
 | Pássaros da Tempestade (Guerra das Rosas, vol. 1) | Conn Iggulden | #F #romance-historico #medieval #guerra #d1 #e2 #tenho-digital #trilha-rosas-e-espadas |
 | Rebelde | Bernard Cornwell | #F #romance-historico #guerra #d1 #e2 #rel-cornwell #tenho-digital |
 | Sangue de Víbora | David Gilman | #F #romance-historico #medieval #guerra #d1 #e2 #tenho-digital #trilha-rosas-e-espadas |
 | Santo Guerreiro: Roma Invicta | Eduardo Spohr | #F #romance-historico #roma #fantasia #BR #antiguidade #d1 #e3 #tenho-digital #trilha-roma-por-dentro |
 | Santo Guerreiro: Ventos do Norte | Eduardo Spohr | #F #romance-historico #roma #fantasia #BR #antiguidade #d1 #e3 #tenho-digital |
-| Trilogia Gatilho | Carlos Estefan e Pedro Mauro | #HQ #faroeste #BR #d1 #e2 #tenho-digital |
+| Trilogia Gatilho | Carlos Estefan e Pedro Mauro | #HQ #faroeste #BR #d1 #e2 #tenho-digital #trilha-brasil-quadrinhos |
 | Troia: O Romance de uma Guerra | Cláudio Moreno | #F #romance-historico #antiguidade #BR #RS #d1 #e2 #tenho-digital |
 | Um Trem do Inferno | Alistair MacLean | #F #romance-historico #thriller #faroeste #aventura #d1 #e1 #tenho-digital |
 | Wolf Hall (Thomas Cromwell 1) | Hilary Mantel | #F #romance-historico #tenho-digital |
@@ -1443,18 +1443,18 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | A Colônia | Ezekiel Boone | #F #horror #ficcao-cientifica #d1 #e2 #tenho-digital |
 | A Enchente | Michael McDowell | #F #horror #gotico #d1 #e1 #tenho-digital #trilha-pesadelos-de-papel |
 | A Estrada Enluarada e Outras Histórias | Ambrose Bierce | #F #contos #horror #classico #d2 #e1 #tenho-digital #trilha-pesadelos-de-papel |
-| A Estrada (HQ) | Manu Larcenet | #HQ #adaptacao #distopia #d1 #e1 #tenho-digital |
+| A Estrada (HQ) | Manu Larcenet | #HQ #adaptacao #distopia #d1 #e1 #tenho-digital #trilha-distopia-quadrinhos #trilha-do-texto-aos-quadrinhos |
 | A Floresta das Árvores Retorcidas | Alexandre Callari | #F #horror #BR #d1 #e2 #tenho-digital |
 | A Longa Marcha | Stephen King | #F #distopia #thriller #d1 #e2 #tenho-digital |
 | A Mordida do Cão Morto | Tyler Boss | #HQ #misterio #d1 #e1 #tenho-digital |
 | A Paciente Silenciosa | Alex Michaelides | #F #thriller #d1 #e2 #tenho-digital |
 | A Última Casa da Rua Needless | Catriona Ward | #F #horror #thriller #d2 #e2 #tenho-digital #trilha-pesadelos-de-papel |
 | Antologia de Contos Extraordinários | Edgar Allan Poe | #F #contos #horror #misterio #classico #d2 #e2 #tenho-digital |
-| Antologia H.P. Lovecraft | H.P. Lovecraft | #F #horror #lovecraftiano #contos #classico #d2 #e2 #rel-widows-bay #tenho-digital |
-| Ar Frio (em quadrinhos) | Romeu Martins, Val Oliveira e Sandro Zambi | #HQ #adaptacao #horror #lovecraftiano #BR #d1 #e1 #tenho-digital |
-| B.P.D.P.: O Diabo que Você Conhece | Mike Mignola, Scott Allie e Laurence Campbell | #HQ #horror #d1 #e2 #tenho-digital |
+| Antologia H.P. Lovecraft | H.P. Lovecraft | #F #horror #lovecraftiano #contos #classico #d2 #e2 #rel-widows-bay #tenho-digital #trilha-horror-cosmico |
+| Ar Frio (em quadrinhos) | Romeu Martins, Val Oliveira e Sandro Zambi | #HQ #adaptacao #horror #lovecraftiano #BR #d1 #e1 #tenho-digital #trilha-horror-cosmico #trilha-lovecraft-quadrinhos |
+| B.P.D.P.: O Diabo que Você Conhece | Mike Mignola, Scott Allie e Laurence Campbell | #HQ #horror #d1 #e2 #tenho-digital #trilha-terror-sobrenatural |
 | Bedlam | Nick Spencer e Riley Rossmo | #HQ #horror #policial #d2 #e2 #tenho-digital |
-| Black Hole | Charles Burns | #HQ #horror #d2 #e2 #tenho-digital |
+| Black Hole | Charles Burns | #HQ #horror #d2 #e2 #tenho-digital #trilha-terror-sobrenatural |
 | Britannia | Peter Milligan e Juan José Ryp | #HQ #horror #roma #romance-historico #antiguidade #d1 #e2 #tenho-digital #trilha-historia-desenhada #trilha-roma-por-dentro |
 | Cabo do Medo | John D. MacDonald | #F #thriller #d1 #e1 #tenho-digital |
 | Caminhos Misteriosos | Jason Rubin e Tyler Kirkham | #HQ #fantasia #d1 #e1 #verificar #tenho-digital |
@@ -1470,7 +1470,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Com Sangue | Stephen King | #F #horror #contos #d1 #e2 #tenho-digital |
 | Coma | Robin Cook | #F #thriller #thriller-medico #d1 #e2 #tenho-digital #trilha-plantao-noturno |
 | Como Vender uma Casa Assombrada | Grady Hendrix | #F #horror #humor #d1 #e2 #tenho-digital |
-| Condado Maldito | Cullen Bunn e Tyler Crook | #HQ #horror #gotico #d1 #e2 #tenho-digital |
+| Condado Maldito | Cullen Bunn e Tyler Crook | #HQ #horror #gotico #d1 #e2 #tenho-digital #trilha-terror-sobrenatural |
 | Contos de Horror (Vertigo) | Vários autores | #HQ #horror #antologia #d1 #e2 #tenho-digital |
 | Contos Fantásticos 01 | Vários autores | #F #contos #fantasia #antologia #d1 #e1 #tenho-digital |
 | Contos Fantásticos 02 | Vários autores | #F #contos #fantasia #antologia #d1 #e1 #tenho-digital |
@@ -1491,23 +1491,23 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Gravidade | Tess Gerritsen | #F #thriller #thriller-medico #ficcao-cientifica #d1 #e2 #tenho-digital #trilha-plantao-noturno |
 | H.P. Lovecraft, vol. 2: Miskatonic Edition | H.P. Lovecraft | #F #horror #lovecraftiano #contos #classico #d2 #e3 #rel-widows-bay #tenho-digital |
 | Hailstone | Rafael Scavone e Rafael de Latorre | #HQ #horror #faroeste #BR #d1 #e1 #tenho-digital |
-| Hellblazer | Vários autores | #HQ #horror #d2 #e3 #tenho-digital |
-| Hellboy | Mike Mignola | #HQ #horror #fantasia #d1 #e3 #tenho-digital #trilha-hqs-alem-do-canone |
+| Hellblazer | Vários autores | #HQ #horror #d2 #e3 #tenho-digital #trilha-terror-sobrenatural |
+| Hellboy | Mike Mignola | #HQ #horror #fantasia #d1 #e3 #tenho-digital #trilha-hqs-alem-do-canone #trilha-terror-sobrenatural |
 | Hellraiser | Vários autores | #HQ #horror #d1 #e2 #tenho-digital |
 | Hex | Thomas Olde Heuvelt | #F #horror #d1 #e2 #tenho-digital |
 | Histórias Extraordinárias | Edgar Allan Poe | #F #contos #horror #misterio #classico #d2 #e2 #tenho-digital |
 | Imagens Estranhas | Uketsu | #F #horror #misterio #asia #d1 #e2 #tenho-digital |
-| Infiel | Pornsak Pichetshote e Aaron Campbell | #HQ #horror #raca #d1 #e1 #tenho-digital |
+| Infiel | Pornsak Pichetshote e Aaron Campbell | #HQ #horror #raca #d1 #e1 #tenho-digital #trilha-terror-sobrenatural |
 | Jantar Secreto | Raphael Montes | #F #thriller #horror #BR #d1 #e2 #tenho-digital #trilha-crime-a-brasileira |
 | Lágrimas de Aço | S.A. Cosby | #F #thriller #policial #d1 #e2 #tenho-digital |
-| Lovecraft | Hans Rodionoff, Keith Giffen e Enrique Breccia | #HQ #horror #lovecraftiano #biografia #d2 #e1 #verificar #tenho-digital |
+| Lovecraft | Hans Rodionoff, Keith Giffen e Enrique Breccia | #HQ #horror #lovecraftiano #biografia #d2 #e1 #verificar #tenho-digital #trilha-horror-cosmico #trilha-lovecraft-quadrinhos |
 | Manual das Donas de Casa Caçadoras de Vampiros | Grady Hendrix | #F #horror #humor #d1 #e2 #tenho-digital |
 | Missa Negra: Ascensão | Theo Prasidis e Jodie Muir | #HQ #horror #d1 #e1 #tenho-digital |
-| Monstro do Pântano | Vários autores | #HQ #horror #d2 #e3 #tenho-digital |
+| Monstro do Pântano | Vários autores | #HQ #horror #d2 #e3 #tenho-digital #trilha-terror-sobrenatural |
 | Monstros | Barry Windsor-Smith | #HQ #horror #ficcao-cientifica #d2 #e2 #tenho-digital |
 | Monstros São Meu Negócio | Cullen Bunn e Patrick Piazzalunga | #HQ #horror #humor #d1 #e1 #tenho-digital |
 | Morte na Cornualha | Daniel Silva | #F #thriller #d1 #e2 #tenho-digital |
-| Nas Montanhas da Loucura (em quadrinhos) | H.P. Lovecraft | #HQ #horror #lovecraftiano #adaptacao #d1 #e1 #rel-widows-bay #tenho-digital |
+| Nas Montanhas da Loucura (em quadrinhos) | H.P. Lovecraft | #HQ #horror #lovecraftiano #adaptacao #d1 #e1 #rel-widows-bay #tenho-digital #trilha-horror-cosmico #trilha-lovecraft-quadrinhos |
 | Natureza Morta | Kay Chronister | #F #horror #d2 #e2 #tenho-digital |
 | O Bazar dos Sonhos Ruins | Stephen King | #F #horror #contos #d1 #e3 #tenho-digital |
 | O Bebê é Meu | Oyinkan Braithwaite | #F #thriller #africa #d1 #e1 #tenho-digital |
@@ -1519,7 +1519,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | O Horror em Red Hook | H.P. Lovecraft | #F #horror #lovecraftiano #classico #d2 #e1 #rel-widows-bay #tenho-digital |
 | O Jardim de Ossos | Tess Gerritsen | #F #thriller #thriller-medico #romance-historico #d1 #e2 #tenho-digital #trilha-plantao-noturno |
 | O Papel de Parede Amarelo | Charlotte Perkins Gilman | #F #horror #gotico #genero #classico #d1 #e1 #tenho-digital |
-| O Pátio | Alan Moore e Jacen Burrows | #HQ #horror #lovecraftiano #d2 #e1 #tenho-digital |
+| O Pátio | Alan Moore e Jacen Burrows | #HQ #horror #lovecraftiano #d2 #e1 #tenho-digital #trilha-horror-cosmico #trilha-lovecraft-quadrinhos |
 | O Sacrifício | Joe Hill | #F #horror #d1 #e3 #tenho-digital |
 | O Selo Amarelo | Robert W. Chambers | #F #horror #contos #classico #d2 #e1 #tenho-digital |
 | O Sorriso do Homem Mau e Outros Contos Policiais | Raphael Montes | #F #contos #policial #thriller #BR #d1 #e1 #tenho-digital |
@@ -1530,9 +1530,9 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Os Melhores Contos de H.P. Lovecraft | H.P. Lovecraft | #F #horror #lovecraftiano #contos #classico #d2 #e2 #rel-widows-bay #tenho-digital |
 | Os Nomes das Coisas e Outros Contos Estranhos | Hugh Behm-Steinberg | #F #contos #d2 #e1 #tenho-digital |
 | Out | Rob Williams e Will Conrad | #HQ #horror #guerra #d1 #e1 #tenho-digital |
-| Papa-Capim: Noite Branca (Graphic MSP) | Marcela Godoy e Renato Guedes | #HQ #horror #BR #d1 #e1 #tenho-digital |
+| Papa-Capim: Noite Branca (Graphic MSP) | Marcela Godoy e Renato Guedes | #HQ #horror #BR #d1 #e1 #tenho-digital #trilha-brasil-quadrinhos |
 | Pestilência | Frank Tieri e Oleg Okunev | #HQ #horror #medieval #d1 #e1 #tenho-digital |
-| Preacher | Garth Ennis e Steve Dillon | #HQ #horror #religiao #humor #d2 #e3 #tenho-digital |
+| Preacher | Garth Ennis e Steve Dillon | #HQ #horror #religiao #humor #d2 #e3 #tenho-digital #trilha-terror-sobrenatural |
 | Protocolo Zero | Anthony McCarten | #F #thriller #d1 #e2 #tenho-digital |
 | Rashomon | Victor Santos | #HQ #policial #asia #d1 #e1 #verificar #tenho-digital #trilha-leste-asiatico |
 | Servidão Mental | Robin Cook | #F #thriller #thriller-medico #d1 #e2 #tenho-digital |
@@ -1546,8 +1546,8 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Todo Mundo Neste Trem é Suspeito | Benjamin Stevenson | #F #misterio #humor #d1 #e2 #tenho-digital |
 | Tormenta | C.J. Tudor | #F #thriller #horror #d1 #e2 #tenho-digital |
 | Torso | Brian Michael Bendis e Marc Andreyko | #HQ #policial #romance-historico #d2 #e2 #tenho-digital |
-| Trilogia Lovecraft | (autor não informado) | #HQ #horror #lovecraftiano #d1 #e2 #verificar #tenho-digital |
-| Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque | #HQ #misterio #lovecraftiano #adaptacao #d1 #e1 #tenho-digital #trilha-hqs-alem-do-canone |
+| Trilogia Lovecraft | (autor não informado) | #HQ #horror #lovecraftiano #d1 #e2 #verificar #tenho-digital #trilha-lovecraft-quadrinhos |
+| Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque | #HQ #misterio #lovecraftiano #adaptacao #d1 #e1 #tenho-digital #trilha-horror-cosmico #trilha-hqs-alem-do-canone #trilha-lovecraft-quadrinhos |
 | Um Passeio no Inferno | Garth Ennis e Goran Sudžuka | #HQ #horror #policial #d2 #e2 #tenho-digital |
 | Uma Família Feliz | Raphael Montes | #F #thriller #BR #d1 #e2 #tenho-digital #trilha-crime-a-brasileira |
 | Vendemos Nossas Almas | Grady Hendrix | #F #horror #d1 #e2 #tenho-digital |
@@ -1955,7 +1955,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Os Clássicos da Política | Francisco C. Weffort (org.) | #NF #politica #filosofia #didatico #classico #d2 #e2 #tenho-digital |
 | Os Engenheiros do Caos | Giuliano da Empoli | #NF #politica #tecnologia #autoritarismo #d1 #e1 #tenho-digital #trilha-entender-o-presente |
 | Os Líderes e as Massas: Escritos de 1921 a 1926 | Antonio Gramsci | #NF #politica #classico #d3 #e2 #tenho-digital |
-| Palestina | Joe Sacco | #HQ #politica #guerra #testemunho #d2 #e2 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| Palestina | Joe Sacco | #HQ #politica #guerra #testemunho #d2 #e2 #tenho-digital #trilha-historia-memoria-formatos #trilha-memoria-guerra-testemunho #trilha-quadrinhos-para-gente-grande |
 | Partidos Políticos no Brasil (1945-2000) | Rogerio Augusto Schmitt | #NF #politica #BR #d2 #e1 #tenho-digital |
 | Pepe Mujica: Simplesmente Humano | Allan Percy | #NF #politica #biografia #latam #d1 #e1 #tenho-digital |
 | Política: Conceitos-Chave em Filosofia | Iain Mackenzie | #NF #politica #filosofia #introducao #d2 #e2 #tenho-digital |
@@ -2038,7 +2038,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | As 100 Piores Ideias da História | Michael N. Smith e Eric Kasum | #NF #historia #introducao #humor #d1 #e2 #tenho-digital |
 | As Relíquias Sagradas de Hitler | Sidney D. Kirkpatrick | #NF #historia #guerra #enigmas #d1 #e2 #tenho-digital |
 | As Teorias da Comunicação | Francisco Rüdiger | #NF #sociologia #d2 #e2 #tenho-digital |
-| Casa-Grande & Senzala em Quadrinhos | Gilberto Freyre | #HQ #adaptacao #historia #sociologia #BR #d1 #e1 #tenho-digital |
+| Casa-Grande & Senzala em Quadrinhos | Gilberto Freyre | #HQ #adaptacao #historia #sociologia #BR #d1 #e1 #tenho-digital #trilha-brasil-quadrinhos #trilha-historia-memoria-formatos |
 | Comunicação e Análise do Discurso | Roseli Figaro | #NF #linguagem #d2 #e2 #tenho-digital |
 | Conceitos Essenciais da Sociologia | Anthony Giddens e Philip W. Sutton | #NF #sociologia #introducao #didatico #d2 #e2 #tenho-digital #trilha-sociologia-em-degraus |
 | De Pernas pro Ar | Eduardo Galeano | #NF #historia #politica #latam #d1 #e2 #tenho-digital |
@@ -2082,7 +2082,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Para Toda a Eternidade | Caitlin Doughty | #NF #morte #antropologia #d1 #e2 #tenho-digital |
 | Perdidos em Shangri-la | Mitchell Zuckoff | #NF #historia #guerra #aventura #d1 #e2 #tenho-digital |
 | Questões Fundamentais da Sociologia: Indivíduo e Sociedade | Georg Simmel | #NF #sociologia #classico #d3 #e1 #tenho-digital |
-| Sapiens (em quadrinhos) | Yuval Noah Harari, David Vandermeulen e Daniel Casanave | #HQ #historia #antropologia #adaptacao #d1 #e2 #tenho-digital |
+| Sapiens (em quadrinhos) | Yuval Noah Harari, David Vandermeulen e Daniel Casanave | #HQ #historia #antropologia #adaptacao #d1 #e2 #tenho-digital #trilha-historia-memoria-formatos |
 | Ser Republicano no Brasil Colônia: A História de uma Tradição Esquecida | Heloisa Starling | #NF #historia #politica #BR #d3 #e2 #tenho-digital |
 | Sociedades Secretas | Sérgio Pereira Couto | #NF #historia #enigmas #d1 #e1 #tenho-digital |
 | Sociolinguística Interacional: Antropologia, Linguística e Sociologia em Análise do Discurso | Branca Telles Ribeiro e Pedro M. Garcez (orgs.) | #NF #antropologia #sociologia #linguagem #d3 #e2 #tenho-digital |

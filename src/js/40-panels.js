@@ -345,6 +345,7 @@ function pTrilhas(w, id) {
     segmento(k.tools, [['ordem', 'Na ordem'], ['perto', 'Falta pouco'], ['agora', 'Começar agora']], 'trilhas');
     const filtros = document.createElement('div'); filtros.className = 'tr-filtros';
     filtros.innerHTML = `<label>Buscar<input type="search" data-tr-f="q" placeholder="Trilha, livro, autor ou tema" autocomplete="off"></label>
+      <label>Tipo<select data-tr-f="tipo"><option value="">Todas</option><option value="livros">Livros</option><option value="hqs">HQs</option><option value="hibrida">Híbridas</option></select></label>
       <label>Eixo dos livros<select data-tr-f="eixo"><option value="">Todos os eixos</option>${EIXOS.slice(1).map((e, i) => `<option value="${i + 1}">${esc(e.n)}</option>`).join('')}</select></label>
       <label>Tema dos livros<select data-tr-f="tema"><option value="">Todos os temas</option></select></label>
       <label>Dificuldade<select data-tr-f="dif"><option value="">Todas</option><option value="1">Leve (d1)</option><option value="2">Média (d2)</option><option value="3">Exigente (d3)</option></select></label>
@@ -369,6 +370,7 @@ function pTrilhas(w, id) {
       const xs = todas.filter(x => {
         const busca = [x.t.nome, x.t.desc, ...x.livros.flatMap(b => [b.t, b.a, ...tagsTema(b).map(rotTag)])].join(' ');
         if (q && !norm(busca).includes(q)) return false;
+        if (f.tipo && x.t.tipo !== f.tipo) return false;
         if (f.eixo && !x.livros.some(b => b.eixo === +f.eixo)) return false;
         if (f.tema && !x.livros.some(b => tagsTema(b).includes(f.tema))) return false;
         if (f.dif && !x.livros.some(b => b._d === +f.dif)) return false;
@@ -386,7 +388,7 @@ function pTrilhas(w, id) {
       cobertura.textContent = `Acervo visível em trilhas: ${emTrilha.size} de ${acervo} livros distintos${acervo ? ` (${(100 * emTrilha.size / acervo).toFixed(1).replace('.', ',')}%)` : ''}.`;
       k.sub.textContent = `${xs.length} de ${todas.length} roteiros · eixo, tema e dificuldade: ao menos um livro visível correspondente a cada filtro. Os filtros globais de livros não se aplicam aqui; regras de ocultação continuam valendo e podem ser alteradas nas outras guias.`;
       setHtml(k.corpo, xs.length ? xs.map(x => { const proximo = proximoDaTrilha(x), extra = TRILHAS_LIVRES.has(x.t.tag) ? 'Coleção de escolha livre' : proximo ? 'Próximo disponível: ' + proximo.t : progressoTrilha(x) === 'concluida' ? 'Leitura concluída' : 'Próximo na ordem indisponível ou oculto';
-        return `<button type="button" class="li tr" data-trilha="${x.t.tag}" title="${esc(x.t.nome)}"><span class="tr-n">${x.t.n}</span><span class="li-m"><b>${esc(x.t.nome)}</b><span>${frasesTrilha(x)}</span><span>${esc(extra)}</span></span>${barraTrilha(x)}</button>`; }).join('') : vazioHtml('Nenhuma trilha corresponde aos filtros. Experimente limpar ou mudar a busca.'));
+        return `<button type="button" class="li tr" data-trilha="${x.t.tag}" title="${esc(x.t.nome)}"><span class="tr-n">${x.t.n}</span><span class="li-m"><b>${esc(x.t.nome)}</b><span>${frasesTrilha(x)}</span><span>${esc(extra)}</span></span><span class="pill tr-tipo tr-tipo-${x.t.tipo}">${ROTULO_TRILHA_TIPO[x.t.tipo]}</span>${barraTrilha(x)}</button>`; }).join('') : vazioHtml('Nenhuma trilha corresponde aos filtros. Experimente limpar ou mudar a busca.'));
     };
   } };
 }
@@ -420,13 +422,13 @@ function dlgTrilha(t) {
     const es = x.livros.map(b => b._e);
     const paginas = es.length && es.every(e => e >= 1 && e <= 3) ? es.reduce((n, e) => n + [0, 170, 375, 800][e], 0) : null;
     const proximo = proximoDaTrilha(x), relacionadas = sugestoesTrilha(t);
-    return { x, paraLista, html: `<p class="dlg-sub">${esc(t.desc)}</p>
+    return { x, paraLista, html: `<p class="dlg-sub"><span class="pill tr-tipo tr-tipo-${t.tipo}">${ROTULO_TRILHA_TIPO[t.tipo]}</span> ${esc(t.desc)}</p>
       ${TRILHAS_LIVRES.has(t.tag) ? '<p class="nota">Coleção de escolha livre: os livros podem ser lidos em qualquer ordem.</p>' : ''}
       <p class="nota">${x.livros.length && !TRILHAS_LIVRES.has(t.tag) ? `Porta de entrada: ${esc(x.livros[0].t)}. ` : ''}${ds.length ? `Dificuldade: d${Math.min(...ds)}–d${Math.max(...ds)}${ds.length < x.n ? ' (parcial)' : ''}. ` : ''}${paginas ? `<label>Ritmo: <input data-tr-ritmo type="number" min="1" max="1000" value="30" style="width:5em"> páginas/dia.</label> <span data-tr-tempo data-paginas="${paginas}">Estimativa muito aproximada: ${Math.ceil(paginas / 30)} dias.</span> Calculada por faixas de extensão, não por páginas reais; séries podem durar mais.` : 'Sem estimativa de tempo: faltam dados de extensão.'}${x.esc ? ' Calculado apenas para livros visíveis.' : ''}</p>
       ${proximo ? `<p class="nota">Para começar agora: <button type="button" class="lk" data-livro="${proximo.id}">${esc(proximo.t)}</button> (primeiro não lido disponível).</p>` : ''}
       ${relacionadas.length ? `<p class="nota">Se gostou, siga para: ${relacionadas.map(r => `<button type="button" class="lk" data-tr-rel="${r.tag}">${esc(r.curto)}</button>`).join(' · ')}</p>` : ''}
       <p class="tr-res">${barraTrilha(x)}<span><b>${maiuscula(frasesTrilha(x))}</b></span><span class="tr-a"><button type="button" class="lk" data-tr-tabela>ver na tabela</button><button type="button" class="lk" data-tr-imprimir title="Imprimir esta trilha — a caixa de impressão também salva em PDF">imprimir</button><button type="button" class="lk" data-tr-copiar title="Copiar esta trilha como texto, para colar numa mensagem ou num bloco de notas">copiar</button></span></p>
-      <ol class="tr-l">${x.vis.map((b, i) => { const [cls, rot] = estadoNaTrilha(b); return `<li><button type="button" class="li" data-livro="${b.id}"><span class="tr-n">${i + 1}</span>${capaHtml(b)}<span class="li-m"><b>${esc(b.t)}</b><span>${esc(b.a || 'Autor não informado')}</span></span><span class="pill ${cls}">${rot}</span></button></li>`; }).join('')}</ol>
+      <ol class="tr-l">${x.vis.map((b, i) => { const [cls, rot] = estadoNaTrilha(b); return `<li><button type="button" class="li" data-livro="${b.id}"><span class="tr-n">${i + 1}</span>${capaHtml(b)}<span class="li-m"><b>${esc(b.t)}</b><span>${esc(b.a || 'Autor não informado')}</span></span>${t.tipo === 'hibrida' ? `<span class="pill tr-formato">${b._tipo === 'HQ' ? 'HQ' : 'Livro'}</span>` : ''}<span class="pill ${cls}">${rot}</span></button></li>`; }).join('')}</ol>
       ${x.esc ? `<p class="nota tr-fora">${icone('olhoOff', 14)}<span>${plural(x.esc, 'livro desta trilha não aparece', 'livros desta trilha não aparecem')} aqui: você pediu para ocultar. Para vê-${x.esc === 1 ? 'lo' : 'los'}, use “Ocultar”, na barra de filtros.</span></p>` : ''}
       <p class="nota">${TRILHAS_LIVRES.has(t.tag) ? 'Seleção livre, sem ordem obrigatória.' : 'A ordem é a sugerida no catálogo (catalogo/trilhas.md).'} Clique num livro para abrir a ficha.</p>` };
   };
