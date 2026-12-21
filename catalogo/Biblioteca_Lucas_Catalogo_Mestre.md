@@ -86,7 +86,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | História do Cerco de Lisboa | José Saramago | #F #portugal #romance-historico #d3 #e2 #tenho-fisico #trilha-catedrais-e-cortes |
 | A Peste | Albert Camus | #F #existencialismo #etica #classico #d2 #e2 #tenho-fisico #q-morte-e-finitude |
 | O Xamã | Noah Gordon | #F #romance-historico #medicina #d1 #e3 #tenho-fisico #tenho-digital #rel-cornwell #trilha-bisturi-e-fe |
-| O Profeta | Khalil Gibran | #F #poesia #espiritualidade #classico #d1 #e1 #tenho-fisico #q-sentido-e-como-viver #clima-contemplativo #trilha-sentido-e-como-viver #trilha-silencio-e-consciencia |
+| O Profeta | Khalil Gibran | #F #poesia #espiritualidade #classico #d1 #e1 #tenho-fisico #q-sentido-e-como-viver #clima-contemplativo #trilha-silencio-e-consciencia |
 | Megalomania de Freud | Israel Rosenfield | #F #psicanalise #d2 #e1 #tenho-fisico |
 | Mentiras no Divã | Irvin D. Yalom | #F #psicologia #d1 #e2 #tenho-fisico #rel-yalom |
 | Mamãe e o Sentido da Vida | Irvin D. Yalom | #F #psicologia #existencialismo #contos #d1 #e2 #tenho-fisico #rel-yalom #q-sentido-e-como-viver #trilha-sentido-e-como-viver |
@@ -156,7 +156,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 |---|---|---|
 | Os Imortais | Paulliny Tort | #F #pre-historia #neandertal #BR #contemporaneo #d3 #e2 #top #rel-imortais #tenho-digital #q-o-que-e-humano #trilha-origens |
 | Os Herdeiros | William Golding | #F #pre-historia #neandertal #classico #d3 #e1 #rel-imortais #tenho-digital #q-o-que-e-humano #q-alteridade-e-contato #papel-leitura-relampago #trilha-origens |
-| Erva Brava | Paulliny Tort | #F #BR #contemporaneo #d2 #e2 #rel-imortais #tenho-digital |
+| Erva Brava | Paulliny Tort | #F #BR #contemporaneo #d2 #e2 #rel-imortais #tenho-digital #trilha-porto-alegre-hoje |
 | Senhor das Moscas | William Golding | #F #politica #classico #d2 #e1 #rel-imortais #tenho-digital #q-o-que-e-humano #q-natureza-e-civilizacao #cenario-ilha-e-isolamento |
 | O Clã do Urso das Cavernas (Ayla, a Filha das Cavernas) | Jean M. Auel | #F #pre-historia #neandertal #d1 #e3 #top #rel-imortais #q-o-que-e-humano #papel-porta-de-entrada #trilha-origens |
 | A Guerra do Fogo | J.-H. Rosny | #F #pre-historia #classico #d2 #e1 #rel-imortais |
@@ -170,7 +170,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Neandertal: À Procura de Genomas Perdidos | Svante Pääbo | #NF #ciencia #neandertal #biologia #pre-historia #d2 #e2 #rel-imortais #q-o-que-e-humano #trilha-origens |
 | Kindred: Neanderthal Life, Love, Death and Art | Rebecca Wragg Sykes | #NF #neandertal #ciencia #sem-pt #pre-historia #d2 #e2 #rel-imortais #q-o-que-e-humano #trilha-origens |
 | Sapiens: Uma Breve História da Humanidade | Yuval Noah Harari | #NF #historia #antropologia #d1 #e2 #rel-imortais #tenho-digital #q-o-que-e-humano #q-natureza-e-civilizacao #papel-porta-de-entrada #papel-contraponto #trilha-portas-de-entrada |
-| Armas, Germes e Aço | Jared Diamond | #NF #historia #antropologia #d2 #e3 #q-natureza-e-civilizacao |
+| Armas, Germes e Aço | Jared Diamond | #NF #historia #antropologia #d2 #e3 #q-natureza-e-civilizacao #trilha-geopolitica |
 | Círculo dos Dias | Ken Follett | #F #pre-historia #romance-historico #d1 #e2 #rel-cornwell #clima-aventura #ponte-historia-e-ficcao |
 
 ---
@@ -193,7 +193,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | O Problema dos Três Corpos | Cixin Liu | #F #ficcao-cientifica #asia #d2 #e2 #tenho-digital #clima-cerebral #cenario-espaco-profundo #trilha-ficcao-cientifica-classica #trilha-leste-asiatico |
 | Androides Sonham com Ovelhas Elétricas? | Philip K. Dick | #F #ficcao-cientifica #consciencia #classico #d1 #e1 #tenho-digital #q-o-que-e-humano #ponte-ia-e-humanidade #cenario-futuro-proximo #trilha-do-texto-aos-quadrinhos #trilha-ficcao-cientifica-de-gente |
 | O Homem do Castelo Alto | Philip K. Dick | #F #historia-alternativa #classico #d2 #e2 #q-realidade-e-percepcao |
-| Solaris | Stanisław Lem | #F #ficcao-cientifica #consciencia #filosofia #classico #d2 #e2 #top #rel-imortais #tenho-digital #q-o-que-e-humano #q-realidade-e-percepcao #q-alteridade-e-contato #clima-onirico #papel-ponte #ponte-literatura-e-neurociencia #ponte-ficcao-e-filosofia #cenario-espaco-profundo #trilha-alteridade #trilha-cerebro-no-acervo #trilha-ficcao-cientifica-classica #trilha-mente-e-cerebro |
+| Solaris | Stanisław Lem | #F #ficcao-cientifica #consciencia #filosofia #classico #d2 #e2 #top #rel-imortais #tenho-digital #q-o-que-e-humano #q-realidade-e-percepcao #q-alteridade-e-contato #clima-onirico #papel-ponte #ponte-literatura-e-neurociencia #ponte-ficcao-e-filosofia #cenario-espaco-profundo #trilha-alteridade #trilha-ficcao-cientifica-classica #trilha-mente-e-cerebro |
 | A Mão Esquerda da Escuridão | Ursula K. Le Guin | #F #ficcao-cientifica #genero #antropologia #classico #d2 #e2 #rel-imortais #tenho-digital #q-alteridade-e-contato #trilha-alteridade #trilha-le-guin-mundos-e-ideias |
 | Os Despossuídos | Ursula K. Le Guin | #F #ficcao-cientifica #politica #utopia #classico #d2 #e2 #rel-imortais #tenho-digital #q-alteridade-e-contato #ponte-ficcao-e-filosofia #cenario-espaco-profundo #trilha-ficcao-cientifica-de-gente #trilha-le-guin-mundos-e-ideias |
 | Floresta é o Nome do Mundo | Ursula K. Le Guin | #F #ficcao-cientifica #colonialismo #ecologia #classico #d1 #e1 #rel-imortais #tenho-digital #q-alteridade-e-contato #q-natureza-e-civilizacao #ponte-ecologia-e-colonialismo #trilha-alteridade #trilha-le-guin-mundos-e-ideias |
@@ -264,9 +264,9 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Madame Bovary | Gustave Flaubert | #F #classico #d2 #e2 |
 | Os Miseráveis | Victor Hugo | #F #classico #d2 #e3 |
 | Em Busca do Tempo Perdido | Marcel Proust | #F #memoria #classico #d3 #e3 #q-memoria-e-esquecimento #papel-desafio |
-| O Estrangeiro | Albert Camus | #F #existencialismo #classico #d1 #e1 #top #tenho-digital #q-culpa-e-justica #papel-leitura-relampago #ponte-ficcao-e-filosofia #trilha-relampago |
+| O Estrangeiro | Albert Camus | #F #existencialismo #classico #d1 #e1 #top #tenho-digital #q-culpa-e-justica #papel-leitura-relampago #ponte-ficcao-e-filosofia #trilha-existencialismo-e-liberdade #trilha-relampago |
 | A Queda | Albert Camus | #F #existencialismo #etica #classico #d2 #e1 #q-culpa-e-justica #papel-leitura-relampago #ponte-ficcao-e-filosofia |
-| A Náusea | Jean-Paul Sartre | #F #existencialismo #classico #d2 #e2 #top #clima-claustrofobico #ponte-ficcao-e-filosofia #tenho-digital |
+| A Náusea | Jean-Paul Sartre | #F #existencialismo #classico #d2 #e2 #top #clima-claustrofobico #ponte-ficcao-e-filosofia #tenho-digital #trilha-existencialismo-e-liberdade |
 | A Metamorfose | Franz Kafka | #F #existencialismo #classico #d2 #e1 #lido #clima-claustrofobico #papel-leitura-relampago #trilha-relampago |
 | O Processo | Franz Kafka | #F #existencialismo #politica #classico #d2 #e2 #tenho-digital #q-liberdade-e-obediencia #q-culpa-e-justica #clima-claustrofobico |
 | A Montanha Mágica | Thomas Mann | #F #classico #d3 #e3 #papel-desafio |
@@ -318,7 +318,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | O Túnel | Ernesto Sabato | #F #latam #psicologia #classico #d1 #e1 #clima-claustrofobico #papel-leitura-relampago |
 | Grande Sertão: Veredas | João Guimarães Rosa | #F #BR #classico #d3 #e3 #top #clima-onirico #papel-desafio #cenario-sertao-e-nordeste #trilha-realismo-magico |
 | Vidas Secas | Graciliano Ramos | #F #BR #classico #d1 #e1 #q-poder-e-violencia #papel-leitura-relampago #cenario-sertao-e-nordeste |
-| A Paixão Segundo G.H. | Clarice Lispector | #F #BR #existencialismo #d3 #e1 #top #q-identidade-e-eu #ponte-literatura-e-neurociencia #tenho-digital |
+| A Paixão Segundo G.H. | Clarice Lispector | #F #BR #existencialismo #d3 #e1 #top #q-identidade-e-eu #ponte-literatura-e-neurociencia #tenho-digital #trilha-existencialismo-e-liberdade |
 | Memórias Póstumas de Brás Cubas | Machado de Assis | #F #BR #classico #d2 #e1 #tenho-digital #clima-subversivo #clima-comico #papel-leitura-relampago |
 | Dom Casmurro | Machado de Assis | #F #BR #classico #d1 #e1 #papel-leitura-relampago |
 | O Cortiço | Aluísio Azevedo | #F #BR #classico #d1 #e1 |
@@ -530,7 +530,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Apologia de Sócrates | Platão | #NF #filosofia #antiguidade #classico #d2 #e1 #tenho-digital #papel-fonte-primaria #trilha-filosofia-em-doses |
 | O Banquete | Platão | #NF #filosofia #antiguidade #classico #d2 #e1 #tenho-digital |
 | Ética a Nicômaco | Aristóteles | #NF #filosofia #etica #antiguidade #classico #d3 #e2 #q-sentido-e-como-viver |
-| Meditações | Marco Aurélio | #NF #filosofia #etica #roma #classico #antiguidade #d1 #e1 #top #tenho-digital #q-sentido-e-como-viver #clima-contemplativo #papel-porta-de-entrada #trilha-filosofia-em-doses #trilha-roma-no-acervo #trilha-roma-por-dentro |
+| Meditações | Marco Aurélio | #NF #filosofia #etica #roma #classico #antiguidade #d1 #e1 #top #tenho-digital #q-sentido-e-como-viver #clima-contemplativo #papel-porta-de-entrada #trilha-filosofia-em-doses #trilha-roma-por-dentro |
 | Cartas a Lucílio | Sêneca | #NF #filosofia #etica #roma #classico #antiguidade #d1 #e2 #q-sentido-e-como-viver #trilha-roma-por-dentro |
 | Manual de Epicteto | Epicteto | #NF #filosofia #etica #roma #classico #antiguidade #d1 #e1 #q-sentido-e-como-viver #clima-contemplativo #papel-leitura-relampago |
 | Ensaios | Michel de Montaigne | #NF #filosofia #classico #d2 #e3 |
@@ -546,10 +546,10 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Temor e Tremor | Søren Kierkegaard | #NF #filosofia #religiao #classico #d3 #e1 #q-fe-e-duvida |
 | Genealogia da Moral | Friedrich Nietzsche | #NF #filosofia #etica #classico #d3 #e1 #top #tenho-digital #trilha-yalom-nietzsche |
 | Crepúsculo dos Ídolos | Friedrich Nietzsche | #NF #filosofia #classico #d3 #e1 #tenho-digital #trilha-filosofia-em-doses |
-| O Mito de Sísifo | Albert Camus | #NF #filosofia #existencialismo #classico #d2 #e1 #top #tenho-digital #q-sentido-e-como-viver #papel-porta-de-entrada #trilha-filosofia-em-doses #trilha-finitude |
+| O Mito de Sísifo | Albert Camus | #NF #filosofia #existencialismo #classico #d2 #e1 #top #tenho-digital #q-sentido-e-como-viver #papel-porta-de-entrada #trilha-existencialismo-e-liberdade #trilha-filosofia-em-doses #trilha-finitude |
 | O Existencialismo é um Humanismo | Jean-Paul Sartre | #NF #existencialismo #classico #d2 #e1 #papel-porta-de-entrada |
-| Por uma Moral da Ambiguidade | Simone de Beauvoir | #NF #existencialismo #etica #classico #d2 #e1 #top #tenho-digital #trilha-corpo-genero-poder |
-| Em Busca de Sentido | Viktor Frankl | #NF #existencialismo #psicologia #testemunho #classico #psicologia-humanista #d1 #e1 #top #q-sentido-e-como-viver #clima-emocionante #papel-porta-de-entrada #cenario-guerra-mundial #tenho-digital #trilha-finitude #trilha-relampago |
+| Por uma Moral da Ambiguidade | Simone de Beauvoir | #NF #existencialismo #etica #classico #d2 #e1 #top #tenho-digital #trilha-corpo-genero-poder #trilha-existencialismo-e-liberdade |
+| Em Busca de Sentido | Viktor Frankl | #NF #existencialismo #psicologia #testemunho #classico #psicologia-humanista #d1 #e1 #top #q-sentido-e-como-viver #clima-emocionante #papel-porta-de-entrada #cenario-guerra-mundial #tenho-digital #trilha-existencialismo-e-liberdade #trilha-finitude #trilha-relampago |
 | A Coragem de Ser | Paul Tillich | #NF #existencialismo #religiao #classico #d3 #e1 #q-fe-e-duvida |
 | Uma Breve Introdução à Filosofia | Thomas Nagel | #NF #filosofia #introducao #d1 #e1 #papel-porta-de-entrada |
 | O Sentido da Vida: Uma Breve Introdução | Terry Eagleton | #NF #filosofia #introducao #d1 #e1 #q-sentido-e-como-viver |
@@ -579,13 +579,13 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 
 | Título | Autor | Tags |
 |---|---|---|
-| O Erro de Descartes | António Damásio | #NF #neurociencia #consciencia #d2 #e2 #tenho-digital #papel-ponte #ponte-literatura-e-neurociencia #trilha-cerebro-no-acervo #trilha-mente-e-cerebro |
+| O Erro de Descartes | António Damásio | #NF #neurociencia #consciencia #d2 #e2 #tenho-digital #papel-ponte #ponte-literatura-e-neurociencia #trilha-filosofia-da-ciencia #trilha-mente-e-cerebro |
 | A Consciência Explicada | Daniel C. Dennett | #NF #consciencia #filosofia #d3 #e3 #trilha-mente-e-cerebro |
 | O Eu e Seu Cérebro | Karl Popper e John Eccles | #NF #consciencia #neurociencia #classico #d3 #e3 |
 | The Conscious Mind | David J. Chalmers | #NF #consciencia #filosofia #sem-pt #d3 #e3 #papel-desafio |
 | Reality+ | David J. Chalmers | #NF #consciencia #filosofia #ia #tecnologia #d2 #e3 #q-realidade-e-percepcao |
 | The Mind's I | Douglas Hofstadter e Daniel Dennett | #NF #consciencia #ia #sem-pt #tecnologia #d2 #e2 |
-| Gödel, Escher, Bach | Douglas Hofstadter | #NF #consciencia #ciencia #linguagem #matematica #d3 #e3 #q-realidade-e-percepcao #clima-cerebral #papel-desafio #papel-ponte #trilha-mente-e-cerebro |
+| Gödel, Escher, Bach | Douglas Hofstadter | #NF #consciencia #ciencia #linguagem #matematica #d3 #e3 #q-realidade-e-percepcao #clima-cerebral #papel-desafio #papel-ponte #trilha-filosofia-da-ciencia #trilha-mente-e-cerebro |
 | Being You | Anil Seth | #NF #consciencia #neurociencia #sem-pt #d2 #e2 #q-identidade-e-eu #q-realidade-e-percepcao #trilha-mente-e-cerebro |
 | O Túnel do Ego | Thomas Metzinger | #NF #consciencia #filosofia #d3 #e2 #q-identidade-e-eu #trilha-mente-e-cerebro |
 | Surfing Uncertainty | Andy Clark | #NF #neurociencia #consciencia #sem-pt #d3 #e3 |
@@ -609,7 +609,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Título | Autor | Tags |
 |---|---|---|
 | Origens do Totalitarismo | Hannah Arendt | #NF #politica #autoritarismo #classico #d3 #e3 #top #rel-fromm #tenho-digital #q-liberdade-e-obediencia #papel-desafio #cenario-guerra-mundial #trilha-liberdade-e-autoritarismo |
-| A Condição Humana | Hannah Arendt | #NF #filosofia #politica #classico #d3 #e2 #top #tenho-digital |
+| A Condição Humana | Hannah Arendt | #NF #filosofia #politica #classico #d3 #e2 #top #tenho-digital #trilha-existencialismo-e-liberdade |
 | Eichmann em Jerusalém | Hannah Arendt | #NF #politica #etica #testemunho #classico #d2 #e2 #q-liberdade-e-obediencia #q-culpa-e-justica #cenario-guerra-mundial #trilha-liberdade-e-autoritarismo |
 | Sobre a Violência | Hannah Arendt | #NF #politica #classico #d2 #e1 #q-poder-e-violencia |
 | O Medo à Liberdade | Erich Fromm | #NF #psicologia #autoritarismo #classico #psicologia-social #d2 #e2 #top #rel-fromm #q-liberdade-e-obediencia #ponte-psicanalise-e-politica #tenho-digital #trilha-liberdade-e-autoritarismo |
@@ -731,7 +731,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | O Mundo Assombrado pelos Demônios | Carl Sagan | #NF #ciencia #filosofia #classico #d1 #e2 #top #tenho-digital #papel-contraponto #ponte-ciencia-e-fe #trilha-fronteiras-do-inexplicavel |
 | O Senhor Está Brincando, Sr. Feynman! | Richard Feynman | #NF #ciencia #biografia #humor #fisica #d1 #e2 #clima-comico |
 | A Falsa Medida do Homem | Stephen Jay Gould | #NF #ciencia #historia #classico #biologia #psicometria #d2 #e2 #tenho-digital #papel-ponte #trilha-evolucao |
-| A Estrutura das Revoluções Científicas | Thomas S. Kuhn | #NF #ciencia #filosofia #classico #d2 #e1 #top #papel-ponte #tenho-digital |
+| A Estrutura das Revoluções Científicas | Thomas S. Kuhn | #NF #ciencia #filosofia #classico #d2 #e1 #top #papel-ponte #tenho-digital #trilha-filosofia-da-ciencia |
 | O Cisne Negro | Nassim Taleb | #NF #ciencia #economia #d2 #e2 |
 | Uma Breve História do Tempo | Stephen Hawking | #NF #ciencia #fisica #d2 #e1 #tenho-digital #trilha-do-quark-ao-cosmos |
 | Uma Breve História de Quase Tudo | Bill Bryson | #NF #ciencia #humor #d1 #e3 #clima-comico #papel-porta-de-entrada |
@@ -783,7 +783,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | A Cura de Schopenhauer | Irvin D. Yalom | #F #filosofia #psicologia #d1 #e2 #rel-yalom #clima-cerebral #ponte-ficcao-e-filosofia #trilha-yalom-nietzsche |
 | A Arte de Amar | Erich Fromm | #NF #psicologia #classico #d1 #e1 #rel-fromm #tenho-digital |
 | Flow | Mihaly Csikszentmihalyi | #NF #psicologia #psicologia-humanista #d1 #e2 #q-sentido-e-como-viver |
-| O Carrasco do Amor | Irvin D. Yalom | #NF #psicologia #existencialismo #d1 #e2 #rel-yalom #papel-porta-de-entrada #tenho-digital #trilha-formacao-do-terapeuta |
+| O Carrasco do Amor | Irvin D. Yalom | #NF #psicologia #existencialismo #d1 #e2 #rel-yalom #papel-porta-de-entrada #tenho-digital #trilha-existencialismo-e-liberdade #trilha-formacao-do-terapeuta |
 | Uma Hora de Conexão | Irvin D. Yalom e Benjamin Yalom | #NF #psicologia #existencialismo #d1 #e2 #rel-yalom #q-sentido-e-como-viver #trilha-formacao-do-terapeuta |
 | Análise | Vera Iaconelli | #NF #psicanalise #biografia #BR #d1 #e1 #q-identidade-e-eu #tenho-digital #trilha-psicanalise-em-degraus |
 | Tornar-se Negro | Neusa Santos Souza | #NF #psicanalise #raca #BR #classico #d2 #e1 #q-identidade-e-eu #ponte-psicanalise-e-politica |
@@ -820,7 +820,7 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Orixás | Pierre Verger | #NF #umbanda #antropologia #arte #d2 #e2 #trilha-terreiro-e-encruzilhada |
 | Os Nagô e a Morte | Juana Elbein dos Santos | #NF #umbanda #antropologia #morte #BR #d3 #e2 #q-morte-e-finitude #trilha-terreiro-e-encruzilhada |
 | O Espírito da Intimidade | Sobonfu Somé | #NF #espiritualidade #africa #antropologia #d2 #e2 |
-| Bhagavad Gita | (tradição hindu) | #NF #oriental #espiritualidade #classico #d2 #e1 #top #tenho-digital #clima-contemplativo #papel-porta-de-entrada #papel-fonte-primaria #trilha-portas-de-entrada #trilha-silencio-e-consciencia |
+| Bhagavad Gita | (tradição hindu) | #NF #oriental #espiritualidade #classico #d2 #e1 #top #tenho-digital #clima-contemplativo #papel-porta-de-entrada #papel-fonte-primaria #trilha-silencio-e-consciencia |
 | Os Upanixades | (tradição hindu) | #NF #oriental #filosofia #classico #d3 #e2 #papel-fonte-primaria |
 | Yoga Sutras de Patanjali | Patanjali | #NF #oriental #mistica #classico #d3 #e1 #papel-fonte-primaria |
 | Tao Te Ching | Lao Tsé | #NF #oriental #filosofia #classico #d2 #e1 #clima-contemplativo #papel-fonte-primaria |
@@ -979,7 +979,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Deadpool vs. Velho Logan | Declan Shalvey e Mike Henderson | #HQ #super-herois #d1 #e1 #tenho-digital |
 | Death Dealer: Mercador da Morte | Mitch Iverson e Stefano Martino | #HQ #fantasia #d1 #e1 #tenho-digital |
 | Depois do Incal | Alejandro Jodorowsky e Moebius | #HQ #ficcao-cientifica #d2 #e1 #tenho-digital |
-| Deuses Americanos (em quadrinhos) | Neil Gaiman, P. Craig Russell e Scott Hampton | #HQ #fantasia #adaptacao #d1 #e3 #tenho-digital |
+| Deuses Americanos (em quadrinhos) | Neil Gaiman, P. Craig Russell e Scott Hampton | #HQ #fantasia #adaptacao #d1 #e3 #tenho-digital #trilha-hqs-alem-do-canone |
 | Dinossauros! | Arthur C. Clarke | #F #ficcao-cientifica #antologia #contos #d1 #e2 #rel-asimov-clarke #tenho-digital |
 | Doadores de Sono | Karen Russell | #F #ficcao-cientifica #distopia #d2 #e1 #tenho-digital |
 | Doutor Destino | Christopher Cantwell e Salvador Larroca | #HQ #super-herois #d1 #e2 #tenho-digital |
@@ -1004,7 +1004,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Ficção de Polpa: Aventura! | Samir Machado de Machado (org.) | #F #antologia #contos #aventura #BR #d1 #e2 #tenho-digital |
 | Ficção de Polpa, vol. 1 | Samir Machado de Machado (org.) | #F #antologia #contos #ficcao-cientifica #horror #BR #d1 #e2 #tenho-digital #trilha-polpa-e-espada |
 | Filhos da Degradação | Felipe Castilho | #F #fantasia #BR #d1 #e2 #tenho-digital |
-| Forward | Blake Crouch, N.K. Jemisin e Veronica Roth | #F #contos #ficcao-cientifica #antologia #d1 #e1 #tenho-digital |
+| Forward | Blake Crouch, N.K. Jemisin e Veronica Roth | #F #contos #ficcao-cientifica #antologia #d1 #e1 #tenho-digital #trilha-thrillers-de-ideias |
 | Fumaça e Espelhos | Neil Gaiman | #F #contos #fantasia #horror #d1 #e2 #tenho-digital |
 | Galápagos | Kurt Vonnegut | #F #ficcao-cientifica #humor #d2 #e2 #tenho-digital |
 | Gamora | Nicole Perlman e Marco Checchetto | #HQ #super-herois #ficcao-cientifica #d1 #e1 #tenho-digital |
@@ -1106,7 +1106,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Os Cem Mil Reinos (Trilogia Legado, vol. 1) | N.K. Jemisin | #F #fantasia #d1 #e2 #tenho-digital |
 | Os Fabulosos X-Men | Vários autores | #HQ #super-herois #d1 #e2 #tenho-digital |
 | Os Futuros de Liu Cixin | Liu Cixin e outros | #HQ #ficcao-cientifica #adaptacao #asia #d1 #e3 #tenho-digital |
-| Os Invisíveis | Grant Morrison | #HQ #ficcao-cientifica #fantasia #d3 #e3 #tenho-digital |
+| Os Invisíveis | Grant Morrison | #HQ #ficcao-cientifica #fantasia #d3 #e3 #tenho-digital #trilha-hqs-alem-do-canone |
 | Os Pequenos Guardiões | David Petersen | #HQ #fantasia #aventura #d1 #e2 #tenho-digital |
 | Os Reinos Partidos (Trilogia Legado, vol. 2) | N.K. Jemisin | #F #fantasia #d1 #e2 #tenho-digital |
 | Patrulha do Destino | Vários autores | #HQ #super-herois #d2 #e3 #tenho-digital |
@@ -1127,7 +1127,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Ronin | Frank Miller | #HQ #ficcao-cientifica #classico #d2 #e2 #tenho-digital |
 | Saga | Brian K. Vaughan e Fiona Staples | #HQ #ficcao-cientifica #fantasia #d1 #e3 #tenho-digital |
 | Saída Estratégica | Martha Wells | #F #ficcao-cientifica #d1 #e1 #tenho-digital |
-| Sandman | Neil Gaiman | #HQ #fantasia #horror #mitologia #classico #d2 #e3 #tenho-digital #trilha-mitos-e-herois #trilha-quadrinhos-para-gente-grande |
+| Sandman | Neil Gaiman | #HQ #fantasia #horror #mitologia #classico #d2 #e3 #tenho-digital #trilha-hqs-alem-do-canone #trilha-mitos-e-herois #trilha-quadrinhos-para-gente-grande |
 | Santuário dos Ventos | George R.R. Martin | #F #fantasia #ficcao-cientifica #d1 #e2 #tenho-digital |
 | Self/Made | Mathieu Groux e Eduardo Ferigato | #HQ #ficcao-cientifica #fantasia #d1 #e1 #tenho-digital |
 | Senhor da Luz | Roger Zelazny | #F #ficcao-cientifica #fantasia #classico #d3 #e2 #tenho-digital |
@@ -1171,7 +1171,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Uma Desolação Chamada Paz | Arkady Martine | #F #ficcao-cientifica #d2 #e2 #tenho-digital |
 | Uma Lembrança Chamada Império | Arkady Martine | #F #ficcao-cientifica #d2 #e2 #tenho-digital |
 | Utopia | Thomas More | #F #utopia #filosofia #politica #classico #d2 #e1 #tenho-digital |
-| V de Vingança | Alan Moore e David Lloyd | #HQ #distopia #politica #classico #d2 #e2 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| V de Vingança | Alan Moore e David Lloyd | #HQ #distopia #politica #classico #d2 #e2 #tenho-digital #trilha-hqs-alem-do-canone #trilha-quadrinhos-para-gente-grande |
 | Vencer o Dragão | Barbara Hambly | #F #fantasia #d1 #e2 #tenho-digital |
 | Viagem ao Centro da Terra (em quadrinhos) | Júlio Verne | #HQ #adaptacao #ficcao-cientifica #aventura #classico #d1 #e1 #tenho-digital |
 | Viagem Fantástica | Isaac Asimov | #F #ficcao-cientifica #classico #d1 #e2 #rel-asimov-clarke #tenho-digital |
@@ -1182,7 +1182,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Vingadores vs. X-Men | Vários autores | #HQ #super-herois #d1 #e2 #tenho-digital |
 | Vingadores vs. X-Men: Consequências | Kieron Gillen | #HQ #super-herois #d1 #e1 #tenho-digital |
 | Walden II: Uma Sociedade do Futuro | B.F. Skinner | #F #behaviorismo #utopia #classico #d2 #e2 #tenho-digital |
-| Watchmen | Alan Moore e Dave Gibbons | #HQ #super-herois #politica #classico #d3 #e2 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| Watchmen | Alan Moore e Dave Gibbons | #HQ #super-herois #politica #classico #d3 #e2 #tenho-digital #trilha-hqs-alem-do-canone #trilha-quadrinhos-para-gente-grande |
 | Wayne de Gotham | Tracy Hickman | #F #super-herois #d1 #e2 #tenho-digital |
 | Wild Cards: O Começo de Tudo | George R.R. Martin (org.) | #F #contos #ficcao-cientifica #super-herois #antologia #d1 #e2 #tenho-digital |
 | WildC.A.T.s/X-Men | Vários autores | #HQ #super-herois #d1 #e1 #tenho-digital |
@@ -1366,7 +1366,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Divertida Mente: Conduzida pelas Emoções | Elise Allen | #F #d1 #e1 #tenho-digital |
 | Homens sem Mulheres | Haruki Murakami | #F #contos #asia #d2 #e1 #tenho-digital |
 | Jerusalém | Alan Moore | #F #fantasia #contemporaneo #d3 #e3 #tenho-digital |
-| Mas em que mundo tu vive | José Falero | #F #contos #tenho-digital |
+| Mas em que mundo tu vive | José Falero | #F #contos #tenho-digital #trilha-porto-alegre-hoje |
 | Meridiano de Sangue | Cormac McCarthy | #F #faroeste #classico #d3 #e2 #tenho-digital |
 | Meu Amigo Dahmer | Derf Backderf | #HQ #biografia #d1 #e1 #tenho-digital |
 | Nossa Senhora do Nilo | Scholastique Mukasonga | #F #contemporaneo #africa #d2 #e1 #tenho-digital |
@@ -1481,7 +1481,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Crise | Robin Cook | #F #thriller #thriller-medico #d1 #e2 #tenho-digital |
 | Cura Fatal | Robin Cook | #F #thriller #thriller-medico #d1 #e2 #tenho-digital |
 | Dias Perfeitos | Raphael Montes | #F #thriller #BR #d1 #e2 #tenho-digital #trilha-crime-a-brasileira |
-| Do Inferno | Alan Moore e Eddie Campbell | #HQ #policial #romance-historico #horror #d3 #e3 #tenho-digital #trilha-quadrinhos-para-gente-grande |
+| Do Inferno | Alan Moore e Eddie Campbell | #HQ #policial #romance-historico #horror #d3 #e3 #tenho-digital #trilha-hqs-alem-do-canone #trilha-quadrinhos-para-gente-grande |
 | Dolores Claiborne | Stephen King | #F #thriller #d1 #e2 #tenho-digital |
 | Esfinge | Robin Cook | #F #thriller #aventura #d1 #e2 #tenho-digital |
 | Eu Sou a Lenda | Richard Matheson | #F #horror #ficcao-cientifica #classico #d1 #e1 #tenho-digital |
@@ -1491,7 +1491,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | H.P. Lovecraft, vol. 2: Miskatonic Edition | H.P. Lovecraft | #F #horror #lovecraftiano #contos #classico #d2 #e3 #rel-widows-bay #tenho-digital |
 | Hailstone | Rafael Scavone e Rafael de Latorre | #HQ #horror #faroeste #BR #d1 #e1 #tenho-digital |
 | Hellblazer | Vários autores | #HQ #horror #d2 #e3 #tenho-digital |
-| Hellboy | Mike Mignola | #HQ #horror #fantasia #d1 #e3 #tenho-digital |
+| Hellboy | Mike Mignola | #HQ #horror #fantasia #d1 #e3 #tenho-digital #trilha-hqs-alem-do-canone |
 | Hellraiser | Vários autores | #HQ #horror #d1 #e2 #tenho-digital |
 | Hex | Thomas Olde Heuvelt | #F #horror #d1 #e2 #tenho-digital |
 | Histórias Extraordinárias | Edgar Allan Poe | #F #contos #horror #misterio #classico #d2 #e2 #tenho-digital |
@@ -1546,7 +1546,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Tormenta | C.J. Tudor | #F #thriller #horror #d1 #e2 #tenho-digital |
 | Torso | Brian Michael Bendis e Marc Andreyko | #HQ #policial #romance-historico #d2 #e2 #tenho-digital |
 | Trilogia Lovecraft | (autor não informado) | #HQ #horror #lovecraftiano #d1 #e2 #verificar #tenho-digital |
-| Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque | #HQ #misterio #lovecraftiano #adaptacao #d1 #e1 #tenho-digital |
+| Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque | #HQ #misterio #lovecraftiano #adaptacao #d1 #e1 #tenho-digital #trilha-hqs-alem-do-canone |
 | Um Passeio no Inferno | Garth Ennis e Goran Sudžuka | #HQ #horror #policial #d2 #e2 #tenho-digital |
 | Uma Família Feliz | Raphael Montes | #F #thriller #BR #d1 #e2 #tenho-digital #trilha-crime-a-brasileira |
 | Vendemos Nossas Almas | Grady Hendrix | #F #horror #d1 #e2 #tenho-digital |
@@ -1587,7 +1587,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | A Filosofia Perene | Humberto Schubert Coelho | #NF #filosofia #religiao #mistica #d2 #e2 #tenho-digital |
 | A Guerra dos Tronos e a Filosofia | William Irwin | #NF #filosofia #arte #d1 #e2 #tenho-digital |
 | A História da Filosofia para Quem Tem Pressa | Lesley Levene | #NF #filosofia #introducao #d1 #e1 #tenho-digital |
-| A Navalha de Ockham: O Princípio Filosófico que Libertou a Ciência e Ajudou a Explicar o Universo | Johnjoe McFadden | #NF #filosofia #ciencia #historia #d2 #e2 #tenho-digital |
+| A Navalha de Ockham: O Princípio Filosófico que Libertou a Ciência e Ajudou a Explicar o Universo | Johnjoe McFadden | #NF #filosofia #ciencia #historia #d2 #e2 #tenho-digital #trilha-filosofia-da-ciencia |
 | A Sociedade da Transparência | Byung-Chul Han | #NF #filosofia #d2 #e1 #tenho-digital |
 | A Teoria Crítica | Marcos Nobre | #NF #filosofia #introducao #politica #d2 #e1 #tenho-digital |
 | A Virtude do Egoísmo | Ayn Rand | #NF #filosofia #etica #politica #d2 #e1 #tenho-digital |
@@ -1635,7 +1635,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Filosofia Antiga (Série Investigação Filosófica) | Vários autores | #NF #filosofia #antiguidade #d3 #e2 #tenho-digital |
 | Filosofia Antiga: Uma Introdução Contemporânea | Christopher Shields | #NF #filosofia #antiguidade #introducao #d2 #e2 #tenho-digital |
 | Filosofia da Biologia | Karla Chediak | #NF #filosofia #ciencia #introducao #d2 #e1 #tenho-digital |
-| Filosofia da Ciência | Alberto Oliva | #NF #filosofia #ciencia #introducao #d2 #e1 #tenho-digital |
+| Filosofia da Ciência | Alberto Oliva | #NF #filosofia #ciencia #introducao #d2 #e1 #tenho-digital #trilha-filosofia-da-ciencia |
 | Filosofia da História | Rossano Pecoraro | #NF #filosofia #historia #introducao #d2 #e1 #tenho-digital |
 | Filosofia da Linguagem | Claudio Costa | #NF #filosofia #linguagem #introducao #d2 #e1 #tenho-digital #trilha-linguagem |
 | Filosofia da Mente | Claudio Costa | #NF #filosofia #consciencia #introducao #d2 #e1 #tenho-digital |
@@ -1743,7 +1743,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Teoria do Conhecimento | Alberto Oliva | #NF #filosofia #introducao #d2 #e1 #tenho-digital |
 | Teoria do Conhecimento | Johannes Hessen | #NF #filosofia #d2 #e1 #tenho-digital |
 | Textos Básicos de Ética: De Platão a Foucault | Danilo Marcondes | #NF #filosofia #etica #didatico #d2 #e1 #tenho-digital |
-| Textos Básicos de Filosofia da Ciência: A Revolução Científica | Danilo Marcondes | #NF #filosofia #ciencia #didatico #d2 #e1 #tenho-digital |
+| Textos Básicos de Filosofia da Ciência: A Revolução Científica | Danilo Marcondes | #NF #filosofia #ciencia #didatico #d2 #e1 #tenho-digital #trilha-filosofia-da-ciencia |
 | Textos Básicos de Filosofia: Dos Pré-Socráticos a Wittgenstein | Danilo Marcondes | #NF #filosofia #didatico #d2 #e1 #tenho-digital |
 | Textos Básicos de Linguagem: De Platão a Foucault | Danilo Marcondes | #NF #filosofia #linguagem #didatico #d2 #e1 #tenho-digital #trilha-linguagem |
 | Textos Selecionados de Filosofia Latino-Americana I | Vários autores | #NF #filosofia #latam #d3 #e2 #tenho-digital |
@@ -1919,7 +1919,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Liderar a Mudança | John P. Kotter | #NF #gestao #d1 #e1 #tenho-digital |
 | Manifestações Ideológicas do Autoritarismo Brasileiro | Marilena Chaui | #NF #politica #autoritarismo #BR #d3 #e2 #tenho-digital |
 | Manual de Filosofia Política: A História do Pensamento Político Ocidental | Hugo Brandão | #NF #politica #filosofia #introducao #d2 #e2 #tenho-digital |
-| Marketing 4.0 | Philip Kotler, Hermawan Kartajaya e Iwan Setiawan | #NF #tecnologia #gestao #d1 #e1 #tenho-digital |
+| Marketing 4.0 | Philip Kotler, Hermawan Kartajaya e Iwan Setiawan | #NF #tecnologia #gestao #d1 #e1 #tenho-digital #trilha-produto-projetos-e-gestao |
 | Marketing 5.0: Tecnologia para a Humanidade | Philip Kotler, Hermawan Kartajaya e Iwan Setiawan | #NF #tecnologia #gestao #d1 #e2 #tenho-digital |
 | Marx: Uma Biografia em Quadrinhos | Corinne Maier e Anne Simon | #HQ #biografia #politica #d1 #e1 #tenho-digital |
 | Mensalão: O Julgamento do Maior Caso de Corrupção da História Política Brasileira | Merval Pereira | #NF #politica #BR #d1 #e2 #tenho-digital |
@@ -2042,9 +2042,9 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Conceitos Essenciais da Sociologia | Anthony Giddens e Philip W. Sutton | #NF #sociologia #introducao #didatico #d2 #e2 #tenho-digital #trilha-sociologia-em-degraus |
 | De Pernas pro Ar | Eduardo Galeano | #NF #historia #politica #latam #d1 #e2 #tenho-digital |
 | Eichmann em Jerusalém - Um relato sobre a banalidade do mal | Hannah Arendt | #NF #historia #tenho-digital |
-| Encantamento (sobre política de vida) | Luiz Antonio Simas Luiz Rufino | #NF #tenho-digital |
+| Encantamento (sobre política de vida) | Luiz Antonio Simas Luiz Rufino | #NF #tenho-digital #trilha-terreiro-e-encruzilhada |
 | Evolucionismo Cultural | Celso Castro (org.) | #NF #antropologia #classico #d3 #e1 #tenho-digital |
-| FLECHA NO TEMPO | Luiz Antonio Simas e Luiz Rufino | #NF #tenho-digital |
+| FLECHA NO TEMPO | Luiz Antonio Simas e Luiz Rufino | #NF #tenho-digital #trilha-terreiro-e-encruzilhada |
 | Futebol ao Sol e à Sombra | Eduardo Galeano | #NF #historia #esporte #latam #d1 #e2 #tenho-digital |
 | Futuro Ancestral | Ailton Krenak | #NF #ecologia #antropologia #BR #d1 #e1 #tenho-digital |
 | Grandes Mistérios da História: A Teoria da Conspiração e os Segredos por Trás dos Acontecimentos | Sérgio Pereira Couto | #NF #historia #enigmas #d1 #e1 #tenho-digital |
@@ -2211,7 +2211,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Gödel, Escher, Bach_ Um entrelaçamento de gênios brilhantes | Douglas R. Hofstadter | #NF #tecnologia #verificar #tenho-digital |
 | Guia Brasileiro de Análise de Dados | Cláudio D. Shikida e Leonardo Monasterio | #NF #tecnologia #dados #economia #BR #d2 #e2 #tenho-digital #trilha-dados-na-pratica |
 | Guia de Sobrevivência na Natureza | Dave Canterbury | #NF #didatico #d1 #e2 #tenho-digital |
-| Guia do Scrum | Ken Schwaber e Jeff Sutherland | #NF #tecnologia #gestao #d1 #e1 #tenho-digital |
+| Guia do Scrum | Ken Schwaber e Jeff Sutherland | #NF #tecnologia #gestao #d1 #e1 #tenho-digital #trilha-produto-projetos-e-gestao |
 | Guia Mangá de Banco de Dados | Mana Takahashi e Shoko Azuma | #NF #tecnologia #dados #didatico #d1 #e1 #tenho-digital |
 | Guia Prático de Metodologias Ativas com Uso de Tecnologias Digitais da Informação e Comunicação | Alexandre José de Carvalho Silva | #NF #tecnologia #educacao #d1 #e1 #tenho-digital |
 | Hawking e os Buracos Negros em 90 Minutos | Paul Strathern | #NF #ciencia #fisica #biografia #introducao #d1 #e1 #tenho-digital |
@@ -2223,7 +2223,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Impérios da Comunicação: Do Telefone à Internet, da ATT ao Google | Tim Wu | #NF #tecnologia #historia #economia #d2 #e2 #tenho-digital |
 | Incríveis Passatempos Matemáticos | Ian Stewart | #NF #matematica #d1 #e2 #tenho-digital |
 | Informática: Conceitos Básicos | Fernando Velloso | #NF #tecnologia #didatico #d1 #e2 #tenho-digital |
-| Inspirado: Como Criar Produtos de Tecnologia que os Clientes Amam | Marty Cagan | #NF #tecnologia #gestao #design #d1 #e2 #tenho-digital |
+| Inspirado: Como Criar Produtos de Tecnologia que os Clientes Amam | Marty Cagan | #NF #tecnologia #gestao #design #d1 #e2 #tenho-digital #trilha-produto-projetos-e-gestao |
 | Inteligência Artificial | Cristiano Roberto Franco | #NF #ia #tecnologia #didatico #BR #d2 #e2 #tenho-digital |
 | Inteligência Artificial | George F. Luger | #NF #ia #tecnologia #didatico #d3 #e3 #tenho-digital |
 | Inteligência Artificial | Kai-Fu Lee | #NF #ia #tecnologia #geopolitica #d1 #e2 #tenho-digital |
@@ -2298,7 +2298,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Pandemias: A Humanidade em Risco | Stefan Cunha Ujvari | #NF #ciencia #medicina #BR #d1 #e1 #tenho-digital |
 | Para Explicar o Mundo: A Descoberta da Ciência Moderna | Steven Weinberg | #NF #ciencia #fisica #historia #d2 #e2 #tenho-digital |
 | Pegando Fogo: Por que Cozinhar nos Tornou Humanos | Richard Wrangham | #NF #ciencia #biologia #antropologia #d2 #e2 #tenho-digital #trilha-evolucao |
-| People Analytics para Leigos | Mike West | #NF #tecnologia #dados #gestao #d1 #e2 #tenho-digital |
+| People Analytics para Leigos | Mike West | #NF #tecnologia #dados #gestao #d1 #e2 #tenho-digital #trilha-produto-projetos-e-gestao |
 | Pequenas Maravilhas | Idan Ben-Barak | #NF #ciencia #biologia #d1 #e1 #tenho-digital |
 | Pitágoras e seu Teorema em 90 Minutos | Paul Strathern | #NF #introducao #ciencia #biografia #d1 #e1 #tenho-digital |
 | PL/SQL: Domine a Linguagem do Banco de Dados Oracle | Eduardo Gonçalves | #NF #tecnologia #dados #programacao #didatico #d2 #e2 #tenho-digital |
@@ -2311,12 +2311,12 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Redação Estratégica para UX | Torrey Podmajersky | #NF #tecnologia #design #escrita #d1 #e1 #tenho-digital |
 | Redes de Computadores | José Wagner Bungart | #NF #tecnologia #didatico #d2 #e1 #tenho-digital |
 | Refém do Algoritmo | Madhumita Murgia | #NF #ia #tecnologia #d1 #e2 #tenho-digital |
-| Scrum: A Arte de Fazer o Dobro do Trabalho na Metade do Tempo | Jeff Sutherland | #NF #tecnologia #gestao #d1 #e1 #tenho-digital |
+| Scrum: A Arte de Fazer o Dobro do Trabalho na Metade do Tempo | Jeff Sutherland | #NF #tecnologia #gestao #d1 #e1 #tenho-digital #trilha-produto-projetos-e-gestao |
 | Scrum: Gestão Ágil para Projetos de Sucesso | Rafael Sabbagh | #NF #tecnologia #gestao #d1 #e2 #tenho-digital |
 | Segurança de Redes e Sistemas | Ivo de Carvalho Peixinho | #NF #tecnologia #didatico #d2 #e2 #tenho-digital |
 | Sistemas de Banco de Dados | Ramez Elmasri e Shamkant B. Navathe | #NF #tecnologia #dados #didatico #d3 #e3 #tenho-digital |
 | Sistemas de Gerenciamento de Banco de Dados | Raghu Ramakrishnan e Johannes Gehrke | #NF #tecnologia #dados #didatico #d3 #e3 #tenho-digital |
-| Sprint | Jake Knapp, John Zeratsky e Braden Kowitz | #NF #tecnologia #gestao #design #d1 #e2 #tenho-digital |
+| Sprint | Jake Knapp, John Zeratsky e Braden Kowitz | #NF #tecnologia #gestao #design #d1 #e2 #tenho-digital #trilha-produto-projetos-e-gestao |
 | SQL: Curso Prático | Celso Henrique Poderoso de Oliveira | #NF #tecnologia #dados #programacao #didatico #d2 #e2 #tenho-digital #trilha-dados-na-pratica |
 | SQL: Uma Abordagem para Banco de Dados Oracle | Eduardo Gonçalves | #NF #tecnologia #dados #programacao #didatico #d2 #e2 #tenho-digital |
 | Stephen Hawking: Histórias de Física e de uma Amizade | Leonard Mlodinow | #NF #ciencia #fisica #biografia #d1 #e2 #tenho-digital |
@@ -2325,7 +2325,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Tecnologias de Redes sem Fio | Omar Branquinho | #NF #tecnologia #didatico #d2 #e1 #tenho-digital |
 | The Missing Link: An Introduction to Web Development and Programming | Michael Mendez | #NF #tecnologia #programacao #didatico #d1 #e2 #tenho-digital |
 | Todo Mundo Mente: O que a Internet e os Dados Dizem sobre Quem Realmente Somos | Seth Stephens-Davidowitz | #NF #tecnologia #dados #psicologia #sociologia #d1 #e2 #tenho-digital |
-| Transformação Digital: Repensando o seu Negócio para a Era Digital | David L. Rogers | #NF #tecnologia #gestao #d1 #e2 #tenho-digital |
+| Transformação Digital: Repensando o seu Negócio para a Era Digital | David L. Rogers | #NF #tecnologia #gestao #d1 #e2 #tenho-digital #trilha-produto-projetos-e-gestao |
 | Tudo o que Você Precisa Saber sobre Ciência | Federico Kukso | #NF #ciencia #introducao #d1 #e2 #tenho-digital |
 | Turing e o Computador em 90 Minutos | Paul Strathern | #NF #introducao #ciencia #biografia #tecnologia #d1 #e1 #tenho-digital #trilha-maquinas-que-pensam |
 | Uma Nova História do Tempo | Stephen Hawking e Leonard Mlodinow | #NF #ciencia #fisica #d1 #e1 #tenho-digital |
@@ -2387,7 +2387,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | A Sublimação | Clarissa Metzger | #NF #psicanalise #introducao #BR #d2 #e1 #tenho-digital |
 | A Sublimação | Orlando Cruxên | #NF #psicanalise #psicologia #introducao #BR #d2 #e1 #tenho-digital |
 | A Técnica Pomodoro | Francesco Cirillo | #NF #autoconhecimento #gestao #d1 #e1 #tenho-digital |
-| A Terapia Cognitivo-Comportamental Baseada em Evidências | Deborah Dobson e Keith S. Dobson | #NF #psicologia #tcc #d3 #e2 #tenho-digital |
+| A Terapia Cognitivo-Comportamental Baseada em Evidências | Deborah Dobson e Keith S. Dobson | #NF #psicologia #tcc #d3 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias |
 | A Transferência: Uma Viagem Rumo ao Continente Negro | Denise Maurano | #NF #psicanalise #introducao #d2 #e1 #tenho-digital |
 | Agilidade Emocional | Susan David | #NF #autoconhecimento #psicologia #d1 #e2 #tenho-digital #trilha-habitos-emocoes-relacoes |
 | Além da Ordem: Mais 12 Regras para a Vida | Jordan B. Peterson | #NF #autoconhecimento #psicologia #d2 #e2 #tenho-digital |
@@ -2399,7 +2399,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Análise Psicanalítica de Discursos: Perspectivas Lacanianas | Christian Dunker, Clarice Pimentel Paulon e J. Guillermo Milán-Ramos | #NF #psicanalise #linguagem #BR #d3 #e2 #tenho-digital |
 | Angústia | Sonia Leite | #NF #psicanalise #introducao #BR #d2 #e1 #tenho-digital |
 | Animus e Anima | Emma Jung | #NF #psicologia #psicologia-analitica #genero #classico #d2 #e1 #tenho-digital |
-| Aprendendo a Terapia Cognitivo-Comportamental: Um Guia Ilustrado | Jesse H. Wright, Monica R. Basco e Michael E. Thase | #NF #psicologia #tcc #didatico #d2 #e2 #tenho-digital |
+| Aprendendo a Terapia Cognitivo-Comportamental: Um Guia Ilustrado | Jesse H. Wright, Monica R. Basco e Michael E. Thase | #NF #psicologia #tcc #didatico #d2 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias |
 | Aprendendo Inteligência: Manual de Instruções do Cérebro para Estudantes em Geral | Pierluigi Piazzi | #NF #autoconhecimento #educacao #BR #d1 #e1 #tenho-digital |
 | Armadilhas da Química Amorosa | Bruno Luiz Avelino Cardoso e Kelly Paim | #NF #psicologia #tcc #autoconhecimento #BR #d1 #e1 #tenho-digital |
 | Arquivos da Loucura | Vera Portocarrero | #NF #psicologia #psiquiatria #historia #BR #d3 #e1 #tenho-digital |
@@ -2555,7 +2555,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Mito e Psicanálise | Ana Vicentini de Azevedo | #NF #psicanalise #mitologia #introducao #BR #d2 #e1 #tenho-digital #trilha-mitos-e-herois |
 | Modificação de Comportamento: O que é e como Fazer | Garry Martin e Joseph Pear | #NF #psicologia #behaviorismo #didatico #d2 #e3 #tenho-digital |
 | Nação Dopamina | Anna Lembke | #NF #psicologia #neurociencia #autoconhecimento #d1 #e2 #tenho-digital #trilha-habitos-emocoes-relacoes |
-| Não Acredite em Tudo que Você Sente | Robert L. Leahy | #NF #psicologia #tcc #autoconhecimento #d1 #e2 #tenho-digital #trilha-habitos-emocoes-relacoes |
+| Não Acredite em Tudo que Você Sente | Robert L. Leahy | #NF #psicologia #tcc #autoconhecimento #d1 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias #trilha-habitos-emocoes-relacoes |
 | Não Minta pra Mim: Psicologia da Mentira e Linguagem Corporal | Paulo Sérgio de Camargo | #NF #psicologia #BR #d1 #e1 #tenho-digital |
 | Narcisismo e Transformação do Caráter | Nathan Schwartz-Salant | #NF #psicologia #psicologia-analitica #d3 #e2 #tenho-digital |
 | Natureza Humana | Donald Winnicott | #NF #psicologia #psicanalise #classico #d3 #e2 #tenho-digital |
@@ -2688,7 +2688,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Psicopolítica e Psicopatologia do Trabalho | Fernanda Sousa-Duarte, Ana Magnólia Mendes e Emílio Peres Facas (orgs.) | #NF #psicologia #politica #BR #d3 #e2 #tenho-digital |
 | Psicoterapia Positiva: Manual do Terapeuta | Tayyab Rashid e Martin Seligman | #NF #psicologia #didatico #psicologia-humanista #d2 #e3 #tenho-digital |
 | Psicoterapias: Abordagens Atuais | Aristides Volpato Cordioli e Eugenio Horacio Grevet (orgs.) | #NF #psicologia #introducao #didatico #BR #RS #d3 #e3 #tenho-digital #trilha-formacao-do-terapeuta |
-| Psicoterapias Cognitivo-Comportamentais: Um Diálogo com a Psiquiatria | Bernard Rangé (org.) | #NF #psicologia #tcc #didatico #psiquiatria #BR #d3 #e3 #tenho-digital |
+| Psicoterapias Cognitivo-Comportamentais: Um Diálogo com a Psiquiatria | Bernard Rangé (org.) | #NF #psicologia #tcc #didatico #psiquiatria #BR #d3 #e3 #tenho-digital #trilha-clinica-baseada-em-evidencias |
 | Re-Vendo a Psicologia | James Hillman | #NF #psicologia #psicologia-analitica #d3 #e2 #tenho-digital |
 | Reinvenção da Intimidade | Christian Dunker | #NF #psicologia #psicanalise #BR #d2 #e2 #tenho-digital |
 | Relacionamento para Leigos | Frederico Mattos | #NF #autoconhecimento #BR #d1 #e2 #tenho-digital |
@@ -2708,14 +2708,14 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Subversão | Alex Silva Dias | #NF #psicologia #d2 #e2 #tenho-digital |
 | Sujeitos da Psicanálise | Thomas Ogden | #NF #psicanalise #d3 #e2 #tenho-digital |
 | Talvez Você Deva Conversar com Alguém: Uma Terapeuta, o Terapeuta Dela e a Vida de Todos Nós | Lori Gottlieb | #NF #psicologia #testemunho #d1 #e2 #tenho-digital |
-| Técnicas de Terapia Cognitiva: Manual do Terapeuta | Robert L. Leahy | #NF #psicologia #tcc #didatico #d2 #e2 #tenho-digital |
+| Técnicas de Terapia Cognitiva: Manual do Terapeuta | Robert L. Leahy | #NF #psicologia #tcc #didatico #d2 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias |
 | Temas Clássicos de Psicologia sob a Ótica da Análise do Comportamento | Maria Martha Costa Hübner e Márcio Borges Moreira (orgs.) | #NF #psicologia #behaviorismo #BR #d3 #e2 #tenho-digital |
 | Teorias da Personalidade | Duane P. Schultz e Sydney E. Schultz | #NF #psicologia #didatico #d2 #e3 #tenho-digital |
 | Teorias da Personalidade | Jess Feist, Gregory J. Feist e Tomi-Ann Roberts | #NF #psicologia #didatico #d2 #e3 #tenho-digital |
-| Terapia Cognitiva dos Transtornos da Personalidade | Aaron T. Beck, Arthur Freeman e Denise D. Davis | #NF #psicologia #tcc #psicopatologia #d3 #e2 #tenho-digital |
-| Terapia Cognitiva para Desafios Clínicos: O que Fazer Quando o Básico Não Funciona | Judith S. Beck | #NF #psicologia #tcc #d3 #e2 #tenho-digital |
+| Terapia Cognitiva dos Transtornos da Personalidade | Aaron T. Beck, Arthur Freeman e Denise D. Davis | #NF #psicologia #tcc #psicopatologia #d3 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias |
+| Terapia Cognitiva para Desafios Clínicos: O que Fazer Quando o Básico Não Funciona | Judith S. Beck | #NF #psicologia #tcc #d3 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias |
 | Terapia Cognitivo-Comportamental para Leigos | Rhena Branch e Rob Willson | #NF #psicologia #tcc #autoconhecimento #d1 #e2 #tenho-digital |
-| Terapia Cognitivo-Comportamental: Teoria e Prática | Judith S. Beck | #NF #psicologia #tcc #didatico #d2 #e2 #tenho-digital |
+| Terapia Cognitivo-Comportamental: Teoria e Prática | Judith S. Beck | #NF #psicologia #tcc #didatico #d2 #e2 #tenho-digital #trilha-clinica-baseada-em-evidencias |
 | Terapia do Esquema: Guia de Técnicas Cognitivo-Comportamentais Inovadoras | Jeffrey E. Young, Janet S. Klosko e Marjorie E. Weishaar | #NF #psicologia #tcc #didatico #d3 #e3 #tenho-digital |
 | Testagem e Avaliação Psicológica: Introdução a Testes e Medidas | Ronald Jay Cohen, Mark E. Swerdlik e Edward D. Sturman | #NF #psicologia #psicometria #didatico #d3 #e3 #tenho-digital |
 | The Concept of Science as a Defense Against Psychoanalysis | Marcus Bowman | #NF #psicologia #psicanalise #filosofia #d3 #e2 #tenho-digital |
@@ -2796,7 +2796,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Minha Grande Teoria de Tudo: Despertar | Thomas Campbell | #NF #consciencia #espiritualidade #d2 #e3 #tenho-digital |
 | Mitologia: Deuses, Heróis e Lendas | Maurício Horta, José Francisco Botelho e Salvador Nogueira | #NF #religiao #mitologia #introducao #BR #d1 #e2 #tenho-digital |
 | Murmúrio das Estrelas Matutinas | Vadim Zeland | #NF #espiritualidade #autoconhecimento #d1 #e1 #tenho-digital |
-| Na trilha dos orixás (Portuguese Edition) | Ernesto Xavier | #NF #religiao #tenho-digital |
+| Na trilha dos orixás (Portuguese Edition) | Ernesto Xavier | #NF #religiao #tenho-digital #trilha-terreiro-e-encruzilhada |
 | No Rumo do Mundo de Regeneração | Divaldo Pereira Franco | #NF #religiao #espiritismo #BR #d1 #e2 #tenho-digital |
 | Noites Gregas: Histórias, Mitos e Encantos do Mundo Antigo | Cláudio Moreno | #NF #mitologia #antiguidade #BR #RS #d1 #e2 #tenho-digital #trilha-mitos-e-herois |
 | O Ativista Quântico: Princípios da Física Quântica para Transformar o Mundo e a Nós Mesmos | Amit Goswami | #NF #religiao #espiritualidade #fisica #consciencia #d2 #e2 #tenho-digital |

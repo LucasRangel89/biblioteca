@@ -10,7 +10,9 @@ antigos no inventário não determinam mais as trilhas; as demais classificaçõ
 
 As trilhas 1 a 20 vieram da "versão 3" do catálogo e ficam como chegaram. As trilhas 21 a 36 foram montadas em 11/11/2026
 a partir do acervo. As trilhas 37 em diante acrescentam os roteiros e alternativas aprovados; há listas curtas e livres,
-e as trilhas 62 e 63 oferecem versões baseadas no acervo sem alterar as trilhas 18 e 15.
+e as trilhas 62 e 63 oferecem versões baseadas no acervo sem alterar as trilhas 18 e 15. Em 20/12/2026,
+os livros novos do PC foram encaixados (36, 35, 47 e as novas 69–73), os pares 62/18 e 63/15 foram
+desduplicados, o trio 53/64/65 foi diferenciado e a 54 assumiu-se como lista de autor.
 
 ## 1. Antes da Palavra: neandertais, origens e o que nos fez humanos
 
@@ -544,7 +546,7 @@ Os romances gráficos que mudaram o que um quadrinho pode ser — memória, pol�
 
 `#trilha-cuidar-ate-o-fim`
 
-O que médicos, pacientes e terapeutas aprenderam à beira da morte. Complementa “Frente a Frente com a Morte” pelo lado da clínica; termina com a sátira de Saramago, para respirar.
+O que médicos, pacientes e terapeutas aprenderam à beira da morte. É o complemento clínico da trilha 5 (Frente a Frente com a Morte, preservada como veio): lá, a morte como questão existencial; aqui, a morte vista por quem cuida. Termina com a sátira de Saramago, para respirar.
 
 1. A Morte é um Dia que Vale a Pena Viver | Ana Claudia Quintana Arantes
 2. O Último Sopro de Vida | Paul Kalanithi
@@ -566,7 +568,9 @@ A “Saga Gaúcha” vai do pampa à cidade antiga; esta trilha fica na cidade d
 4. Marrom e Amarelo | Paulo Scott
 5. Barba Ensopada de Sangue | Daniel Galera
 6. Os Dragões Não Conhecem o Paraíso | Caio Fernando Abreu
-7. Esconderijos do Tempo | Mario Quintana
+7. Mas em que mundo tu vive | José Falero
+8. Erva Brava | Paulliny Tort
+9. Esconderijos do Tempo | Mario Quintana
 
 ## 36. Terreiro e Encruzilhada: umbanda, orixás e pensamento afro-brasileiro
 
@@ -582,6 +586,9 @@ Da apresentação para leigos à história, aos mitos e à filosofia que nasce n
 6. Fogo no Mato: A Ciência Encantada das Macumbas | Luiz Antonio Simas e Luiz Rufino
 7. Orixás | Pierre Verger
 8. Os Nagô e a Morte | Juana Elbein dos Santos
+9. Encantamento (sobre política de vida) | Luiz Antonio Simas Luiz Rufino
+10. FLECHA NO TEMPO | Luiz Antonio Simas e Luiz Rufino
+11. Na trilha dos orixás (Portuguese Edition) | Ernesto Xavier
 
 ## 37. Rosas e Espadas: a Inglaterra medieval em guerra
 
@@ -769,6 +776,7 @@ Geografia, recursos, guerras e diferentes leituras das relações internacionais
 8. A Era da Ilusão: A Diplomacia Nuclear em Tempos Traiçoeiros | Mohamed ElBaradei
 9. A Questão Palestina: Guerra, Política e Relações Internacionais | Marcelo Buzetto
 10. O Brasil no Espectro de uma Guerra Híbrida | Piero C. Leirner
+11. Armas, Germes e Aço | Jared Diamond
 
 ## 48. Dinheiro, Poder e Atraso
 
@@ -861,17 +869,18 @@ Parábolas, fontes espirituais e leituras contemporâneas sobre o eu e a consci�
 5. A Ilusão do Eu | Chris Niebauer
 6. Despertar: Um Guia para a Espiritualidade sem Religião | Sam Harris
 
-## 54. Thrillers de Ideias
+## 54. Blake Crouch e os Thrillers de Ideias
 
 `#trilha-thrillers-de-ideias`
 
-Suspense e ficção científica em torno de ideias que perturbam a realidade.
+Lista de autor assumida: os três romances de Blake Crouch no acervo, com dois clássicos do thriller de ideia ao lado. Suspense e ficção científica em torno de ideias que perturbam a realidade.
 
 1. Matéria Escura | Blake Crouch
 2. Recursão | Blake Crouch
 3. Pines | Blake Crouch
 4. O Enigma de Andrômeda | Michael Crichton
 5. Reconhecimento de Padrões | William Gibson
+6. Forward | Blake Crouch, N.K. Jemisin e Veronica Roth
 
 ## 55. História desenhada: épocas em quadrinhos
 
@@ -984,10 +993,9 @@ Uma alternativa à trilha 18, preservada como veio: ficção e quadrinhos romano
 1. Os Portões de Roma (série Imperador) | Conn Iggulden
 2. Santo Guerreiro: Roma Invicta | Eduardo Spohr
 3. Britannia | Peter Milligan e Juan José Ryp
-4. Meditações | Marco Aurélio
-5. Sobre a Brevidade da Vida | Sêneca
-6. A Arte de Viver | Epicteto
-7. A Arte de Amar | Ovídio
+4. Sobre a Brevidade da Vida | Sêneca
+5. A Arte de Viver | Epicteto
+6. A Arte de Amar | Ovídio
 
 ## 63. Cérebro no Acervo: ciência, experiência e ficção
 
@@ -1000,10 +1008,8 @@ Uma alternativa baseada na posse à trilha 15, que permanece intacta; da divulga
 3. Emocional: A Nova Neurociência dos Afetos | Leonard Mlodinow
 4. O Olhar da Mente | Oliver Sacks
 5. Limiar | Sidarta Ribeiro
-6. O Erro de Descartes | António Damásio
-7. Solaris | Stanisław Lem
-8. O Mistério da Consciência | António Damásio
-9. A Estranha Ordem das Coisas: As Origens Biológicas dos Sentimentos e da Cultura | António Damásio
+6. O Mistério da Consciência | António Damásio
+7. A Estranha Ordem das Coisas: As Origens Biológicas dos Sentimentos e da Cultura | António Damásio
 
 ## 64. Sentido e Como Viver
 
@@ -1011,24 +1017,22 @@ Uma alternativa baseada na posse à trilha 15, que permanece intacta; da divulga
 
 Uma pergunta em comum reúne ficção, filosofia, reflexão e vida na natureza; perspectivas diferentes, sem uma resposta única.
 
-1. O Profeta | Khalil Gibran
-2. Mamãe e o Sentido da Vida | Irvin D. Yalom
-3. A Arte de Envelhecer | Irvin D. Yalom
-4. A Insustentável Leveza do Ser | Milan Kundera
-5. Os Vestígios do Dia | Kazuo Ishiguro
-6. Walden | Henry David Thoreau
+1. Mamãe e o Sentido da Vida | Irvin D. Yalom
+2. A Arte de Envelhecer | Irvin D. Yalom
+3. A Insustentável Leveza do Ser | Milan Kundera
+4. Os Vestígios do Dia | Kazuo Ishiguro
+5. Walden | Henry David Thoreau
 
 ## 65. Portas de Entrada
 
 `#trilha-portas-de-entrada`
 
-Experimente pontos de partida para filosofia, história, economia e tradições espirituais. Pode ler em qualquer ordem.
+Pontos de partida de não ficção para quem está chegando: filosofia, história e economia em livros de entrada. As tradições espirituais ficam na trilha 53. Pode ler em qualquer ordem.
 
 1. Pensamento Crítico de A a Z | Nigel Warburton
 2. Se Liga na Filosofia | Globo Livros
 3. Sapiens: Uma Breve História da Humanidade | Yuval Noah Harari
 4. Rápido e Devagar: Duas Formas de Pensar | Daniel Kahneman
-5. Bhagavad Gita | Tradição hindu
 
 ## 66. Grandes Desafios
 
@@ -1069,3 +1073,75 @@ Uma seleção de diferentes versões do personagem; não pressupõe cronologia �
 4. Batman: O Último Cavaleiro da Terra | Scott Snyder e Greg Capullo
 5. Batman '89 | Sam Hamm e Joe Quinones
 6. Batman '89: Ecos | Sam Hamm e Joe Quinones
+
+## 69. Existencialismo e Liberdade: condenados a ser livres
+
+`#trilha-existencialismo-e-liberdade`
+
+Do romance que funda o existencialismo francês à clínica que dele nasceu: Sartre e Camus colocam o problema, Beauvoir e Arendt respondem pela ética e pela ação, Clarice leva a pergunta para dentro, e Frankl e Yalom a trazem para o consultório.
+
+1. A Náusea | Jean-Paul Sartre
+2. O Estrangeiro | Albert Camus
+3. O Mito de Sísifo | Albert Camus
+4. Por uma Moral da Ambiguidade | Simone de Beauvoir
+5. A Paixão Segundo G.H. | Clarice Lispector
+6. A Condição Humana | Hannah Arendt
+7. Em Busca de Sentido | Viktor Frankl
+8. O Carrasco do Amor | Irvin D. Yalom
+
+## 70. Filosofia da Ciência: como o conhecimento muda
+
+`#trilha-filosofia-da-ciencia`
+
+O que faz uma teoria ser científica — e como uma ciência troca de paradigma. Começa pelo panorama, passa pela Navalha de Ockham e chega a Kuhn, com Damásio e Hofstadter mostrando a pergunta por dentro da mente.
+
+1. Filosofia da Ciência | Alberto Oliva
+2. Textos Básicos de Filosofia da Ciência: A Revolução Científica | Danilo Marcondes
+3. A Navalha de Ockham: O Princípio Filosófico que Libertou a Ciência e Ajudou a Explicar o Universo | Johnjoe McFadden
+4. A Estrutura das Revoluções Científicas | Thomas S. Kuhn
+5. O Erro de Descartes | António Damásio
+6. Gödel, Escher, Bach | Douglas Hofstadter
+
+## 71. Clínica Baseada em Evidências: a TCC em degraus
+
+`#trilha-clinica-baseada-em-evidencias`
+
+A pasta de Terapia Cognitivo-Comportamental do acervo em ordem de estudo: do guia ilustrado aos manuais de Judith Beck e Leahy, fechando com os casos em que o básico não funciona e com o diálogo com a psiquiatria.
+
+1. Aprendendo a Terapia Cognitivo-Comportamental: Um Guia Ilustrado | Jesse H. Wright, Monica R. Basco e Michael E. Thase
+2. A Terapia Cognitivo-Comportamental Baseada em Evidências | Deborah Dobson e Keith S. Dobson
+3. Terapia Cognitivo-Comportamental: Teoria e Prática | Judith S. Beck
+4. Técnicas de Terapia Cognitiva: Manual do Terapeuta | Robert L. Leahy
+5. Não Acredite em Tudo que Você Sente | Robert L. Leahy
+6. Terapia Cognitiva para Desafios Clínicos: O que Fazer Quando o Básico Não Funciona | Judith S. Beck
+7. Terapia Cognitiva dos Transtornos da Personalidade | Aaron T. Beck, Arthur Freeman e Denise D. Davis
+8. Psicoterapias Cognitivo-Comportamentais: Um Diálogo com a Psiquiatria | Bernard Rangé (org.)
+
+## 72. Produto, Projetos e Gestão: a trilha de trabalho
+
+`#trilha-produto-projetos-e-gestao`
+
+A área de trabalho em roteiro: produto digital, métodos ágeis e gestão, do clássico de Marty Cagan ao marketing de Kotler e à transformação digital. Leitura de formação, não de descanso.
+
+1. Inspirado: Como Criar Produtos de Tecnologia que os Clientes Amam | Marty Cagan
+2. Sprint | Jake Knapp, John Zeratsky e Braden Kowitz
+3. Scrum: A Arte de Fazer o Dobro do Trabalho na Metade do Tempo | Jeff Sutherland
+4. Guia do Scrum | Ken Schwaber e Jeff Sutherland
+5. Marketing 4.0 | Philip Kotler, Hermawan Kartajaya e Iwan Setiawan
+6. Transformação Digital: Repensando o seu Negócio para a Era Digital | David L. Rogers
+7. People Analytics para Leigos | Mike West
+
+## 73. HQs Além do Cânone: Moore, Gaiman, Morrison e Mignola
+
+`#trilha-hqs-alem-do-canone`
+
+A maior pasta do acervo além do Batman: os clássicos adultos de Alan Moore e Neil Gaiman, a psicodelia de Grant Morrison e o horror folclórico de Mike Mignola.
+
+1. Watchmen | Alan Moore e Dave Gibbons
+2. V de Vingança | Alan Moore e David Lloyd
+3. Do Inferno | Alan Moore e Eddie Campbell
+4. Sandman | Neil Gaiman
+5. Deuses Americanos (em quadrinhos) | Neil Gaiman, P. Craig Russell e Scott Hampton
+6. Um Estudo em Esmeralda | Neil Gaiman e Rafael Albuquerque
+7. Os Invisíveis | Grant Morrison
+8. Hellboy | Mike Mignola
