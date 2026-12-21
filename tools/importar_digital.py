@@ -46,7 +46,7 @@ COLUNAS = ['pasta', 'arquivo', 'formato', 'tipo', 'titulo', 'autor', 'catalogo',
 OPCIONAIS = {'marcadores'}                      # coluna que um inventário antigo pode não ter (vale como vazia)
 TIPOS_CATALOGO = {'livro', 'hq'}                # o que entra no catálogo; apostila, periódico, artigo e outro ficam só no inventário
 EXT_ARQUIVO = {'epub', 'pdf', 'mobi', 'azw3', 'azw', 'djvu', 'doc', 'docx', 'rtf', 'txt', 'cbr', 'cbz', 'rar', 'zip', '7z'}
-PASTAS_HQ = {'HQs', 'novashqs', 'novasHQSS', 'novas'}   # pastas de quadrinhos ('novas' é a subpasta de novashqs; a listagem dela chama-se novasHQSS)
+PASTAS_HQ = {'HQs e Graphic Novels', 'HQs', 'novashqs', 'novasHQSS', 'novas'}   # pastas de quadrinhos ('novas' é a subpasta de novashqs; a listagem dela chama-se novasHQSS)
 # Subpasta de uma pasta de quadrinhos que não é uma série: é outra pasta da biblioteca, e a listagem dela tem outro nome.
 # {(listagem da pasta, subpasta): listagem da subpasta} — quem sabe disso é o dono da biblioteca (resposta de 10/11/2026).
 SUBPASTAS_LISTADAS = {('novashqs', 'novas'): 'novasHQSS'}
@@ -75,7 +75,16 @@ PASTAS = {
     'psico humanista e fenomenologica': (14, 'NF', 'psicologia psicologia-humanista'), 'psicologia social e cultural': (14, 'NF', 'psicologia psicologia-social'),
     'autoconhecimento e desenvolvimento pessoal': (14, 'NF', 'autoconhecimento'),
     'Religiao espiritualidade e mitologia': (15, 'NF', 'religiao'), 'artes e cultura': (16, 'NF', 'arte'),
+    'Ficção Científica': (2, 'F', 'ficcao-cientifica'), 'Fantasia': (2, 'F', 'fantasia'),
+    'Negócios e Gestão': (11, 'NF', 'gestao'), 'Sedução e Relacionamentos': (14, 'NF', 'autoconhecimento'),
+    'Inteligência Artificial': (13, 'NF', 'ia'), 'Dados e Banco de Dados': (13, 'NF', 'tecnologia dados'),
+    'Programação e Software': (13, 'NF', 'tecnologia programacao'), 'Design e UX': (16, 'NF', 'design'),
+    'Infraestrutura, Redes e Segurança': (13, 'NF', 'tecnologia'), 'Sobrevivencialismo': (12, 'NF', 'sobrevivencia'),
+    'Gnose': (15, 'NF', 'religiao esoterismo'), 'Biologia e Evolução': (13, 'NF', 'ciencia biologia'),
+    'Medicina e Saúde': (13, 'NF', 'medicina'), 'Física & Astronomia': (13, 'NF', 'ciencia fisica'),
+    'Contos & Crônicas': (None, 'F', 'contos'),
 }
+
 PALAVRA_TAG = {'sociologia e antropologia': (('antropolog', 'antropologia'), ('sociolog', 'sociologia'))}   # nestas pastas o marcador sai do título
 GENEROS = {'F': 'F', 'NF': 'NF', 'poesia': 'poesia', 'HQ': 'HQ'}
 # Na seção 17, o script põe e tira sozinho o tipo, a posse, #verificar e a classificação (coluna `marcadores` do
