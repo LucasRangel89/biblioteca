@@ -1,8 +1,7 @@
-# Propostas pendentes de OK (20/12/2026)
+# Propostas aplicadas com OK de Lucas (20/12/2026)
 
 Registradas durante o fechamento dos livros novos e o trabalho crítico das
-trilhas. Nada aqui foi aplicado: as trilhas 1–20 ficam como vieram até Lucas
-aprovar explicitamente.
+trilhas. Lucas aprovou explicitamente em 20/12/2026 ("Pode mexer nessas últimas que precisam da minha decisão e pode mergear"). Aplicado: encaixes nas trilhas 1, 3 e 16; fusões definitivas 63→15 e 62→18 (trilhas renumeradas, total 71); linha própria da HQ A Estrada; Ilíada como linha do catálogo (arquivo do box); box Kardec registrado como obra própria com sinopse. Restam sem solução os itens não identificados e a capa de Lendas Africanas dos Orixás, abaixo.
 
 ## Encaixes que exigiriam mexer nas trilhas 1–20
 

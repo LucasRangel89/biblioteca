@@ -22,12 +22,14 @@ Parte de Os Herdeiros e Os Imortais e abre para ciência, antropologia e uma rev
 
 1. Os Herdeiros | William Golding
 2. Os Imortais | Paulliny Tort
-3. O Clã do Urso das Cavernas (Ayla, a Filha das Cavernas) | Jean M. Auel
-4. Antes de Adão | Jack London
-5. Neandertal: À Procura de Genomas Perdidos | Svante Pääbo
-6. Kindred: Neanderthal Life, Love, Death and Art | Rebecca Wragg Sykes
-7. Ismael | Daniel Quinn
-8. O Despertar de Tudo | David Graeber e David Wengrow
+3. Erva Brava | Paulliny Tort
+4. O Clã do Urso das Cavernas (Ayla, a Filha das Cavernas) | Jean M. Auel
+5. Antes de Adão | Jack London
+6. Neandertal: À Procura de Genomas Perdidos | Svante Pääbo
+7. Kindred: Neanderthal Life, Love, Death and Art | Rebecca Wragg Sykes
+8. Ismael | Daniel Quinn
+9. O Despertar de Tudo | David Graeber e David Wengrow
+10. Armas, Germes e Aço | Jared Diamond
 
 ## 2. O Outro: contato entre mundos, espécies e culturas
 
@@ -57,8 +59,9 @@ Começa na ficção (1984), passa pela porta de entrada acessível, chega à teo
 5. O Verdadeiro Crente | Eric Hoffer
 6. Origens do Totalitarismo | Hannah Arendt
 7. Eichmann em Jerusalém | Hannah Arendt
-8. A Era da Raiva | Pankaj Mishra
-9. O Caminho da Servidão | Friedrich Hayek
+8. A Condição Humana | Hannah Arendt
+9. A Era da Raiva | Pankaj Mishra
+10. O Caminho da Servidão | Friedrich Hayek
 
 ## 4. Brasil: direitas, redes e ressentimento
 
@@ -242,7 +245,7 @@ Do Caribe de García Márquez aos labirintos de Borges e Cortázar, com Guimarã
 
 `#trilha-mente-e-cerebro`
 
-Dos casos clínicos de Sacks às teorias da consciência. Termina em Solaris, onde a ficção volta a perguntar o que a ciência ainda não responde.
+Dos casos clínicos de Sacks às teorias da consciência. Termina em Solaris, onde a ficção volta a perguntar o que a ciência ainda não responde. Fusão definitiva com a antiga trilha 63 (Cérebro no Acervo) em 20/12/2026: os itens finais são a via da posse — divulgação, casos e teoria de Damásio.
 
 1. O Homem que Confundiu sua Mulher com um Chapéu | Oliver Sacks
 2. O Erro de Descartes | António Damásio
@@ -253,6 +256,13 @@ Dos casos clínicos de Sacks às teorias da consciência. Termina em Solaris, on
 7. O Túnel do Ego | Thomas Metzinger
 8. Gödel, Escher, Bach | Douglas Hofstadter
 9. Solaris | Stanisław Lem
+10. Cérebro: Uma Biografia | David Eagleman
+11. O Cérebro Imperfeito | Dean Buonomano
+12. Emocional: A Nova Neurociência dos Afetos | Leonard Mlodinow
+13. O Olhar da Mente | Oliver Sacks
+14. Limiar | Sidarta Ribeiro
+15. O Mistério da Consciência | António Damásio
+16. A Estranha Ordem das Coisas: As Origens Biológicas dos Sentimentos e da Cultura | António Damásio
 
 ## 16. Fronteiras do Inexplicável: espiritismo, EQM e ceticismo
 
@@ -263,12 +273,13 @@ Parte do espiritismo (Kardec e Nosso Lar), passa pela pesquisa sobre quase-morte
 1. O Livro dos Espíritos | Allan Kardec
 2. Estados Emocionais Alterados: Psiquiatria Espiritual | Cristina Neves
 3. Nosso Lar | André Luiz / Chico Xavier
-4. Vida depois da Vida | Raymond Moody
-5. Consciência Além da Vida | Pim van Lommel
-6. Por que as Pessoas Acreditam em Coisas Estranhas | Michael Shermer
-7. As Variedades da Experiência Religiosa | William James
-8. Memórias, Sonhos, Reflexões | Carl G. Jung
-9. O Mundo Assombrado pelos Demônios | Carl Sagan
+4. Cinquenta Anos Depois | Francisco Cândido Xavier
+5. Vida depois da Vida | Raymond Moody
+6. Consciência Além da Vida | Pim van Lommel
+7. Por que as Pessoas Acreditam em Coisas Estranhas | Michael Shermer
+8. As Variedades da Experiência Religiosa | William James
+9. Memórias, Sonhos, Reflexões | Carl G. Jung
+10. O Mundo Assombrado pelos Demônios | Carl Sagan
 
 ## 17. Brasil Profundo: formação, ferida e resposta
 
@@ -290,7 +301,7 @@ Dos clássicos de interpretação do Brasil a duas vozes contemporâneas, passan
 
 `#trilha-roma-por-dentro`
 
-Cruza romance histórico, historiografia e estoicismo escrito por quem vivia em Roma. Das intrigas imperiais ao pensamento de Marco Aurélio.
+Cruza romance histórico, historiografia e estoicismo escrito por quem vivia em Roma. Das intrigas imperiais ao pensamento de Marco Aurélio. Fusão definitiva com a antiga trilha 62 (Roma no Acervo) em 20/12/2026: os itens finais trazem ficção, quadrinhos e fontes antigas do acervo.
 
 1. Eu, Cláudio | Robert Graves
 2. Memórias de Adriano | Marguerite Yourcenar
@@ -300,6 +311,12 @@ Cruza romance histórico, historiografia e estoicismo escrito por quem vivia em 
 6. Meditações | Marco Aurélio
 7. Cartas a Lucílio | Sêneca
 8. Há Dois Mil Anos... | Emmanuel / Chico Xavier
+9. Os Portões de Roma (série Imperador) | Conn Iggulden
+10. Santo Guerreiro: Roma Invicta | Eduardo Spohr
+11. Britannia | Peter Milligan e Juan José Ryp
+12. Sobre a Brevidade da Vida | Sêneca
+13. A Arte de Viver | Epicteto
+14. A Arte de Amar | Ovídio
 
 ## 19. Corpo, Gênero e Poder
 
@@ -984,34 +1001,7 @@ Leia cada original junto da adaptação e compare o que muda em ponto de vista, 
 7. O Conto da Aia | Margaret Atwood
 8. O Conto da Aia (em quadrinhos) | Margaret Atwood e Renée Nault
 
-## 62. Roma no Acervo: histórias e vozes antigas
-
-`#trilha-roma-no-acervo`
-
-Uma alternativa à trilha 18, preservada como veio: ficção e quadrinhos romanos ou sobre o mundo antigo, seguidos de fontes antigas; não são todos relatos históricos.
-
-1. Os Portões de Roma (série Imperador) | Conn Iggulden
-2. Santo Guerreiro: Roma Invicta | Eduardo Spohr
-3. Britannia | Peter Milligan e Juan José Ryp
-4. Sobre a Brevidade da Vida | Sêneca
-5. A Arte de Viver | Epicteto
-6. A Arte de Amar | Ovídio
-
-## 63. Cérebro no Acervo: ciência, experiência e ficção
-
-`#trilha-cerebro-no-acervo`
-
-Uma alternativa baseada na posse à trilha 15, que permanece intacta; da divulgação e casos à teoria e ficção.
-
-1. Cérebro: Uma Biografia | David Eagleman
-2. O Cérebro Imperfeito | Dean Buonomano
-3. Emocional: A Nova Neurociência dos Afetos | Leonard Mlodinow
-4. O Olhar da Mente | Oliver Sacks
-5. Limiar | Sidarta Ribeiro
-6. O Mistério da Consciência | António Damásio
-7. A Estranha Ordem das Coisas: As Origens Biológicas dos Sentimentos e da Cultura | António Damásio
-
-## 64. Sentido e Como Viver
+## 62. Sentido e Como Viver
 
 `#trilha-sentido-e-como-viver`
 
@@ -1023,7 +1013,7 @@ Uma pergunta em comum reúne ficção, filosofia, reflexão e vida na natureza; 
 4. Os Vestígios do Dia | Kazuo Ishiguro
 5. Walden | Henry David Thoreau
 
-## 65. Portas de Entrada
+## 63. Portas de Entrada
 
 `#trilha-portas-de-entrada`
 
@@ -1034,7 +1024,7 @@ Pontos de partida de não ficção para quem está chegando: filosofia, históri
 3. Sapiens: Uma Breve História da Humanidade | Yuval Noah Harari
 4. Rápido e Devagar: Duas Formas de Pensar | Daniel Kahneman
 
-## 66. Grandes Desafios
+## 64. Grandes Desafios
 
 `#trilha-grandes-desafios`
 
@@ -1047,7 +1037,7 @@ Uma coleção aberta de leituras exigentes, não uma sequência obrigatória; es
 5. Guerra e Paz | Liev Tolstói
 6. Os Sertões | Euclides da Cunha
 
-## 67. Ursula K. Le Guin: mundos e ideias
+## 65. Ursula K. Le Guin: mundos e ideias
 
 `#trilha-le-guin-mundos-e-ideias`
 
@@ -1061,7 +1051,7 @@ Ficção científica, fantasia e escrita com Le Guin. Terramar é uma série: co
 6. Os Despossuídos | Ursula K. Le Guin
 7. Sem Tempo a Perder | Ursula K. Le Guin
 
-## 68. Batman: leituras independentes
+## 66. Batman: leituras independentes
 
 `#trilha-batman-leituras`
 
@@ -1074,7 +1064,7 @@ Uma seleção de diferentes versões do personagem; não pressupõe cronologia �
 5. Batman '89 | Sam Hamm e Joe Quinones
 6. Batman '89: Ecos | Sam Hamm e Joe Quinones
 
-## 69. Existencialismo e Liberdade: condenados a ser livres
+## 67. Existencialismo e Liberdade: condenados a ser livres
 
 `#trilha-existencialismo-e-liberdade`
 
@@ -1089,7 +1079,7 @@ Do romance que funda o existencialismo francês à clínica que dele nasceu: Sar
 7. Em Busca de Sentido | Viktor Frankl
 8. O Carrasco do Amor | Irvin D. Yalom
 
-## 70. Filosofia da Ciência: como o conhecimento muda
+## 68. Filosofia da Ciência: como o conhecimento muda
 
 `#trilha-filosofia-da-ciencia`
 
@@ -1102,7 +1092,7 @@ O que faz uma teoria ser científica — e como uma ciência troca de paradigma.
 5. O Erro de Descartes | António Damásio
 6. Gödel, Escher, Bach | Douglas Hofstadter
 
-## 71. Clínica Baseada em Evidências: a TCC em degraus
+## 69. Clínica Baseada em Evidências: a TCC em degraus
 
 `#trilha-clinica-baseada-em-evidencias`
 
@@ -1117,7 +1107,7 @@ A pasta de Terapia Cognitivo-Comportamental do acervo em ordem de estudo: do gui
 7. Terapia Cognitiva dos Transtornos da Personalidade | Aaron T. Beck, Arthur Freeman e Denise D. Davis
 8. Psicoterapias Cognitivo-Comportamentais: Um Diálogo com a Psiquiatria | Bernard Rangé (org.)
 
-## 72. Produto, Projetos e Gestão: a trilha de trabalho
+## 70. Produto, Projetos e Gestão: a trilha de trabalho
 
 `#trilha-produto-projetos-e-gestao`
 
@@ -1131,7 +1121,7 @@ A área de trabalho em roteiro: produto digital, métodos ágeis e gestão, do c
 6. Transformação Digital: Repensando o seu Negócio para a Era Digital | David L. Rogers
 7. People Analytics para Leigos | Mike West
 
-## 73. HQs Além do Cânone: Moore, Gaiman, Morrison e Mignola
+## 71. HQs Além do Cânone: Moore, Gaiman, Morrison e Mignola
 
 `#trilha-hqs-alem-do-canone`
 

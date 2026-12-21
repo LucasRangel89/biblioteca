@@ -20,7 +20,7 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 | 4. América Latina, Brasil e lusofonia (ficção) | 78 | 11 |
 | 5. Ficção contemporânea e mundial | 37 | 14 |
 | 6. Romances históricos | 27 | 8 |
-| 7. Horror, weird fiction e mistério | 77 | 40 |
+| 7. Horror, weird fiction e mistério | 77 | 41 |
 | 8. Poesia e cartas | 9 | 0 |
 | 9. Filosofia, ética e existência (não ficção) | 181 | 1 |
 | 10. Mente, consciência e neurociência | 65 | 0 |
@@ -30,7 +30,7 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 | 14. Psicologia, psicanálise e comportamento | 400 | 0 |
 | 15. Espiritualidade, espiritismo e mistérios da consciência | 91 | 1 |
 | 16. Artes, escrita, cinema e parentalidade | 57 | 0 |
-| A classificar | 1 | 1 |
+| A classificar | 1 | 0 |
 
 ## Tenho nos dois formatos
 
@@ -328,7 +328,6 @@ Título, autor ou identificação incertos (coluna `obs` = `verificar`). Os que 
 
 Obras da seção 17 ainda não classificadas (coluna `marcadores` vazia no inventário): por ora levam só os marcadores padrão da pasta.
 
-- A estrada — Manu Larcenet, Cormac McCarthy · pasta `HQs e Graphic Novels`
 - Encantamento (sobre política de vida) — Luiz Antonio Simas Luiz Rufino · pasta `Sociologia e Antropologia`
 - FLECHA NO TEMPO — Luiz Antonio Simas e Luiz Rufino · pasta `Sociologia e Antropologia`
 - Quarto de despejo diário de uma favelada — Carolina Maria de Jesus · pasta `Biografias e Memórias`
@@ -351,7 +350,7 @@ Entraram nesta execução ou numa anterior, com título e autor deduzidos do nom
 - `Clássicos & Épicos/Cândido ou o Otimismo (Voltaire [Voltaire]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Cândido ou o Otimismo — Voltaire
 - `Clássicos & Épicos/Coração das Trevas (Joseph Conrad) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Coração das Trevas — Joseph Conrad
 - `Clássicos & Épicos/Grande Sertão Veredas Edição Comemorativa (Coleção Guimarães Rosa) (João Guimarães Rosa) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Grande Sertão Veredas Edição Comemorativa (Coleção Guimarães Rosa) — João Guimarães Rosa
-- `Clássicos & Épicos/Ilíada e Odisseia (Box Homero) (Homero) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Ilíada e Odisseia (Box Homero) — Homero
+- `Clássicos & Épicos/Ilíada e Odisseia (Box Homero) (Homero) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Ilíada — Homero
 - `Clássicos & Épicos/O jogo da amarelinha (Julio Cortazar) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O jogo da amarelinha — Julio Cortazar
 - `Clássicos & Épicos/O Mestre e Margarida (Nova edição) (Mikhail Bulgakov) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Mestre e Margarida (Nova edição) — Mikhail Bulgakov
 - `Clássicos & Épicos/O mundo se despedaça (Chinua Achebe) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O mundo se despedaça — Chinua Achebe
@@ -393,7 +392,7 @@ Entraram nesta execução ou numa anterior, com título e autor deduzidos do nom
 - `História/Eichmann em Jerusalém - Um relato sobre a banalidade do mal (Hannah Arendt) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Eichmann em Jerusalém - Um relato sobre a banalidade do mal — Hannah Arendt
 - `História/Formação do Brasil contemporâneo (Caio Prado Júnior) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Formação do Brasil contemporâneo — Caio Prado Júnior
 - `História/O despertar de tudo Uma nova história da humanidade (David Graeber, David Wengrow) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O despertar de tudo Uma nova história da humanidade — David Graeber, David Wengrow
-- `HQs e Graphic Novels/A estrada (Manu Larcenet, Cormac McCarthy) (z-library.sk, 1lib.sk, z-lib.sk).cbz` → A estrada — Manu Larcenet, Cormac McCarthy
+- `HQs e Graphic Novels/A estrada (Manu Larcenet, Cormac McCarthy) (z-library.sk, 1lib.sk, z-lib.sk).cbz` → A Estrada (HQ) — Manu Larcenet
 - `Literatura Contemporânea & Estrangeira/A casa dos espíritos (Isabel Allende) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A casa dos espíritos — Isabel Allende
 - `Literatura Contemporânea & Estrangeira/A paixão segundo G.H. (Clarice Lispector) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A paixão segundo G.H. — Clarice Lispector
 - `Literatura Contemporânea & Estrangeira/Amada (Toni Morrison [Morrison, Toni]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Amada — Toni Morrison
