@@ -23,11 +23,11 @@ def main():
     livros, trilhas = ler('catalog.json'), ler('trilhas.json')
     sinopses = {i for i, _ in ler('sinopses.json')}
     por_livro = {}
-    for tag, nome, desc, ids in trilhas:
+    for tag, nome, desc, ids, tipo in trilhas:
         for i in ids:
             por_livro.setdefault(i, set()).add(tag)
     print('Relatório de revisão — posse estimada pelos marcadores do catálogo gerado; não consulta o navegador.')
-    for tag, nome, desc, ids in trilhas:
+    for tag, nome, desc, ids, tipo in trilhas:
         tags = [set(livros[i][2].split()) for i in ids]
         tenho = sum(bool(t & {'tenho-fisico', 'tenho-digital'}) for t in tags)
         if not ids or tenho / len(ids) >= args.abaixo_posse:
@@ -38,7 +38,7 @@ def main():
         sem_sinopse = sum(i not in sinopses for i in ids)
         verificar = sum('verificar' in t for t in tags)
         volumes = [livros[i][0] for i in ids if re.search(r'\bvol(?:ume)?\.?\s*\d', livros[i][0], re.I)]
-        print(f'\n{nome} (#{tag}) — posse {tenho}/{len(ids)} · {repetidos} em outras trilhas · {sem_sinopse} sem sinopse · {verificar} a verificar')
+        print(f'\n{nome} (#{tag}, {tipo}) — posse {tenho}/{len(ids)} · {repetidos} em outras trilhas · {sem_sinopse} sem sinopse · {verificar} a verificar')
         if saltos:
             print('  Dificuldade não monotônica (pode ser escolha curatorial).')
         if volumes:

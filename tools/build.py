@@ -46,9 +46,9 @@ arq_fontes = SRC / 'capas-fontes.json'                  # de onde veio cada capa
 fontes_capas = json.loads(arq_fontes.read_text(encoding='utf-8')) if arq_fontes.exists() else ''
 assert isinstance(fontes_capas, str) and (not fontes_capas or len(fontes_capas) == len(catalogo)), 'src/capas-fontes.json não acompanha src/catalog.json: rode tools/build_catalog.py'
 assert set(fontes_capas) <= set('eoagm0'), 'src/capas-fontes.json: só as letras e, o, a, g, m e 0'
-arq_trilhas = SRC / 'trilhas.json'                      # trilhas de leitura: [marcador, nome, descrição, [posições no catálogo]]
+arq_trilhas = SRC / 'trilhas.json'                      # trilhas de leitura: [marcador, nome, descrição, [posições no catálogo], tipo (livros|hqs|hibrida)]
 trilhas = json.loads(arq_trilhas.read_text(encoding='utf-8')) if arq_trilhas.exists() else []
-assert all(len(t) == 4 and all(isinstance(i, int) and 0 <= i < len(catalogo) for i in t[3]) for t in trilhas), 'src/trilhas.json não acompanha src/catalog.json: rode tools/build_catalog.py'
+assert all(len(t) == 5 and t[4] in ('livros', 'hqs', 'hibrida') and all(isinstance(i, int) and 0 <= i < len(catalogo) for i in t[3]) for t in trilhas), 'src/trilhas.json não acompanha src/catalog.json: rode tools/build_catalog.py'
 arq_antes = SRC / 'antes.json'                          # classificação de antes da vistoria: [posição no catálogo, eixo, "marcadores"]
 antes = json.loads(arq_antes.read_text(encoding='utf-8')) if arq_antes.exists() else []
 assert all(len(x) == 3 and isinstance(x[0], int) and 0 <= x[0] < len(catalogo) and isinstance(x[1], int) and isinstance(x[2], str) for x in antes), 'src/antes.json não acompanha src/catalog.json: rode tools/build_catalog.py'

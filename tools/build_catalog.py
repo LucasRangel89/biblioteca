@@ -14,7 +14,8 @@ Saída: lista de [titulo, autor, "tags separadas por espaço", secao, eixo, obse
 Também gera:
 - src/capas.json (catalogo/capas.tsv) e src/capas-fontes.json (uma letra por livro: de onde veio cada capa);
 - src/trilhas.json (catalogo/trilhas.md): as trilhas de leitura, cada uma como
-  [marcador, nome, descrição, [posições das linhas do catálogo, na ordem da trilha]];
+  [marcador, nome, descrição, [posições das linhas do catálogo, na ordem da trilha], tipo],
+  com tipo ∈ {livros, hqs, hibrida} derivado dos itens #HQ (linha `Tipo:` em trilhas.md força a classificação);
 - src/antes.json (catalogo/antes-da-vistoria.tsv): [posição da linha, eixo, "marcadores"] que a linha tinha no painel
   publicado antes da vistoria de 10/11/2026 — só nas linhas em que a vistoria trocou ou tirou alguma coisa;
 - src/sinopses.json (catalogo/sinopses.tsv): [posição da linha, "sinopse"] dos livros que já têm sinopse.
@@ -179,10 +180,12 @@ def nomes_antigos(linhas, avisos):
 
 
 def ler_trilhas(books, avisos, caminho=None):
-    """As trilhas de leitura (catalogo/trilhas.md): [[marcador, nome, descrição, [posições das linhas, em ordem]], …].
+    """As trilhas de leitura (catalogo/trilhas.md): [[marcador, nome, descrição, [posições das linhas, em ordem], tipo], …].
 
     Cada item da trilha é `Título | Autor`, como na linha do catálogo; o livro é achado pelo título (e pelo autor, se
-    houver dois títulos iguais). O marcador da trilha também vai na linha do livro: as duas listas têm de bater."""
+    houver dois títulos iguais). O marcador da trilha também vai na linha do livro: as duas listas têm de bater.
+    O tipo (livros, hqs ou hibrida) é derivado dos itens #HQ; uma linha `Tipo: HQs` (ou Livros/Híbrida) logo após o
+    marcador força a classificação, para quando a derivação não for a desejada."""
     caminho = caminho or TRILHAS
     if not pathlib.Path(caminho).exists():
         return []
@@ -193,7 +196,7 @@ def ler_trilhas(books, avisos, caminho=None):
     for linha in pathlib.Path(caminho).read_text(encoding='utf-8').splitlines():
         m = re.match(r'^##\s+\d+\.\s+(.+)$', linha)
         if m:
-            t = {'nome': m.group(1).strip(), 'tag': '', 'desc': [], 'itens': []}
+            t = {'nome': m.group(1).strip(), 'tag': '', 'desc': [], 'itens': [], 'tipo': ''}
             trilhas.append(t)
             continue
         if t is None or not linha.strip():
@@ -201,6 +204,14 @@ def ler_trilhas(books, avisos, caminho=None):
         m = re.match(r'^`#(trilha-[a-z0-9-]+)`\s*$', linha)
         if m:
             t['tag'] = m.group(1)
+            continue
+        m = re.match(r'^Tipo:\s*(.+?)\s*$', linha)
+        if m:
+            forcado = {'livros': 'livros', 'hqs': 'hqs', 'hibrida': 'hibrida'}.get(_norm(m.group(1)))
+            if forcado:
+                t['tipo'] = forcado
+            else:
+                avisos.append(f'trilhas.md: tipo “{m.group(1)}” ({t["nome"]}) não é Livros, HQs nem Híbrida; a linha foi ignorada')
             continue
         m = re.match(r'^\d+\.\s+(.+?)\s+\|\s+(.+?)\s*$', linha)
         if m:
@@ -223,7 +234,12 @@ def ler_trilhas(books, avisos, caminho=None):
         for i in sorted(marcados ^ set(t['itens'])):
             onde = 'está na lista da trilha, mas a linha não tem o marcador' if i in t['itens'] else 'tem o marcador, mas não está na lista da trilha'
             avisos.append(f'trilhas.md: “{books[i]["t"]}” {onde} #{t["tag"]}')
-        out.append([t['tag'], t['nome'], ' '.join(t['desc']), list(dict.fromkeys(t['itens']))])
+        itens = list(dict.fromkeys(t['itens']))
+        hqs = sum(1 for i in itens if 'HQ' in books[i]['tags'])
+        derivado = 'hqs' if itens and hqs == len(itens) else 'livros' if not hqs else 'hibrida'
+        if t['tipo'] and t['tipo'] != derivado:
+            avisos.append(f'trilhas.md: a trilha “{t["nome"]}” força Tipo: {t["tipo"]}, mas pelos itens seria {derivado}')
+        out.append([t['tag'], t['nome'], ' '.join(t['desc']), itens, t['tipo'] or derivado])
     for tag in sorted({x for b in books for x in b['tags'] if x.startswith('trilha-')} - vistos):
         avisos.append(f'catálogo: o marcador #{tag} não corresponde a nenhuma trilha de catalogo/trilhas.md')
     return out

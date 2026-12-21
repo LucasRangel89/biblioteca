@@ -532,6 +532,10 @@ button.hb:hover { background: var(--surface-3); }
 .tr-l .li:first-child { border-top-color: var(--line); }
 .tr-l li:first-child .li, .tr-l li .li:hover, .tr-l li:hover + li .li { border-top-color: transparent; }
 .tr-l .pill:not([class*="-"]) { background: transparent; border: 1px dashed var(--line-2); color: var(--ink-3); }
+/* selo de tipo da trilha (livros, HQs ou híbrida) e marcador de formato do item nas híbridas */
+.pill.tr-tipo-hqs { background: color-mix(in srgb, var(--c3) 18%, var(--surface)); color: var(--ink-2); }
+.pill.tr-tipo-hibrida { background: var(--accent-soft); color: var(--accent-forte); }
+.pill.tr-formato { background: transparent; border: 1px solid var(--line-2); color: var(--ink-3); }
 @container (max-width: 380px) { .li.tr .tr-b { width: 64px; } }
 /* o que comprar primeiro: a linha abre o livro; o botão ao lado leva para a lista de próximas aquisições */
 .oc-l { display: flex; align-items: center; gap: 6px; border-top: 1px solid var(--line); min-width: 0; }
