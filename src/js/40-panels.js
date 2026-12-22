@@ -334,15 +334,19 @@ const barraTrilha = x => { const lidos = x.livros.filter(b => b.leit === 'lido')
 // O progresso e a posse são coisas diferentes: ter todos não significa ter lido todos.
 const progressoTrilha = x => x.n && !x.esc && x.lidos === x.n ? 'concluida' : x.lidos || x.livros.some(b => b.leit === 'lendo') ? 'andamento' : 'nao-iniciada';
 const prontaParaComecar = x => progressoTrilha(x) === 'nao-iniciada' && !!proximoDaTrilha(x);
-function pAtalhoTrilhas() {
-  return { id: 'trilhas-atalho', w: 'p-5 m-6', tit: 'Trilhas de leitura', montar(k) {
+const resumoTiposTrilhas = ts => `${ts.length} trilhas · ${ts.filter(x => x.t.tipo === 'livros').length} de livros · ${ts.filter(x => x.t.tipo === 'hqs').length} de HQs · ${ts.filter(x => x.t.tipo === 'hibrida').length} híbridas`;
+function pAtalhoTrilhas(id, w) {
+  return { id: id || 'trilhas-atalho', w: w || 'p-5 m-6', tit: 'Trilhas de leitura', montar(k) {
     k.corpo.innerHTML = `<p class="nota">Explore percursos de leitura com livros do acervo e recomendações.</p><p><button type="button" class="btn" data-ir="trilhas">Ver todas as trilhas ${icone('dir', 14)}</button></p>`;
-    return c => { k.sub.textContent = `${plural(c.trilhas.length, 'roteiro disponível', 'roteiros disponíveis')} · abra a guia Trilhas`; };
+    return c => { k.sub.textContent = resumoTiposTrilhas(c.trilhas); };
   } };
 }
 function pTrilhas(w, id) {
   return { id: id || 'trilhas', w: w || 'p-12', tit: 'Trilhas de leitura', montar(k) {
     segmento(k.tools, [['ordem', 'Na ordem'], ['perto', 'Falta pouco'], ['agora', 'Começar agora']], 'trilhas');
+    const destaque = document.createElement('div'); destaque.className = 'tr-destaque';
+    destaque.innerHTML = `<strong>Explore também quadrinhos e histórias nos dois formatos</strong><div><button type="button" class="btn tr-atalho-tipo" data-tr-atalho="hqs"></button><button type="button" class="btn tr-atalho-tipo" data-tr-atalho="hibrida"></button></div>`;
+    k.el.insertBefore(destaque, k.corpo);
     const filtros = document.createElement('div'); filtros.className = 'tr-filtros';
     filtros.innerHTML = `<label>Buscar<input type="search" data-tr-f="q" placeholder="Trilha, livro, autor ou tema" autocomplete="off"></label>
       <label>Tipo<select data-tr-f="tipo"><option value="">Todas</option><option value="livros">Livros</option><option value="hqs">HQs</option><option value="hibrida">Híbridas</option></select></label>
@@ -354,6 +358,7 @@ function pTrilhas(w, id) {
       <button type="button" class="btn sm" data-tr-limpar>Limpar</button>`;
     k.el.insertBefore(filtros, k.corpo);
     const valores = () => Object.fromEntries([...filtros.querySelectorAll('[data-tr-f]')].map(e => [e.dataset.trF, e.value]));
+    destaque.addEventListener('click', e => { const b = e.target.closest('[data-tr-atalho]'); if (!b) return; filtros.querySelector('[data-tr-f=tipo]').value = b.dataset.trAtalho; render(); });
     filtros.addEventListener('input', e => { if (e.target.matches('input')) render(); });
     filtros.addEventListener('change', e => { if (e.target.matches('select')) render(); });
     filtros.addEventListener('click', e => { if (e.target.closest('[data-tr-limpar]')) { filtros.querySelectorAll('[data-tr-f]').forEach(el => { el.value = ''; }); render(); } });
@@ -363,6 +368,11 @@ function pTrilhas(w, id) {
     const cobertura = document.createElement('span'); cobertura.className = 'nota'; k.pe.appendChild(cobertura);
     return c => {
       const todas = c.trilhas, selectTema = filtros.querySelector('[data-tr-f=tema]'), temaAtual = selectTema.value;
+      for (const [tipo, rotulo] of [['hqs', 'HQs'], ['hibrida', 'Híbridas']]) {
+        const botao = destaque.querySelector(`[data-tr-atalho="${tipo}"]`), n = todas.filter(x => x.t.tipo === tipo).length;
+        botao.textContent = `${n} trilhas ${rotulo}`;
+        botao.setAttribute('aria-pressed', String(filtros.querySelector('[data-tr-f=tipo]').value === tipo));
+      }
       const temas = [...new Set(todas.flatMap(x => x.livros.flatMap(tagsTema)))].sort((a, b) => rotTag(a).localeCompare(rotTag(b), 'pt-BR'));
       setHtml(selectTema, '<option value="">Todos os temas</option>' + temas.map(t => `<option value="${esc(t)}">${esc(rotTag(t))}</option>`).join(''));
       selectTema.value = temas.includes(temaAtual) ? temaAtual : '';
@@ -641,7 +651,7 @@ const VIS = {
       { k: 'fila', n: 'Por ler', ic: 'pilha', cor: 'var(--c4)' }, { k: 'recs', n: 'Recomendações na fila', ic: 'bussola', cor: 'var(--c4)' },
     ],
     valores: c => ({ acervo: K.acervo(c), leituras: K.leituras(c), fila: K.fila(c), recs: K.recs(c) }),
-    paineis: () => [pComposicao(), pEixos('geral', 'p-8'), pLendo('p-6 m-6', 'lendo-geral'), pSugestoes('p-6 m-6', 'sugestoes-geral'), pEvolucao(), pAquisicoes(false, 'p-4 m-6')],
+    paineis: () => [pComposicao(), pEixos('geral', 'p-8'), pAtalhoTrilhas('trilhas-inicio', 'p-12'), pLendo('p-6 m-6', 'lendo-geral'), pSugestoes('p-6 m-6', 'sugestoes-geral'), pEvolucao(), pAquisicoes(false, 'p-4 m-6')],
   },
   biblioteca: {
     kpis: [
@@ -667,7 +677,7 @@ const VIS = {
     valores(c) {
       const ts = c.trilhas;
       return {
-        roteiros: { v: ts.length, sub: 'inclui coleções de escolha livre' },
+        roteiros: { v: ts.length, sub: resumoTiposTrilhas(ts) },
         concluidas: { v: ts.filter(x => progressoTrilha(x) === 'concluida').length, sub: 'todos os livros marcados como lidos' },
         andamento: { v: ts.filter(x => progressoTrilha(x) === 'andamento').length, sub: 'ao menos um livro lido ou em leitura' },
         prontas: { v: ts.filter(prontaParaComecar).length, sub: 'não iniciadas com primeiro livro no acervo' },

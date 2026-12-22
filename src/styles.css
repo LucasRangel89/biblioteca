@@ -507,6 +507,12 @@ button.hb:hover { background: var(--surface-3); }
 .li-m .al-t { font-weight: 600; color: var(--ink-2); }
 .li-m .al-t.bom { color: var(--good); } .li-m .al-t.ruim { color: var(--bad); } .li-m .al-t.aviso { color: var(--warn); }
 .nq { white-space: nowrap; }
+/* Atalhos convidam a explorar quadrinhos sem mudar a ordem original dos roteiros. */
+.tr-destaque { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface-3); }
+.tr-destaque strong { color: var(--ink); font-size: 13px; }
+.tr-destaque > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.tr-destaque .tr-atalho-tipo { min-height: 38px; border-color: var(--accent-forte); color: var(--accent-forte); font-weight: 700; }
+.tr-destaque .tr-atalho-tipo[aria-pressed="true"] { background: var(--accent-forte); color: var(--accent-ink); }
 /* A guia tem filtros próprios por roteiro; eixo e dificuldade correspondem a qualquer livro visível. */
 .tr-filtros { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin: 2px 0 16px; }
 .tr-filtros label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 150px; min-width: 0; color: var(--ink-2); font-size: 12px; font-weight: 600; }
@@ -533,8 +539,9 @@ button.hb:hover { background: var(--surface-3); }
 .tr-l li:first-child .li, .tr-l li .li:hover, .tr-l li:hover + li .li { border-top-color: transparent; }
 .tr-l .pill:not([class*="-"]) { background: transparent; border: 1px dashed var(--line-2); color: var(--ink-3); }
 /* selo de tipo da trilha (livros, HQs ou híbrida) e marcador de formato do item nas híbridas */
-.pill.tr-tipo-hqs { background: color-mix(in srgb, var(--c3) 18%, var(--surface)); color: var(--ink-2); }
-.pill.tr-tipo-hibrida { background: var(--accent-soft); color: var(--accent-forte); }
+.pill.tr-tipo-hqs, .pill.tr-tipo-hibrida { font-size: 12px; font-weight: 700; border: 1px solid currentColor; padding: 4px 8px; }
+.pill.tr-tipo-hqs { background: color-mix(in srgb, var(--c3) 22%, var(--surface)); color: var(--ink); border-radius: 5px; }
+.pill.tr-tipo-hibrida { background: var(--accent-soft); color: var(--accent-forte); border-radius: 999px; }
 .pill.tr-formato { background: transparent; border: 1px solid var(--line-2); color: var(--ink-3); }
 @container (max-width: 380px) { .li.tr .tr-b { width: 64px; } }
 /* o que comprar primeiro: a linha abre o livro; o botão ao lado leva para a lista de próximas aquisições */

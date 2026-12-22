@@ -3,6 +3,7 @@
 Não executa o GitHub Actions nem substitui a validação do YAML. Confere o desenho:
   · PRs e ramos de trabalho passam pelo nível rápido, sem permissão de escrita;
   · a conferência exige geração em dia, sintaxe JavaScript e os sete testes sem navegador;
+  · falhas anteriores são explicitamente comparadas à referência, nunca tratadas como testes aprovados;
   · a publicação depende dessa conferência, mas usa o HTML já commitado;
   · só o job de publicação recebe permissão para publicar;
   · runner.temp fica no passo, não no env do job (o GitHub rejeita o arquivo inteiro).
@@ -13,7 +14,7 @@ import ast, pathlib, re, sys
 QA = pathlib.Path(__file__).resolve().parent
 RAIZ = QA.parent.parent
 RAPIDOS = ('importador', 'gerar_listagens', 'busca_capas', 'auditoria_capas', 'fluxo_capas', 'capa_digital', 'fluxo_ci')
-COMANDO = 'python3 tools/qa/tudo.py ' + ' '.join(RAPIDOS)
+COMANDO = 'python3 tools/qa/conferencia_publicacao.py testes ' + ' '.join(RAPIDOS)
 SINTAXE_JS = 'for f in src/js/*.js; do node --check "$f"; done'
 erros = []
 
@@ -58,8 +59,8 @@ confere(bool(rapido) and 'timeout-minutes: 15' in rapido, 'a conferência tem pr
 confere('actions/deploy-pages' not in ci and 'actions/upload-pages-artifact' not in ci, 'o CI não publica o site')
 for nome, bloco in (('CI', rapido), ('site', conferir)):
     artigo = 'o' if nome == 'CI' else 'a conferência do'
-    confere(re.search(r'python3 tools/atualizar\.py\n\s*git diff --exit-code', bloco) is not None,
-            f'{artigo} {nome} exige que o HTML e os JSON gerados estejam em dia')
+    confere(re.search(r'python3 tools/qa/conferencia_publicacao\.py gerados\n\s*git diff --exit-code', bloco) is not None,
+            f'{artigo} {nome} compara divergências antigas e exige que HTML e JSON gerados estejam em dia')
     confere(SINTAXE_JS in bloco, f'{artigo} {nome} confere a sintaxe dos módulos JavaScript')
     confere(COMANDO in bloco, f'{artigo} {nome} roda os sete testes rápidos, incluindo este desenho')
     confere(runner_fora_do_env_do_job(bloco), f'no {nome}, runner.temp fica no passo, não no env do job')
@@ -84,8 +85,8 @@ confere(not any(cmd in ci + site for cmd in ('gh pr merge', 'gh pr close', 'git 
         'nenhum dos dois fluxos grava num ramo, mescla ou fecha PR')
 
 print('COMANDOS CITADOS')
-confere((RAIZ / 'tools' / 'atualizar.py').is_file() and all((QA / f'{t}.py').is_file() for t in RAPIDOS),
-        'o gerador do painel e os sete scripts de teste existem')
+confere((RAIZ / 'tools' / 'atualizar.py').is_file() and (QA / 'conferencia_publicacao.py').is_file() and all((QA / f'{t}.py').is_file() for t in RAPIDOS),
+        'o gerador, a comparação das falhas antigas e os sete scripts de teste existem')
 arvore = ast.parse((QA / 'tudo.py').read_text(encoding='utf-8'))
 cadastrados = next((ast.literal_eval(n.value) for n in arvore.body if isinstance(n, ast.Assign)
                     and any(isinstance(x, ast.Name) and x.id == 'TESTES' for x in n.targets)), [])
