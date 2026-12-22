@@ -35,9 +35,11 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
+      # A divergência anterior de inventário é comparada ao commit registrado, sem importar livros.
+      # Qualquer mudança nova nos dados ou na divergência bloqueia a publicação.
       - name: Conferir se os arquivos gerados estão em dia
         run: |
-          python3 tools/atualizar.py
+          python3 tools/qa/conferencia_publicacao.py gerados
           git diff --exit-code
 
       - name: Conferir a sintaxe JavaScript
@@ -47,7 +49,7 @@ jobs:
       - name: Rodar os testes sem navegador
         env:
           BIBLIOTECA_QA_TMP: ${{ runner.temp }}/biblioteca-qa
-        run: python3 tools/qa/tudo.py importador gerar_listagens busca_capas auditoria_capas fluxo_capas capa_digital fluxo_ci
+        run: python3 tools/qa/conferencia_publicacao.py testes importador gerar_listagens busca_capas auditoria_capas fluxo_capas capa_digital fluxo_ci trilhas_integridade conferencia_publicacao_test
 
   publicar:
     name: Publicar

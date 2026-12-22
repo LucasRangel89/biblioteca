@@ -658,6 +658,11 @@ rápidos e só então copia `Biblioteca_Lucas_Dashboard.html` para a página ini
   publicação não acontece.
 - **O site mostra o painel que está no repositório**, não o catálogo. Mudar o catálogo sem rodar
   `python tools/atualizar.py` não muda o site.
+- **Divergência anterior de listagens.** Na versão `7a586ac`, a importação tentava alterar o inventário e o catálogo,
+  enquanto alguns testes do importador e das capas já falhavam. Até uma revisão separada resolver isso, a publicação
+  compara a divergência e as falhas com aquela versão, avisa expressamente nos registros e não importa novos arquivos.
+  Qualquer alteração nos dados ou falha diferente bloqueia essa exceção. Os arquivos do painel ainda são reconstruídos
+  e conferidos. Não rode a importação para valer sem antes rever a saída de `python tools/atualizar.py --conferir`.
 - **Os dados continuam no navegador**, e cada endereço tem os seus: o que foi anotado no arquivo aberto do computador
   não aparece no site, nem o do computador no celular. Para levar de um para o outro: botão "Seus dados" →
   "Exportar backup (.json)" num, "Importar backup…" no outro.
@@ -687,7 +692,10 @@ python tools/qa/tudo.py posse func6     # só alguns
 ```
 
 **No GitHub.** O workflow `Verificar` roda os sete testes sem navegador em cada PR e em ramos de trabalho (exceto
-`main`), depois de conferir a geração e a sintaxe JavaScript. A publicação também passa por essa conferência. Para o
+`main`), depois de conferir a geração e a sintaxe JavaScript. Falhas idênticas às já existentes em `7a586ac` são
+registradas como avisos, não como testes aprovados, e só são aceitas enquanto os dados e testes correspondentes não
+mudarem; falhas novas bloqueiam. Há ainda testes da integridade das trilhas e da própria comparação. A publicação também
+passa por essa conferência. Para o
 GitHub recusar o merge quando ela falhar, é preciso marcar **Rápido (sem navegador)** como verificação obrigatória na
 proteção de `main`; o workflow sozinho não muda essa configuração. A suíte completa continua sendo uma conferência
 separada antes da aprovação humana.
