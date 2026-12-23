@@ -405,7 +405,8 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Mundo sem Fim | Ken Follett | #F #romance-historico #medieval #medicina #d1 #e3 #rel-cornwell #tenho-digital #trilha-bisturi-e-fe #trilha-catedrais-e-cortes |
 | A Coluna de Fogo | Ken Follett | #F #romance-historico #religiao #d1 #e3 #rel-cornwell #tenho-digital #trilha-catedrais-e-cortes |
 | Crônicas Saxônicas (começa em O Último Reino) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital #clima-aventura #trilha-aco-e-fe |
-| Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital |
+| O Inimigo de Deus (Crônicas de Artur, vol. 2) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital |
+| Excalibur (Crônicas de Artur, vol. 3) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital |
 | Azincourt | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e2 #rel-cornwell #tenho-digital #clima-aventura #trilha-aco-e-fe #trilha-rosas-e-espadas |
 | Série Sharpe | Bernard Cornwell | #F #romance-historico #guerra #d1 #e3 #rel-cornwell #tenho-digital #clima-aventura #trilha-aco-e-fe |
 | O Último Judeu | Noah Gordon | #F #romance-historico #medieval #religiao #d1 #e2 #rel-cornwell #trilha-bisturi-e-fe |
@@ -1598,7 +1599,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Agonia do Eros | Byung-Chul Han | #NF #filosofia #d2 #e1 #tenho-digital |
 | Algunos Pareceres de Nietzsche | Jorge Luis Borges | #NF #filosofia #d2 #e1 #tenho-digital |
 | Aristóteles em 90 Minutos | Paul Strathern | #NF #introducao #filosofia #biografia #d1 #e1 #tenho-digital |
-| Arruaças uma filosofia popular brasileira | etc. | #NF #filosofia #tenho-digital |
+| Arruaças: uma filosofia popular brasileira | Luiz Antonio Simas, Luiz Rufino e Rafael Haddock-Lobo | #NF #filosofia #tenho-digital |
 | As Dores do Mundo | Arthur Schopenhauer | #NF #filosofia #classico #d2 #e1 #tenho-digital |
 | As Estrelas Descem à Terra | Theodor W. Adorno | #NF #filosofia #sociologia #d3 #e1 #tenho-digital |
 | As Máximas de Ptahhotep | Ptahhotep | #NF #filosofia #etica #antiguidade #classico #d1 #e1 #tenho-digital |
