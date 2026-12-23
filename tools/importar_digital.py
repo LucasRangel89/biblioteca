@@ -12,6 +12,9 @@ O que faz (pode rodar quantas vezes quiser: se nada mudou, nenhum arquivo é alt
       · entra também com `#verificar` no catálogo só quando o nome do arquivo é vago (sem autor, título de uma palavra,
         o emaranhado do download) — combinado com o dono em 17/11/2026; nome que se deduz com folga entra limpo;
       · arquivo que sumiu da listagem recebe a observação "ausente" (a linha fica; some do catálogo);
+      · "faltante" (conferido fora da listagem, ex.: contra o Drive) e "duplicada" (já há linha classificada
+        do mesmo arquivo) valem como "ausente": a linha fica no inventário e sai do catálogo; se o arquivo
+        voltar a aparecer na listagem da pasta, "faltante"/"ausente" saem sozinhos;
  3. atualiza o Catálogo Mestre:
       · livro que já estava catalogado (estante ou recomendação) ganha #tenho-digital;
       · os demais livros entram na seção 17, separados por eixo;
@@ -258,6 +261,12 @@ def tem_obs(r, palavra):
     return palavra in re.split(r'[\s,;]+', r.get('obs', '').lower())
 
 
+def sem_arquivo(r):
+    """A linha não tem arquivo conferido: sumiu da listagem (ausente), foi conferida fora dela e não
+    estava lá (faltante) ou já existe outra linha classificada do mesmo arquivo (duplicada)."""
+    return any(tem_obs(r, p) for p in ('ausente', 'faltante', 'duplicada'))
+
+
 def _muda_obs(r, palavra, por):
     ps = [p for p in re.split(r'[\s,;]+', r.get('obs', '')) if p and p.lower() != palavra]
     r['obs'] = ' '.join(ps + [palavra] if por else ps)
@@ -360,7 +369,7 @@ def series_de_hq(inventario):
     leva a "Kingsway Oeste"). Um nome que serve a duas séries diferentes não leva a nenhuma."""
     por_titulo, por_nome = collections.defaultdict(dict), collections.defaultdict(dict)
     for r in inventario:
-        if r['tipo'] == 'hq' and not tem_obs(r, 'ausente'):
+        if r['tipo'] == 'hq' and not sem_arquivo(r):
             obra = (chave(r['catalogo'] or r['titulo']), chave(r['autor']))
             por_titulo[chave(r['titulo'])].setdefault(obra, r)
             por_nome[chave(deduzir_hq(r['arquivo'])[0])].setdefault(obra, r)
@@ -435,11 +444,12 @@ def sincronizar(inventario, listagens):
         if raiz(r['pasta']) not in listagens:
             continue                                        # pasta sem listagem: nada foi conferido nela
         presente = (r['pasta'], r['arquivo']) in nas_listas
-        if not presente and not tem_obs(r, 'ausente'):
+        if not presente and not sem_arquivo(r):
             _muda_obs(r, 'ausente', True)
             ausentes.append(r)
-        elif presente and tem_obs(r, 'ausente'):
+        elif presente and (tem_obs(r, 'ausente') or tem_obs(r, 'faltante')):
             _muda_obs(r, 'ausente', False)
+            _muda_obs(r, 'faltante', False)
             de_volta.append(r)
     return novos, ausentes, de_volta, sem_listagem, movidos
 
@@ -450,7 +460,7 @@ def obras_do_inventario(inventario):
     A obra é identificada pelo título de catálogo (coluna `catalogo`, se houver; senão `titulo`) e pelo autor."""
     obras = collections.OrderedDict()
     for r in inventario:
-        if r['tipo'] not in TIPOS_CATALOGO or tem_obs(r, 'ausente'):
+        if r['tipo'] not in TIPOS_CATALOGO or sem_arquivo(r):
             continue
         titulo = r['catalogo'] or r['titulo']
         k = (chave(titulo), chave(r['autor']))
@@ -630,7 +640,7 @@ def _subpasta_sem_listagem(r):
 
 def contar(inventario, obras):
     """Os números do inventário: arquivos, subpastas de séries de quadrinhos, pastas e obras (livros e quadrinhos)."""
-    ativos = list({(r['pasta'], r['arquivo']): r for r in inventario if not tem_obs(r, 'ausente')}.values())
+    ativos = list({(r['pasta'], r['arquivo']): r for r in inventario if not sem_arquivo(r)}.values())
     hq = sum(o['genero'] == 'HQ' for o in obras.values())
     return {'arquivos': sum(r['formato'] != FORMATO_PASTA for r in ativos),
             'series': sum(r['formato'] == FORMATO_PASTA and r['tipo'] == 'hq' for r in ativos),
@@ -644,7 +654,7 @@ def _plural(n, um, varios):
 
 
 def texto_resumo(inventario, obras, rel, listagens, sem_listagem, outros=(), movidos=()):
-    ativos = [r for r in inventario if not tem_obs(r, 'ausente')]
+    ativos = [r for r in inventario if not sem_arquivo(r)]
     por_tipo = collections.Counter()
     for r in ativos:
         por_tipo[r['tipo']] += 1
@@ -698,9 +708,11 @@ def texto_resumo(inventario, obras, rel, listagens, sem_listagem, outros=(), mov
           'quadrinhos, também do nome da subpasta). Revise a linha no inventário (tipo, título, autor, eixo, gênero) e apague `novo` da coluna `obs`. '
           'Os que têm nome vago — sem autor, um título de uma palavra, o emaranhado do download — levam também `#verificar` no catálogo.',
           [f'- `{r["pasta"]}/{r["arquivo"]}` → {r["titulo"]} — {r["autor"] or "sem autor"}' for r in novos])
-    aus = [r for r in inventario if tem_obs(r, 'ausente')]
-    lista('Arquivos ausentes', 'Estão no inventário, mas não aparecem mais na listagem da pasta. Se o arquivo foi apagado de propósito, apague a linha.',
-          [f'- `{r["pasta"]}/{r["arquivo"]}` — {r["titulo"]}' for r in aus])
+    aus = [r for r in inventario if sem_arquivo(r)]
+    lista('Arquivos ausentes, faltantes e duplicados', 'Estão no inventário, mas sem arquivo conferido: sumiram da listagem '
+          '(`ausente`), foram conferidos fora dela e não estavam lá (`faltante`) ou já têm outra linha classificada (`duplicada`). '
+          'A linha fica e sai do catálogo; se o arquivo voltar à listagem da pasta, `ausente`/`faltante` saem sozinhos.',
+          [f'- `{r["pasta"]}/{r["arquivo"]}` — {r["titulo"]} · `{r["obs"]}`' for r in aus])
     lista('Arquivos que mudaram de pasta', 'Nesta execução, o nome do arquivo é o mesmo, mas ele estava em outro lugar: a linha do inventário '
           'foi remanejada para onde o arquivo está agora (uma subpasta, ou outra pasta da biblioteca). '
           'Título, autor, eixo, gênero e marcadores não foram tocados.',
