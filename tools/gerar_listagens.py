@@ -88,6 +88,19 @@ NOMES_PENDENTES = {
     '90 minutos': _PENDENTE_POR_SERIE,       # Strathern "em 90 minutos": inventário por assunto (Filosofia/Ciências/Física)
     'o livro d': _PENDENTE_POR_SERIE,        # coleção "O Livro da/do...": inventário por assunto, 9/9 já catalogados
     'ramatis': _PENDENTE_POR_SERIE,          # destino Religião, Espiritualidade e Mitologia por assunto; sem estante própria
+    # Via A do fechamento pós-pacote: estantes cuja pasta no PC gera incompleta (arquivos ainda planos na mãe
+    # Tecnologia e Informação / grafia divergente) não viram listagem nova pela metade — a antiga segue mantida
+    # como sem pasta e nenhum ausente novo é criado. Critério objetivo para sair da pendência, nas duas: a pasta
+    # própria no PC cobrir 100% das linhas da estante numa prévia (--conferir com cobertura = total).
+    'negocios e gestao': ('a pasta desta estante no PC está incompleta ou não existe como pasta própria '
+                         '(arquivos planos em Tecnologia e Informação); gerar a listagem pela metade criaria '
+                         'dezenas de ausentes — pendente até a pasta própria cobrir 100% da estante na prévia'),
+    'i a': ('a pasta I.A dentro de Ciências está incompleta frente ao inventário (arquivos de IA seguem planos '
+            'em Tecnologia e Informação ou com grafia divergente); gerar Inteligência Artificial pela metade '
+            'criaria ausentes — pendente até a pasta I.A cobrir 100% da estante na prévia'),
+    'inteligencia artificial': ('a pasta desta estante no PC está incompleta frente ao inventário (arquivos de IA '
+                               'seguem planos em Tecnologia e Informação ou com grafia divergente); gerar pela '
+                               'metade criaria ausentes — pendente até cobrir 100% da estante na prévia'),
 }
 
 AVISO_OBSOLETA = '# listagem obsoleta'
@@ -340,7 +353,11 @@ def _descobrir_estantes(mapa, alvos, por_chave, notas):
                 if _abs(filho) in ja_listadas:
                     continue                            # já é listagem: a subárvore é percorrida por ela
                 k = chave_de_nome(sub)
-                if k in NOMES_PENDENTES or k not in alvos:
+                if k in NOMES_PENDENTES:
+                    notas.setdefault('pendentes', []).append((str(filho), sub, NOMES_PENDENTES[k]))
+                    manter.append(sub)          # pendente: não vira listagem, continua caminho dentro da mãe
+                    continue
+                if k not in alvos:
                     manter.append(sub)
                     continue
                 nome = por_chave.get(k, sub)

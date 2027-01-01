@@ -304,6 +304,7 @@ toca(pb / 'Não Ficção' / 'Psicologia' / 'História Fundamentos e Introduçõe
 toca(pb / 'Não Ficção' / 'Ciências' / 'I.A', 'Ia Livro.epub')
 toca(pb / 'Não Ficção' / '90 minutos', 'Serie 90.epub')
 toca(pb / 'Não Ficção' / 'O Livro D', 'Colecao D.epub')
+toca(pb / 'Não Ficção' / 'Negócios e Gestão', 'Negocios Livro.epub')
 toca(pb / 'HQs' / 'Volumes únicos', 'Grossa Um.pdf', 'Grossa Dois.cbz')
 toca(pb / 'HQs' / 'Serie Exemplo', 'Edicao 01.cbr')
 toca(pb / 'Revistas' / 'Cult', 'Revista Cult.epub')
@@ -314,8 +315,12 @@ mapa_v = G.mapa_de_pastas(pb, conhecidas=ESTANTES2, notas=notas2)
 confere(mapa_v.get('História, Fundamentos e Introduções (Psicologia)')
         == pb / 'Não Ficção' / 'Psicologia' / 'História Fundamentos e Introduções',
         'variante de nome sem o sufixo (Psicologia) é descoberta com o nome canônico', sorted(mapa_v))
-confere(mapa_v.get('Inteligência Artificial') == pb / 'Não Ficção' / 'Ciências' / 'I.A',
-        'pasta I.A dentro de Ciências é descoberta como Inteligência Artificial', sorted(mapa_v))
+confere('Inteligência Artificial' not in mapa_v
+        and any(n == 'I.A' for _c, n, _m in notas2.get('pendentes', [])),
+        'pasta I.A incompleta fica pendente explícita (Via A): não gera Inteligência Artificial pela metade', notas2.get('pendentes'))
+confere('Negócios e Gestão' not in mapa_v
+        and any(n == 'Negócios e Gestão' for _c, n, _m in notas2.get('pendentes', [])),
+        'Negócios e Gestão incompleta fica pendente explícita (Via A): listagem antiga mantida, nenhum ausente novo', notas2.get('pendentes'))
 confere(not any(k in mapa_v for k in ('90 minutos', 'O Livro D', 'I.A'))
         and {n for _c, n, _m in notas2.get('pendentes', [])} >= {'90 minutos', 'O Livro D'},
         'pastas por série/coleção (90 minutos, O Livro D) ficam pendentes e não viram listagem própria', notas2.get('pendentes'))
