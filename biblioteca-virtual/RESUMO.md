@@ -4,33 +4,33 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 
 ## Números
 
-- **2471 arquivos** no inventário (1164 epub, 1149 pdf, 84 cbr, 45 cbz, 13 rar, 6 mobi, 5 zip, 4 azw3, 1 txt) e **104 pastas de séries** de quadrinhos (cada uma guarda as edições de uma série), em 43 pastas.
-- **2147 obras** diferentes: **1902 livros** e **245 quadrinhos**. O mesmo livro em dois formatos, ou em duas pastas, conta uma vez; uma série de quadrinhos conta uma vez, sejam quantas forem as edições.
+- **2703 arquivos** no inventário (1341 epub, 1203 pdf, 84 cbr, 45 cbz, 13 rar, 6 mobi, 5 azw3, 5 zip, 1 txt) e **104 pastas de séries** de quadrinhos (cada uma guarda as edições de uma série), em 43 pastas — 42 deles dentro de subpasta da própria pasta.
+- **2260 obras** diferentes: **2015 livros** e **245 quadrinhos**. O mesmo livro em dois formatos, ou em duas pastas, conta uma vez; uma série de quadrinhos conta uma vez, sejam quantas forem as edições.
 - **25** delas também estão na estante física (`#tenho-fisico #tenho-digital`).
-- **174** estavam entre as recomendações do catálogo e agora aparecem como `#tenho-digital`.
-- **1948** são novas no catálogo: entraram na seção 17.
+- **175** estavam entre as recomendações do catálogo e agora aparecem como `#tenho-digital`.
+- **2060** são novas no catálogo: entraram na seção 17.
 - Ficaram só no inventário, fora do catálogo: 12 apostila, 3 artigo, 8 outro, 33 periodico (linhas do inventário).
 
 ## Seção 17, por eixo
 
 | Eixo | Livros | Quadrinhos |
 |---|---|---|
-| 2. Ficção científica, fantasia e distopia | 161 | 150 |
-| 3. Clássicos universais e romances de ideias | 34 | 11 |
-| 4. América Latina, Brasil e lusofonia (ficção) | 78 | 11 |
-| 5. Ficção contemporânea e mundial | 37 | 14 |
-| 6. Romances históricos | 27 | 8 |
-| 7. Horror, weird fiction e mistério | 77 | 41 |
+| 1. Pré-história, neandertais e origens | 1 | 0 |
+| 2. Ficção científica, fantasia e distopia | 164 | 150 |
+| 3. Clássicos universais e romances de ideias | 36 | 11 |
+| 4. América Latina, Brasil e lusofonia (ficção) | 81 | 11 |
+| 5. Ficção contemporânea e mundial | 40 | 14 |
+| 6. Romances históricos | 34 | 8 |
+| 7. Horror, weird fiction e mistério | 86 | 41 |
 | 8. Poesia e cartas | 9 | 0 |
-| 9. Filosofia, ética e existência (não ficção) | 181 | 1 |
-| 10. Mente, consciência e neurociência | 65 | 0 |
-| 11. Política, poder, autoritarismo e economia | 157 | 3 |
-| 12. Sociedade, antropologia, cultura e história | 104 | 2 |
-| 13. Ciência, tecnologia e futuro | 226 | 1 |
-| 14. Psicologia, psicanálise e comportamento | 400 | 0 |
-| 15. Espiritualidade, espiritismo e mistérios da consciência | 91 | 1 |
-| 16. Artes, escrita, cinema e parentalidade | 57 | 0 |
-| A classificar | 1 | 0 |
+| 9. Filosofia, ética e existência (não ficção) | 200 | 1 |
+| 10. Mente, consciência e neurociência | 68 | 0 |
+| 11. Política, poder, autoritarismo e economia | 161 | 3 |
+| 12. Sociedade, antropologia, cultura e história | 111 | 2 |
+| 13. Ciência, tecnologia e futuro | 238 | 1 |
+| 14. Psicologia, psicanálise e comportamento | 416 | 0 |
+| 15. Espiritualidade, espiritismo e mistérios da consciência | 104 | 1 |
+| 16. Artes, escrita, cinema e parentalidade | 68 | 0 |
 
 ## Tenho nos dois formatos
 
@@ -99,6 +99,7 @@ Estavam no catálogo como recomendação; continuam na seção de origem, agora 
 - O Nome do Vento — Patrick Rothfuss (seção 2)
 - O Problema dos Três Corpos — Cixin Liu (seção 2)
 - Os Despossuídos — Ursula K. Le Guin (seção 2)
+- Os Próprios Deuses — Isaac Asimov (seção 2)
 - Piranesi — Susanna Clarke (seção 2)
 - Solaris — Stanisław Lem (seção 2)
 - Um Estranho numa Terra Estranha — Robert A. Heinlein (seção 2)
@@ -324,14 +325,6 @@ Título, autor ou identificação incertos (coluna `obs` = `verificar`). Os que 
 - Tesouros Medievais — sem autor · arquivo `História\tesouros medievais.pdf`
 - Trilogia Lovecraft — sem autor · subpasta `HQs e Graphic Novels\Trilogia Lovecraft`
 
-## Sem dificuldade nem extensão
-
-Obras da seção 17 ainda não classificadas (coluna `marcadores` vazia no inventário): por ora levam só os marcadores padrão da pasta.
-
-- Encantamento (sobre política de vida) — Luiz Antonio Simas Luiz Rufino · pasta `Sociologia e Antropologia`
-- FLECHA NO TEMPO — Luiz Antonio Simas e Luiz Rufino · pasta `Sociologia e Antropologia`
-- Quarto de despejo diário de uma favelada — Carolina Maria de Jesus · pasta `Biografias e Memórias`
-
 ## Arquivos novos, a revisar
 
 Entraram nesta execução ou numa anterior, com título e autor deduzidos do nome do arquivo (nas pastas de quadrinhos, também do nome da subpasta). Revise a linha no inventário (tipo, título, autor, eixo, gênero) e apague `novo` da coluna `obs`. Os que têm nome vago — sem autor, um título de uma palavra, o emaranhado do download — levam também `#verificar` no catálogo.
@@ -342,56 +335,37 @@ Entraram nesta execução ou numa anterior, com título e autor deduzidos do nom
 - `Biografias e Memórias/Em Busca de Sentido (Viktor E. Frankl) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Em Busca de Sentido — Viktor E. Frankl
 - `Biografias e Memórias/Memórias, Sonhos, Reflexões (Carl G. Jung) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Memórias, Sonhos, Reflexões — Carl G. Jung
 - `Biografias e Memórias/O Ultimo Sopro de Vida (Paul Kalanithi) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Ultimo Sopro de Vida — Paul Kalanithi
-- `Biografias e Memórias/Quarto de despejo diário de uma favelada (Carolina Maria de Jesus) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Quarto de despejo diário de uma favelada — Carolina Maria de Jesus
-- `Ciências/Mortais nós, a medicina e o que realmente importa no final (Atul Gawande) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Mortais nós, a medicina e o que realmente importa no final — Atul Gawande
 - `Ciências/Sete Breves Lições de Física (Carlo Rovelli) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Sete Breves Lições de Física — Carlo Rovelli
 - `Clássicos & Épicos/A náusea (Jean-Paul Sartre) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A náusea — Jean-Paul Sartre
 - `Clássicos & Épicos/Anna Kariênina (Tolstói Liev) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Anna Kariênina — Tolstói Liev
-- `Clássicos & Épicos/Cândido ou o Otimismo (Voltaire [Voltaire]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Cândido ou o Otimismo — Voltaire
 - `Clássicos & Épicos/Coração das Trevas (Joseph Conrad) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Coração das Trevas — Joseph Conrad
-- `Clássicos & Épicos/Grande Sertão Veredas Edição Comemorativa (Coleção Guimarães Rosa) (João Guimarães Rosa) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Grande Sertão Veredas Edição Comemorativa (Coleção Guimarães Rosa) — João Guimarães Rosa
 - `Clássicos & Épicos/Ilíada e Odisseia (Box Homero) (Homero) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Ilíada — Homero
 - `Clássicos & Épicos/O jogo da amarelinha (Julio Cortazar) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O jogo da amarelinha — Julio Cortazar
-- `Clássicos & Épicos/O Mestre e Margarida (Nova edição) (Mikhail Bulgakov) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Mestre e Margarida (Nova edição) — Mikhail Bulgakov
 - `Clássicos & Épicos/O mundo se despedaça (Chinua Achebe) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O mundo se despedaça — Chinua Achebe
 - `Clássicos & Épicos/Os irmãos Karamázov (Fiódor Dostoiévski) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os irmãos Karamázov — Fiódor Dostoiévski
 - `Clássicos & Épicos/Os ratos (Dyonelio Machado) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os ratos — Dyonelio Machado
 - `Clássicos & Épicos/Pedro Páramo (Juan Rulfo) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Pedro Páramo — Juan Rulfo
 - `Clássicos & Épicos/Sidarta (Hermann Hesse) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Sidarta — Hermann Hesse
 - `Clássicos & Épicos/Um dia na vida de Ivan Deníssovitch (Aleksandr Isaievitch Soljenitsin) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Um dia na vida de Ivan Deníssovitch — Aleksandr Isaievitch Soljenitsin
-- `Contos & Crônicas/Contos Gauchescos e Lendas do Sul (Simões Lopes Neto) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Contos Gauchescos e Lendas do Sul — Simões Lopes Neto
 - `Contos & Crônicas/Erva brava (Paulliny Tort) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Erva brava — Paulliny Tort
-- `Contos & Crônicas/Mas em que mundo tu vive (José Falero) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Mas em que mundo tu vive — José Falero
-- `Ficção Científica/2001 Uma odisseia no espaço (Odisseia no espaço, 1) (Clarke Arthur C., Fernandes Fábio) (z-library.sk, 1lib.sk, z-lib.sk).epub` → 2001 Uma odisseia no espaço (Odisseia no espaço, 1) — Clarke Arthur C., Fernandes Fábio
 - `Ficção Científica/A estrada (Cormac McCarthy) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A estrada — Cormac McCarthy
 - `Ficção Científica/Antes de Adão (Jack London) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Antes de Adão — Jack London
-- `Ficção Científica/Box Trilogia O Senhor dos Anéis (J.R.R. Tolkien [Tolkien, J.R.R.]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Box Trilogia O Senhor dos Anéis — J.R.R. Tolkien
 - `Ficção Científica/Ensaio sobre a cegueira (José Saramago) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Ensaio sobre a cegueira — José Saramago
-- `Ficção Científica/História da sua vida e outros contos (Ted Chiang) (z-library.sk, 1lib.sk, z-lib.sk).epub` → História da sua vida e outros contos — Ted Chiang
 - `Ficção Científica/Klara e o Sol (Ishiguro, Kazuo [Ishiguro, Kazuo]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Klara e o Sol — Ishiguro, Kazuo
 - `Ficção Científica/Piranesi (Susanna Clarke) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Piranesi — Susanna Clarke
-- `Ficção Científica/(Xenogênese 1) Despertar (Octavia E. Butler [Butler, Octavia E.]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → (Xenogênese 1) Despertar — Octavia E. Butler
 - `Ficção de Guerra & Histórica/A guerra do fim do mundo (Mario Vargas Llosa [Llosa, Mario Vargas]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A guerra do fim do mundo — Mario Vargas Llosa
 - `Ficção de Guerra & Histórica/A Menina que Roubava Livros (Markus Zusak) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Menina que Roubava Livros — Markus Zusak
-- `Ficção de Guerra & Histórica/Ayla, A Filha das Cavernas (Jean M. Auel [Jean M. Auel]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Ayla, A Filha das Cavernas — Jean M. Auel
-- `Ficção de Guerra & Histórica/Matadouro-cinco (BRAZ 2019) [= Slaughterhouse-Five (1969)] (Kurt Vonnegut) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Matadouro-cinco (BRAZ 2019) [= Slaughterhouse-Five (1969)] — Kurt Vonnegut
 - `Ficção de Guerra & Histórica/Meio Sol Amarelo (Chimamanda Ngozi Adichie) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Meio Sol Amarelo — Chimamanda Ngozi Adichie
 - `Ficção de Guerra & Histórica/Netto perde sua alma (Tabajara Ruas) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Netto perde sua alma — Tabajara Ruas
 - `Ficção de Guerra & Histórica/Portões de Fogo (Steven Pressfield [Pressfield, Steven]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Portões de Fogo — Steven Pressfield
 - `Ficção de Guerra & Histórica/Tragam os corpos (Hilary Mantel) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Tragam os corpos — Hilary Mantel
 - `Ficção de Guerra & Histórica/Trindade - Guerra das rosas - vol. 2 (Conn Iggulden) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Trindade - Guerra das rosas - vol. 2 — Conn Iggulden
 - `Ficção de Guerra & Histórica/Um Defeito de Cor (Ana Maria Gonçalves) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Um Defeito de Cor — Ana Maria Gonçalves
-- `Ficção de Guerra & Histórica/Wolf Hall (Thomas Cromwell 1) (Hilary Mantel) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Wolf Hall (Thomas Cromwell 1) — Hilary Mantel
 - `Filosofia/A Condição Humana (Hannah Arendt) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Condição Humana — Hannah Arendt
 - `Filosofia/A Estrutura das Revoluções Científicas (Thomas S. Kuhn) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Estrutura das Revoluções Científicas — Thomas S. Kuhn
-- `Filosofia/Arruaças uma filosofia popular brasileira ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).mobi` → Arruaças uma filosofia popular brasileira — etc.
-- `Filosofia/Fédon ou Sobre a Imortalidade da Alma Novíssima versão diretamente do original (Platão, Platão) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Fédon ou Sobre a Imortalidade da Alma Novíssima versão diretamente do original — Platão, Platão
 - `Filosofia/Por uma moral da ambiguidade (Simone de Beauvoir) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Por uma moral da ambiguidade — Simone de Beauvoir
 - `Filosofia/Vigiar e Punir (Michel Foucault) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Vigiar e Punir — Michel Foucault
-- `História/Armas, germes e aço  Os destinos das sociedades humanas (Jared Diamond) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Armas, germes e aço  Os destinos das sociedades humanas — Jared Diamond
-- `História/Eichmann em Jerusalém - Um relato sobre a banalidade do mal (Hannah Arendt) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Eichmann em Jerusalém - Um relato sobre a banalidade do mal — Hannah Arendt
 - `História/Formação do Brasil contemporâneo (Caio Prado Júnior) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Formação do Brasil contemporâneo — Caio Prado Júnior
-- `História/O despertar de tudo Uma nova história da humanidade (David Graeber, David Wengrow) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O despertar de tudo Uma nova história da humanidade — David Graeber, David Wengrow
 - `HQs e Graphic Novels/A estrada (Manu Larcenet, Cormac McCarthy) (z-library.sk, 1lib.sk, z-lib.sk).cbz` → A Estrada (HQ) — Manu Larcenet
 - `Literatura Contemporânea & Estrangeira/A casa dos espíritos (Isabel Allende) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A casa dos espíritos — Isabel Allende
 - `Literatura Contemporânea & Estrangeira/A paixão segundo G.H. (Clarice Lispector) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A paixão segundo G.H. — Clarice Lispector
@@ -411,50 +385,162 @@ Entraram nesta execução ou numa anterior, com título e autor deduzidos do nom
 - `Psicologia/O carrasco do amor (Irvin D. Yalom) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O carrasco do amor — Irvin D. Yalom
 - `Psicologia/O Homem que Confundiu Sua Mulher Com um Chapéu (Oliver Sacks) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Homem que Confundiu Sua Mulher Com um Chapéu — Oliver Sacks
 - `Psicologia/O Medo à Liberdade (Erich Fromm) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → O Medo à Liberdade — Erich Fromm
-- `Psicologia/Uma hora de conexão sessões sobre memória e _vulnerabilidade (Irvin D. Yalom  Benjamin Yalom) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Uma hora de conexão sessões sobre memória e _vulnerabilidade — Irvin D. Yalom  Benjamin Yalom
-- `Religião, Espiritualidade e Mitologia/1. Nosso lar ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).epub` → 1. Nosso lar — etc.
-- `Religião, Espiritualidade e Mitologia/A Ciência Encantada das Macumbas (Luiz Antonio Simas e Luiz Rufino) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → A Ciência Encantada das Macumbas — Luiz Antonio Simas e Luiz Rufino
-- `Religião, Espiritualidade e Mitologia/As variedades da experiência religiosa um estudo sobre a natureza humana (William James) (z-library.sk, 1lib.sk, z-lib.sk).epub` → As variedades da experiência religiosa um estudo sobre a natureza humana — William James
-- `Religião, Espiritualidade e Mitologia/Cinquenta Anos Depois (Francisco Cândido Xavier) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Cinquenta Anos Depois — Francisco Cândido Xavier
-- `Religião, Espiritualidade e Mitologia/ebook-ogum (Unknown) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → ebook-ogum — Unknown
-- `Religião, Espiritualidade e Mitologia/Há dois mil anos (Série Romances de Emmanuel) (Xavier, Francisco Cândido  (Espírito) etc.) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Há dois mil anos (Série Romances de Emmanuel) (Xavier, Francisco Cândido  (Espírito) etc.) — (autor não informado)
 - `Religião, Espiritualidade e Mitologia/Lendas africanas dos Orixás (Pierre Verger) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Lendas africanas dos Orixás — Pierre Verger
-- `Religião, Espiritualidade e Mitologia/Livro Tibetano dos Mortos (Autor Desconhecido) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Livro Tibetano dos Mortos — Autor Desconhecido
-- `Religião, Espiritualidade e Mitologia/Na trilha dos orixás (Portuguese Edition) (Ernesto Xavier) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Na trilha dos orixás (Portuguese Edition) — Ernesto Xavier
 - `Religião, Espiritualidade e Mitologia/Obra Completa de Allan Kardec Inclui O Livro dos Espíritos e mais 7 obras (Edição Definitiva) (Allan Kardec) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Obra Completa de Allan Kardec Inclui O Livro dos Espíritos e mais 7 obras (Edição Definitiva) — Allan Kardec
 - `Religião, Espiritualidade e Mitologia/Vida Depois da Vida (Moody Dr Raymond Jr) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Vida Depois da Vida — Moody Dr Raymond Jr
-- `Revistas/101 livros que mudaram a humanidade (Superinteressante) (Z-Library).pdf` → 101 Livros que Mudaram a Humanidade — Superinteressante
-- `Revistas/As Epidemias Na História - Revista Aventuras Na História - Grupo Perfil.pdf` → As Epidemias na História - Revista Aventuras na História — Grupo Perfil
-- `Revistas/Ciência Proibida_ As experiências científicas mais perigosas, assustadoras e cruéis já realizadas-Superinteressante (2015).epub` → Ciência Proibida: As Experiências Científicas Mais Perigosas, Assustadoras e Cruéis Já Realizadas-Superinteressante (2015) — sem autor
-- `Revistas/(Coleção Superinteressante)- Prato Sujo - Como a indústria manipula os alimentos para viciar você!-Editora Abril (2013).epub` → (Coleção Superinteressante)- Prato Sujo - como a Indústria Manipula os Alimentos para Viciar Você!-Editora Abril (2013) — sem autor
-- `Revistas/Cult 228 – Marx e as Crises do Capitalismo (2020).epub` → Cult 228 – Marx e as Crises do Capitalismo (2020) — sem autor
-- `Revistas/Cult 251 – Parentabilidade e Vulnerabilidades (2020).epub` → Cult 251 – Parentabilidade e Vulnerabilidades (2020) — sem autor
-- `Revistas/Cult 256 – Pulsão de Morte (Autores, Vários [Autores, Vários]) (Z-Library).epub` → Cult 256 – Pulsão de Morte — Autores, Vários [Autores, Vários]
-- `Revistas/Cult 258 – Cancelamento da Cultura, Cultura do Cancelamento (2020).epub` → Cult 258 – Cancelamento da Cultura, Cultura do Cancelamento (2020) — sem autor
-- `Revistas/Dossiê SuperInteressante_ A História do Rock-Abril (209).pdf` → Dossiê SuperInteressante: A História do Rock-Abril (209) — sem autor
-- `Revistas/Revista Mundo Estranho A rebelião da inteligência artificial (Varios) (Z-Library).pdf` → Revista Mundo Estranho a Rebelião da Inteligência Artificial — Varios
-- `Revistas/REVISTA SUPERINTERESSANTE - COMO EXPLICAR O MUNDO PARA CRIANÇAS.pdf` → Revista Superinteressante — COMO EXPLICAR O MUNDO PARA CRIANÇAS
-- `Revistas/Revista Trocados - Vol. 01 - Varios Autores.pdf` → Revista Trocados - Vol. 01 — Varios Autores
-- `Revistas/Rodrigo Rezende - Ciência Nazista-Superinteressante (2014).epub` → Rodrigo Rezende - Ciência Nazista-Superinteressante (2014) — sem autor
-- `Revistas/Salvador Nogueira - Extraterrestres - Onde eles estão e como a ciência tenta encontrá-los-Editora Abril, Super Interessante (2014).epub` → Salvador Nogueira - Extraterrestres - Onde Eles Estão e como a Ciência Tenta Encontrá-los-Editora Abril, Super Interessante (2014) — sem autor
-- `Revistas/Super Interessante - As Revoluções das Três Últimas Décadas em 16 Reportagens Históricas - E Atualizadas-Editora Abril (2017).pdf` → Super Interessante - as Revoluções das Três Últimas Décadas em 16 Reportagens Históricas - e Atualizadas-Editora Abril (2017) — sem autor
-- `Revistas/(Super Interessante - Coleção Mitologia) Livro 1_ Deuses. 1-Editora Abril (2011).pdf` → (Super Interessante - Coleção Mitologia) Livro 1: Deuses. 1-Editora Abril (2011) — sem autor
-- `Revistas/(Super Interessante - Coleção Mitologia) Livro 2_ Heróis. 2-Editora Abril (2011).pdf` → (Super Interessante - Coleção Mitologia) Livro 2: Heróis. 2-Editora Abril (2011) — sem autor
-- `Revistas/(Super Interessante - Coleção Mitologia) Livro 3_ Lendas. 3-Editora Abril (2011).pdf` → (Super Interessante - Coleção Mitologia) Livro 3: Lendas. 3-Editora Abril (2011) — sem autor
-- `Revistas/[Super Interessante] Felipe van Deursen - 3 Mil Anos de Guerra (2017, Editora Abril S. A.) - libgen.li.pdf` → 3 Mil Anos de Guerra — [Super Interessante] Felipe van Deursen
-- `Revistas/(Superinteressante Coleções) Salvador Nogueira (edição e textos.epub` → (Superinteressante Coleções) Salvador Nogueira (edição e Textos — sem autor
+- `Revistas/Superinteressante/101 livros que mudaram a humanidade (Superinteressante) (Z-Library).pdf` → 101 Livros que Mudaram a Humanidade — Superinteressante
+- `Revistas/Outras/As Epidemias Na História - Revista Aventuras Na História - Grupo Perfil.pdf` → As Epidemias na História - Revista Aventuras na História — Grupo Perfil
+- `Revistas/Superinteressante/Ciência Proibida_ As experiências científicas mais perigosas, assustadoras e cruéis já realizadas-Superinteressante (2015).epub` → Ciência Proibida: As Experiências Científicas Mais Perigosas, Assustadoras e Cruéis Já Realizadas-Superinteressante (2015) — sem autor
+- `Revistas/Superinteressante/(Coleção Superinteressante)- Prato Sujo - Como a indústria manipula os alimentos para viciar você!-Editora Abril (2013).epub` → (Coleção Superinteressante)- Prato Sujo - como a Indústria Manipula os Alimentos para Viciar Você!-Editora Abril (2013) — sem autor
+- `Revistas/Cult/Cult 228 – Marx e as Crises do Capitalismo (2020).epub` → Cult 228 – Marx e as Crises do Capitalismo (2020) — sem autor
+- `Revistas/Cult/Cult 251 – Parentabilidade e Vulnerabilidades (2020).epub` → Cult 251 – Parentabilidade e Vulnerabilidades (2020) — sem autor
+- `Revistas/Cult/Cult 256 – Pulsão de Morte (Autores, Vários [Autores, Vários]) (Z-Library).epub` → Cult 256 – Pulsão de Morte — Autores, Vários [Autores, Vários]
+- `Revistas/Cult/Cult 258 – Cancelamento da Cultura, Cultura do Cancelamento (2020).epub` → Cult 258 – Cancelamento da Cultura, Cultura do Cancelamento (2020) — sem autor
+- `Revistas/Superinteressante/Dossiê SuperInteressante_ A História do Rock-Abril (209).pdf` → Dossiê SuperInteressante: A História do Rock-Abril (209) — sem autor
+- `Revistas/Outras/Revista Mundo Estranho A rebelião da inteligência artificial (Varios) (Z-Library).pdf` → Revista Mundo Estranho a Rebelião da Inteligência Artificial — Varios
+- `Revistas/Superinteressante/REVISTA SUPERINTERESSANTE - COMO EXPLICAR O MUNDO PARA CRIANÇAS.pdf` → Revista Superinteressante — COMO EXPLICAR O MUNDO PARA CRIANÇAS
+- `Revistas/Outras/Revista Trocados - Vol. 01 - Varios Autores.pdf` → Revista Trocados - Vol. 01 — Varios Autores
+- `Revistas/Superinteressante/Rodrigo Rezende - Ciência Nazista-Superinteressante (2014).epub` → Rodrigo Rezende - Ciência Nazista-Superinteressante (2014) — sem autor
+- `Revistas/Superinteressante/Salvador Nogueira - Extraterrestres - Onde eles estão e como a ciência tenta encontrá-los-Editora Abril, Super Interessante (2014).epub` → Salvador Nogueira - Extraterrestres - Onde Eles Estão e como a Ciência Tenta Encontrá-los-Editora Abril, Super Interessante (2014) — sem autor
+- `Revistas/Superinteressante/Super Interessante - As Revoluções das Três Últimas Décadas em 16 Reportagens Históricas - E Atualizadas-Editora Abril (2017).pdf` → Super Interessante - as Revoluções das Três Últimas Décadas em 16 Reportagens Históricas - e Atualizadas-Editora Abril (2017) — sem autor
+- `Revistas/Superinteressante/(Super Interessante - Coleção Mitologia) Livro 1_ Deuses. 1-Editora Abril (2011).pdf` → (Super Interessante - Coleção Mitologia) Livro 1: Deuses. 1-Editora Abril (2011) — sem autor
+- `Revistas/Superinteressante/(Super Interessante - Coleção Mitologia) Livro 2_ Heróis. 2-Editora Abril (2011).pdf` → (Super Interessante - Coleção Mitologia) Livro 2: Heróis. 2-Editora Abril (2011) — sem autor
+- `Revistas/Superinteressante/(Super Interessante - Coleção Mitologia) Livro 3_ Lendas. 3-Editora Abril (2011).pdf` → (Super Interessante - Coleção Mitologia) Livro 3: Lendas. 3-Editora Abril (2011) — sem autor
+- `Revistas/Superinteressante/[Super Interessante] Felipe van Deursen - 3 Mil Anos de Guerra (2017, Editora Abril S. A.) - libgen.li.pdf` → 3 Mil Anos de Guerra — [Super Interessante] Felipe van Deursen
+- `Revistas/Superinteressante/(Superinteressante Coleções) Salvador Nogueira (edição e textos.epub` → (Superinteressante Coleções) Salvador Nogueira (edição e Textos — sem autor
 - `Sociedade e Política/A Sociedade do Espetáculo (Guy Debord) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Sociedade do Espetáculo — Guy Debord
 - `Sociedade e Política/O Caminho da Servidão (Friedrich August Hayek) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Caminho da Servidão — Friedrich August Hayek
-- `Sociedade e Política/O eterno fascismo (Umberto Eco) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O eterno fascismo — Umberto Eco
-- `Sociedade e Política/Orientalismo - O Oriente Como Invenção do Ocidente (Said, Edward W.) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Orientalismo - O Oriente Como Invenção do Ocidente — Said, Edward W.
 - `Sociedade e Política/Realismo Capitalista (Mark Fisher) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Realismo Capitalista — Mark Fisher
-- `Sociedade e Política/Sobre a tirania Vinte lições do século XX para o presente (Timothy Snyder [Snyder, Timothy]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Sobre a tirania Vinte lições do século XX para o presente — Timothy Snyder
-- `Sociologia e Antropologia/Encantamento (sobre política de vida) (Luiz Antonio Simas Luiz Rufino) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Encantamento (sobre política de vida) — Luiz Antonio Simas Luiz Rufino
-- `Sociologia e Antropologia/FLECHA NO TEMPO (Luiz Antonio Simas e Luiz Rufino) (z-library.sk, 1lib.sk, z-lib.sk).epub` → FLECHA NO TEMPO — Luiz Antonio Simas e Luiz Rufino
 - `Suspense & Thriller/A Grande Arte (Rubem Fonseca [Fonseca, Rubem]) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Grande Arte — Rubem Fonseca
 - `Suspense & Thriller/O nome da rosa (Umberto Eco) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O nome da rosa — Umberto Eco
-- `Tecnologia e Informação/Gödel, Escher, Bach_ Um entrelaçamento de gênios brilhantes (Douglas R. Hofstadter) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Gödel, Escher, Bach_ Um entrelaçamento de gênios brilhantes — Douglas R. Hofstadter
-- `Tecnologia e Informação/O império da IA Por dentro da corrida irresponsável pela dominação total (Karen Hao) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O império da IA Por dentro da corrida irresponsável pela dominação total — Karen Hao
+- `Artes e Cultura/A fotografia minimalista (Antony Zacharias) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Fotografia Minimalista — Antony Zacharias
+- `Artes e Cultura/Marvel Universe Map By Map (Nick Jones) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Marvel Universe Map By Map — Nick Jones
+- `Artes e Cultura/The Art of Rick and Morty (Justin Roiland) (z-library.sk, 1lib.sk, z-lib.sk).azw3` → The Art of Rick and Morty — Justin Roiland
+- `Artes e Cultura/Uma breve história do mundo em 50 livros (Daniel Smith) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Uma Breve História do Mundo em 50 Livros — Daniel Smith
+- `Autoconhecimento & Desenvolvimento Pessoal/(In)distraível (Nir Eyal) (Z-Library).epub` → (In)distraível — Nir Eyal
+- `Autoconhecimento & Desenvolvimento Pessoal/A Arte da Seducao - Robert Greene.epub` → A Arte da Seducao — Robert Greene
+- `Autoconhecimento & Desenvolvimento Pessoal/Biblia da Seducao - Alex Hilgert.epub` → Biblia da Seducao — Alex Hilgert
+- `Autoconhecimento & Desenvolvimento Pessoal/Como Educar um Viking - O segredo dos países nórdicos para criar crianças felizes, saudáveis e independentes (Helen Russell) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Como Educar um Viking - o Segredo dos Países Nórdicos para Criar Crianças Felizes, Saudáveis e Independentes — Helen Russell
+- `Autoconhecimento & Desenvolvimento Pessoal/Guia de sobrevivência na natureza (Dave Canterbury) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Guia de Sobrevivência na Natureza — Dave Canterbury
+- `Autoconhecimento & Desenvolvimento Pessoal/Liderar a Mudança (John P. Kotter) (Z-Library).epub` → Liderar a Mudança — John P. Kotter
+- `Autoconhecimento & Desenvolvimento Pessoal/Mindset - A Nova Psicologia do Sucesso (Carol S. Dweck) (Z-Library).pdf` → Mindset - a Nova Psicologia do Sucesso — Carol S. Dweck
+- `Autoconhecimento & Desenvolvimento Pessoal/O Codigo da Conquista - J.F Rozza.epub` → O Codigo da Conquista — J.F Rozza
+- `Autoconhecimento & Desenvolvimento Pessoal/O hábito da intuição O que a ciência, a psicologia e a mediunidade nos ensinam sobre confiar na nossa voz interior (Elizabeth Greenwood) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Hábito da Intuição o que a Ciência, a Psicologia e a Mediunidade nos Ensinam sobre Confiar na Nossa Voz Interior — Elizabeth Greenwood
+- `Autoconhecimento & Desenvolvimento Pessoal/Playbook_ o manual da conquista - Barney Stinson.epub` → Playbook: O Manual da Conquista — Barney Stinson
+- `Autoconhecimento & Desenvolvimento Pessoal/Wabi sabi A sabedoria japonesa de apreciar o imperfeito (Nobuo Suzuki) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Wabi Sabi a Sabedoria Japonesa de Apreciar o Imperfeito — Nobuo Suzuki
+- `Biografias e Memórias/Sem tempo a perder (Ursula K. Le Guin) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Sem Tempo a Perder — Ursula K. Le Guin
+- `Ciências/Como o mundo funciona Um guia científico para o passado, o presente e o futuro (Vaclav Smil) (Z-Library).epub` → Como o Mundo Funciona um Guia Científico para o Passado, o Presente e o Futuro — Vaclav Smil
+- `Ciências/Energia e civilização uma história (Vaclav Smil) (Z-Library).epub` → Energia e Civilização uma História — Vaclav Smil
+- `Ciências/I.A/A inteligência artificial (Wilson Luiz Sanvito) (Z-Library).pdf` → A Inteligência Artificial — Wilson Luiz Sanvito
+- `Ciências/I.A/A Singularidade está mais próxima A fusão do ser humano com o poder da inteligência artificial (Ray Kurzweil) (Z-Library).epub` → A Singularidade Está Mais Próxima a Fusão do Ser Humano com o Poder da Inteligência Artificial — Ray Kurzweil
+- `Ciências/I.A/Homo Deus - Yuval Noah Harari.pdf` → Homo Deus — Yuval Noah Harari
+- `Ciências/I.A/Inteligência Artificial (Cristiano Roberto Franco) (Z-Library).pdf` → Inteligência Artificial — Cristiano Roberto Franco
+- `Ciências/I.A/Inteligência Artificial (George F. Luger) (Z-Library).pdf` → Inteligência Artificial — George F. Luger
+- `Ciências/I.A/Inteligência Artificial - 10 coisas que deve saber (Tim Rocktäschel) (Z-Library).epub` → Inteligência Artificial - 10 Coisas que Deve Saber — Tim Rocktäschel
+- `Ciências/I.A/Inteligência artificial a nosso favor (Stuart Russell) (Z-Library).epub` → Inteligência Artificial a Nosso Favor — Stuart Russell
+- `Ciências/I.A/Inteligência artificial aplicada uma abordagem introdutória (Luciano Frontino de Medeiros) (Z-Library).pdf` → Inteligência Artificial Aplicada uma Abordagem Introdutória — Luciano Frontino de Medeiros
+- `Ciências/I.A/Nexus Uma breve história das redes de informação, da Idade da Pedra à inteligência artificial (Yuval Noah Harari) (Z-Library).epub` → Nexus uma Breve História das Redes de Informação, da Idade da Pedra à Inteligência Artificial — Yuval Noah Harari
+- `Ciências/Mentes brilhantes não pensam igual (Marcelo Gleiser) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Mentes Brilhantes Não Pensam Igual — Marcelo Gleiser
+- `Ciências/O Poder Curativo do Nervo Vago (Stanley Rosenberg) (Z-Library).epub` → O Poder Curativo do Nervo Vago — Stanley Rosenberg
+- `Ciências/Uma breve história do mundo em 50 animais (Jacob F. Field) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Uma Breve História do Mundo em 50 Animais — Jacob F. Field
+- `Clássicos & Épicos/As máximas de Ptahhotep (Ptahhotep) (z-library.sk, 1lib.sk, z-lib.sk).epub` → As Máximas de Ptahhotep — Ptahhotep
+- `Clássicos & Épicos/Fuga sem Fim (Joseph Roth) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Fuga sem Fim — Joseph Roth
+- `Clássicos & Épicos/Os herdeiros (William Golding) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Herdeiros — William Golding
+- `Clássicos & Épicos/Rei Arthur e os cavaleiros da Távola Redonda - Edição comentada e ilustrada (Howard Pyle) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Rei Arthur e os Cavaleiros da Távola Redonda - Edição Comentada e Ilustrada — Howard Pyle
+- `Contos & Crônicas/108 TEXTOS - CLARICE LISPECTOR.pdf` → 108 Textos — CLARICE LISPECTOR
+- `Contos & Crônicas/Contos completos (José Donoso) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Contos Completos — José Donoso
+- `Contos & Crônicas/Doramar ou a odisseia histórias (Itamar Vieira Junior) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Doramar ou a Odisseia Histórias — Itamar Vieira Junior
+- `Contos & Crônicas/Lázaro, dê um passo à frente (Ray Bradbury) (Z-Library).epub` → Lázaro, Dê um Passo à Frente — Ray Bradbury
+- `Contos & Crônicas/Noturnos - Histórias De Música E Anoitecer (Kazuo Ishiguro) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Noturnos - Histórias de Música e Anoitecer — Kazuo Ishiguro
+- `Contos & Crônicas/Os Dragoes Nao Conhecem o Paraiso - ABREU, Caio Fernando..pdf` → Os Dragoes Nao Conhecem o Paraiso — Caio Fernando Abreu
+- `Contos & Crônicas/Os nomes das coisas e outros contos estranhos (Hugh Behm-Steinberg) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Nomes das Coisas e Outros Contos Estranhos — Hugh Behm-Steinberg
+- `Ficção Científica/Os próprios deuses (Asimov Isaac) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Próprios Deuses — Asimov Isaac
+- `Ficção de Guerra & Histórica/O espelho e a luz (Hilary Mantel) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Espelho e a Luz — Hilary Mantel
+- `Ficção de Guerra & Histórica/O grande caderno (Ágota Kristóf) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Grande Caderno — Ágota Kristóf
+- `Ficção de Guerra & Histórica/O Pássaro Pintado (Jerzy Kosiński) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Pássaro Pintado — Jerzy Kosiński
+- `Ficção de Guerra & Histórica/Sobrevidas (Abdulrazak Gurnah) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Sobrevidas — Abdulrazak Gurnah
+- `Ficção de Guerra & Histórica/Troia O romance de uma guerra (Cláudio Moreno) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Troia o Romance de uma Guerra — Cláudio Moreno
+- `Filosofia/1492 O encobrimento do outro A Origem do mito da modernidade (Enrique Dussel) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → 1492 o Encobrimento do Outro a Origem do Mito da Modernidade — Enrique Dussel
+- `Filosofia/A ilusão do Eu (Chris Niebauer) (Z-Library).epub` → A Ilusão do Eu — Chris Niebauer
+- `Filosofia/Alienação e liberdade (Frantz Fanon) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Alienação e Liberdade — Frantz Fanon
+- `Filosofia/Bom Entretenimento (Han, Byung-Chul) (Z-Library).epub` → Bom Entretenimento — Byung-Chul Han
+- `Filosofia/Da árvore ao labirinto estudos históricos sobre o signo e a interpretação (Umberto Eco) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Da Árvore ao Labirinto Estudos Históricos sobre o Signo e a Interpretação — Umberto Eco
+- `Filosofia/Estudos sobre o amor (José Ortega y Gasset) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Estudos sobre o Amor — José Ortega y Gasset
+- `Filosofia/Existencialismo (Jack Reynolds) (Z-Library).epub` → Existencialismo — Jack Reynolds
+- `Filosofia/Iniciação à Filosofia (Marilena Chauí) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Iniciação à Filosofia — Marilena Chauí
+- `Filosofia/Introdução à filosofia (Marly N. Peres) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Introdução à Filosofia — Marly N. Peres
+- `Filosofia/Lições sobre os pré-platônicos (Friedrich Nietzsche) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Lições sobre os Pré-platônicos — Friedrich Nietzsche
+- `Filosofia/Metafísica conceitos-chave em filosofia (Brian Garrett) (Z-Library).pdf` → Metafísica Conceitos-chave em Filosofia — Brian Garrett
+- `Filosofia/Naturalismo (Jack Ritchie) (Z-Library).epub` → Naturalismo — Jack Ritchie
+- `Filosofia/O Anti-Édipo (Gilles Deleuze e Félix Guattari) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Anti-Édipo — Gilles Deleuze e Félix Guattari
+- `Filosofia/O que é filosofia (José Ortega y Gasset) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O que é Filosofia — José Ortega y Gasset
+- `Filosofia/O Ser (José Laércio do Egito) (Z-Library).pdf` → O Ser — José Laércio do Egito
+- `Filosofia/Oito ensaios sobre cultura latino-americana e libertação (1965-1991) (Enrique Dussel) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Oito Ensaios sobre Cultura Latino-americana e Libertação (1965-1991) — Enrique Dussel
+- `Filosofia/Primeiros passos em filosofia antiga (Marly N.Peres) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Primeiros Passos em Filosofia Antiga — Marly N.Peres
+- `Filosofia/Pós-estruturalismo (James Williams) (Z-Library).epub` → Pós-estruturalismo — James Williams
+- `Filosofia/Ética da virtude (Stan van Hooft) (Z-Library).epub` → Ética da Virtude — Stan van Hooft
+- `História/A Maldição da Noz-Moscada (AMITAV GHOSH) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Maldição da Noz-Moscada — AMITAV GHOSH
+- `História/Uma breve história do mundo em 50 lugares (Jacob F. Field) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Uma Breve História do Mundo em 50 Lugares — Jacob F. Field
+- `Literatura Contemporânea & Estrangeira/A Papelaria Tsubaki (Ito Ogawa) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Papelaria Tsubaki — Ito Ogawa
+- `Literatura Contemporânea & Estrangeira/Cidades da planície (Cormac McCarthy) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Cidades da Planície — Cormac McCarthy
+- `Literatura Contemporânea & Estrangeira/Nihonjin (Oscar Nakasato) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Nihonjin — Oscar Nakasato
+- `Literatura Contemporânea & Estrangeira/O Desertor (Abdulrazak Gurnah) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Desertor — Abdulrazak Gurnah
+- `Literatura Contemporânea & Estrangeira/O museu do silêncio (Yoko Ogawa) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Museu do Silêncio — Yoko Ogawa
+- `Literatura Contemporânea & Estrangeira/O Que Lhes Restou (Ghassan Kanafani) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O que Lhes Restou — Ghassan Kanafani
+- `Literatura Contemporânea & Estrangeira/Os imortais (Paulliny Tort) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Imortais — Paulliny Tort
+- `Literatura Contemporânea & Estrangeira/Os vestígios do dia (Ishiguro, Kazuo) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Vestígios do Dia — Kazuo Ishiguro
+- `Literatura Contemporânea & Estrangeira/Sono - Haruki Murakami.epub` → Sono — Haruki Murakami
+- `Literatura Contemporânea & Estrangeira/Um Artista do Mundo Flutuante (Kazuo Ishiguro) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Um Artista do Mundo Flutuante — Kazuo Ishiguro
+- `Poesia/Não me deixe só uma lírica americana (Claudia Rankine) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Não Me Deixe Só uma Lírica Americana — Claudia Rankine
+- `Psicologia/A análise e o arquivo (Elisabeth Roudinesco) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Análise e o Arquivo — Elisabeth Roudinesco
+- `Psicologia/A parte obscura de nós mesmos (Elisabeth Roudinesco) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Parte Obscura de Nós Mesmos — Elisabeth Roudinesco
+- `Psicologia/Cão farejador ensaios sobre Jung e Simondon (Amnéris Maroni) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Cão Farejador Ensaios sobre Jung e Simondon — Amnéris Maroni
+- `Psicologia/Desinformação (Dan Ariely) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Desinformação — Dan Ariely
+- `Psicologia/Freud - mas por que tanto ódio (Elisabeth Roudinesco) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Freud - Mas por que Tanto Ódio — Elisabeth Roudinesco
+- `Psicologia/Freud e a cocaína A história do uso da droga nos primórdios da psicanálise (David Cohen) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Freud e a Cocaína a História do Uso da Droga nos Primórdios da Psicanálise — David Cohen
+- `Psicologia/Heranças invisíveis do abandono afetivo um estudo psicanalítico sobre as dimensões da experiência traumática (Daniel Schor) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Heranças Invisíveis do Abandono Afetivo um Estudo Psicanalítico sobre as Dimensões da Experiência Traumática — Daniel Schor
+- `Psicologia/Inconsciente social (Carla Penna) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Inconsciente Social — Carla Penna
+- `Psicologia/Introdução clínica a Freud (Bruce Fink) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Introdução Clínica a Freud — Bruce Fink
+- `Psicologia/Mal-estar na atualidade — A psicanálise e as novas formas de subjetivação (Joel Birman) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Mal-estar na Atualidade — A Psicanálise e as Novas Formas de Subjetivação — Joel Birman
+- `Psicologia/Perversão (Flávio Carvalho Ferraz) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Perversão — Flávio Carvalho Ferraz
+- `Religião, Espiritualidade e Mitologia/Caderno de espiritualidade Viver a partir do silêncio (Anselm Grün) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Caderno de Espiritualidade Viver a Partir do Silêncio — Anselm Grün
+- `Religião, Espiritualidade e Mitologia/Deus (José Laércio do Egito) (Z-Library).pdf` → Deus — José Laércio do Egito
+- `Religião, Espiritualidade e Mitologia/Introdução à mitologia (Marly N. Peres) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Introdução à Mitologia — Marly N. Peres
+- `Religião, Espiritualidade e Mitologia/Murmúrio das estrelas matutinas (Vadim Zeland) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Murmúrio das Estrelas Matutinas — Vadim Zeland
+- `Religião, Espiritualidade e Mitologia/Noites gregas histórias, mitos e encantos do Mundo Antigo (Claudio Moreno) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Noites Gregas Histórias, Mitos e Encantos do Mundo Antigo — Claudio Moreno
+- `Religião, Espiritualidade e Mitologia/Os Ensinamentos Secretos de todos os tempos (Manly P. Hall) (Z-Library).pdf` → Os Ensinamentos Secretos de Todos os Tempos — Manly P. Hall
+- `Religião, Espiritualidade e Mitologia/Transurfing (Vadim Zeland) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Transurfing — Vadim Zeland
+- `Religião, Espiritualidade e Mitologia/Transurfing - Dirigindo sua realidade (Vadim zeland) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Transurfing - Dirigindo sua Realidade — Vadim zeland
+- `Religião, Espiritualidade e Mitologia/Transurfing - Maças caem ao céu (Vadim Zeland) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Transurfing - Maças Caem ao Céu — Vadim Zeland
+- `Religião, Espiritualidade e Mitologia/Transurfing – Avante para o passado (Vadim Zeland) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Transurfing – Avante para o Passado — Vadim Zeland
+- `Sociedade e Política/Manifestações Ideológicas do Autoritarismo Brasileiro (Marilena Chauí) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Manifestações Ideológicas do Autoritarismo Brasileiro — Marilena Chauí
+- `Sociedade e Política/O futuro da geografia Como o poder e a política no espaço transformarão o mundo (Tim Marshall) (Z-Library).epub` → O Futuro da Geografia como o Poder e a Política no Espaço Transformarão o Mundo — Tim Marshall
+- `Sociedade e Política/Tudo Sobre o Amor -  Bell Hooks.pdf` → Tudo sobre o Amor — Bell Hooks
+- `Sociologia e Antropologia/Antropologia Estrutural (Claude Lévi-Strauss) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Antropologia Estrutural — Claude Lévi-Strauss
+- `Sociologia e Antropologia/Introdução à Antropologia (Igor Machado) (Z-Library).pdf` → Introdução à Antropologia — Igor Machado
+- `Sociologia e Antropologia/Manual de sociologia da religião (Roberto Cipriani) (z-library.sk, 1lib.sk, z-lib.sk).pdf` → Manual de Sociologia da Religião — Roberto Cipriani
+- `Suspense & Thriller/A última casa da rua Needless (Catriona Ward) (z-library.sk, 1lib.sk, z-lib.sk).epub` → A Última Casa da Rua Needless — Catriona Ward
+- `Suspense & Thriller/Casas estranhas 2 (Uketsu) (Z-Library).epub` → Casas Estranhas 2 — Uketsu
+- `Suspense & Thriller/Dolores Claiborne (Stephen King) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Dolores Claiborne — Stephen King
+- `Suspense & Thriller/Lágrimas de aço (S.A. Cosby) (Z-Library).epub` → Lágrimas de Aço — S.A. Cosby
+- `Suspense & Thriller/Morte na Cornualha (Daniel Silva) (Z-Library).epub` → Morte na Cornualha — Daniel Silva
+- `Suspense & Thriller/Protocolo zero (Anthony McCarten) (Z-Library).epub` → Protocolo Zero — Anthony McCarten
+- `Suspense & Thriller/Slow Horses (Mick Herron) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Slow Horses — Mick Herron
+- `Suspense & Thriller/Todo mundo neste trem é suspeito (Benjamin Stevenson) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Todo Mundo Neste Trem é Suspeito — Benjamin Stevenson
+- `Terror & Horror/Como vender uma casa assombrada (Grady Hendrix) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Como Vender uma Casa Assombrada — Grady Hendrix
+- `Terror & Horror/Eu Sou A Lenda (Richard Matheson) (Z-Library).epub` → Eu Sou a Lenda — Richard Matheson
+- `Terror & Horror/Manual das donas de casa caçadoras de vampiros (Grady Hendrix) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Manual das Donas de Casa Caçadoras de Vampiros — Grady Hendrix
+- `Terror & Horror/Natureza morta (Kay Chronister) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Natureza Morta — Kay Chronister
+- `Terror & Horror/O sacrificio (Joe Hill) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Sacrificio — Joe Hill
+- `Terror & Horror/O Selo Amarelo (Robert W. Chambers) (z-library.sk, 1lib.sk, z-lib.sk).epub` → O Selo Amarelo — Robert W. Chambers
+- `Terror & Horror/Os fantasmas da Baía Looking Glass (Catriona Ward) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Fantasmas da Baía Looking Glass — Catriona Ward
+- `Terror & Horror/Vendemos nossas almas (Grady Hendrix) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Vendemos Nossas Almas — Grady Hendrix
+
+## Arquivos ausentes
+
+Estão no inventário, mas não aparecem mais na listagem da pasta. Se o arquivo foi apagado de propósito, apague a linha.
+
+- `Fantasia/Conan, O Cimério - Edição Definitiva (volume 1 de 4) (Robert E. Howard) (Z-Library).pdf` — Conan, o Cimério: Edição Definitiva, vol. 1
 
 ## Itens que não são livros
 
@@ -480,39 +566,39 @@ Apostilas, revistas, artigos e afins: ficam no inventário e não entram no cat�
 - outro: Linguag · pasta `Filosofia`
 - outro: Lista Livros · pasta `Psicologia`
 - outro: Lo_____d - Mo_____no · pasta `HQs e Graphic Novels`
-- periodico: (Coleção Superinteressante)- Prato Sujo - como a Indústria Manipula os Alimentos para Viciar Você!-Editora Abril (2013) · pasta `Revistas`
-- periodico: (Super Interessante - Coleção Mitologia) Livro 1: Deuses. 1-Editora Abril (2011) · pasta `Revistas`
-- periodico: (Super Interessante - Coleção Mitologia) Livro 2: Heróis. 2-Editora Abril (2011) · pasta `Revistas`
-- periodico: (Super Interessante - Coleção Mitologia) Livro 3: Lendas. 3-Editora Abril (2011) · pasta `Revistas`
-- periodico: (Superinteressante Coleções) Salvador Nogueira (edição e Textos · pasta `Revistas`
-- periodico: 101 Livros que Mudaram a Humanidade · pasta `Revistas`
-- periodico: 3 Mil Anos de Guerra · pasta `Revistas`
-- periodico: As Epidemias na História - Revista Aventuras na História · pasta `Revistas`
+- periodico: (Coleção Superinteressante)- Prato Sujo - como a Indústria Manipula os Alimentos para Viciar Você!-Editora Abril (2013) · pasta `Revistas/Superinteressante`
+- periodico: (Super Interessante - Coleção Mitologia) Livro 1: Deuses. 1-Editora Abril (2011) · pasta `Revistas/Superinteressante`
+- periodico: (Super Interessante - Coleção Mitologia) Livro 2: Heróis. 2-Editora Abril (2011) · pasta `Revistas/Superinteressante`
+- periodico: (Super Interessante - Coleção Mitologia) Livro 3: Lendas. 3-Editora Abril (2011) · pasta `Revistas/Superinteressante`
+- periodico: (Superinteressante Coleções) Salvador Nogueira (edição e Textos · pasta `Revistas/Superinteressante`
+- periodico: 101 Livros que Mudaram a Humanidade · pasta `Revistas/Superinteressante`
+- periodico: 3 Mil Anos de Guerra · pasta `Revistas/Superinteressante`
+- periodico: As Epidemias na História - Revista Aventuras na História · pasta `Revistas/Outras`
 - periodico: Científica Ficção 003 · pasta `Livros (revisar)`
 - periodico: Científica Ficção 004 · pasta `Livros (revisar)`
-- periodico: Ciência Proibida: As Experiências Científicas Mais Perigosas, Assustadoras e Cruéis Já Realizadas-Superinteressante (2015) · pasta `Revistas`
+- periodico: Ciência Proibida: As Experiências Científicas Mais Perigosas, Assustadoras e Cruéis Já Realizadas-Superinteressante (2015) · pasta `Revistas/Superinteressante`
 - periodico: Cult 194: Franz Kafka · pasta `Livros (revisar)`
 - periodico: Cult 201: Psicanálise em Outros Verbetes · pasta `Livros (revisar)`
 - periodico: Cult 222: Antonio Gramsci · pasta `Livros (revisar)`
 - periodico: Cult 225: Michel Foucault · pasta `Livros (revisar)`
-- periodico: Cult 228 – Marx e as Crises do Capitalismo (2020) · pasta `Revistas`
-- periodico: Cult 251 – Parentabilidade e Vulnerabilidades (2020) · pasta `Revistas`
+- periodico: Cult 228 – Marx e as Crises do Capitalismo (2020) · pasta `Revistas/Cult`
+- periodico: Cult 251 – Parentabilidade e Vulnerabilidades (2020) · pasta `Revistas/Cult`
 - periodico: Cult 251: Parentabilidade e Vulnerabilidades · pasta `Livros (revisar)`
-- periodico: Cult 256 – Pulsão de Morte · pasta `Revistas`
+- periodico: Cult 256 – Pulsão de Morte · pasta `Revistas/Cult`
 - periodico: Cult 256: Pulsão de Morte · pasta `Livros (revisar)`
-- periodico: Cult 258 – Cancelamento da Cultura, Cultura do Cancelamento (2020) · pasta `Revistas`
-- periodico: Dossiê SuperInteressante: A História do Rock-Abril (209) · pasta `Revistas`
+- periodico: Cult 258 – Cancelamento da Cultura, Cultura do Cancelamento (2020) · pasta `Revistas/Cult`
+- periodico: Dossiê SuperInteressante: A História do Rock-Abril (209) · pasta `Revistas/Superinteressante`
 - periodico: Gritos de Horror 001 · pasta `Livros (revisar)`
 - periodico: Gritos de Horror 002 · pasta `Livros (revisar)`
 - periodico: Gritos de Horror 003 · pasta `Livros (revisar)`
 - periodico: Heavy Metal 08 (1977) · pasta `HQs e Graphic Novels`
 - periodico: Heavy Metal, vol. 33, nº 6 (2009) · pasta `HQs e Graphic Novels`
-- periodico: Revista Mundo Estranho a Rebelião da Inteligência Artificial · pasta `Revistas`
-- periodico: Revista Superinteressante · pasta `Revistas`
-- periodico: Revista Trocados - Vol. 01 · pasta `Revistas`
-- periodico: Rodrigo Rezende - Ciência Nazista-Superinteressante (2014) · pasta `Revistas`
-- periodico: Salvador Nogueira - Extraterrestres - Onde Eles Estão e como a Ciência Tenta Encontrá-los-Editora Abril, Super Interessante (2014) · pasta `Revistas`
-- periodico: Super Interessante - as Revoluções das Três Últimas Décadas em 16 Reportagens Históricas - e Atualizadas-Editora Abril (2017) · pasta `Revistas`
+- periodico: Revista Mundo Estranho a Rebelião da Inteligência Artificial · pasta `Revistas/Outras`
+- periodico: Revista Superinteressante · pasta `Revistas/Superinteressante`
+- periodico: Revista Trocados - Vol. 01 · pasta `Revistas/Outras`
+- periodico: Rodrigo Rezende - Ciência Nazista-Superinteressante (2014) · pasta `Revistas/Superinteressante`
+- periodico: Salvador Nogueira - Extraterrestres - Onde Eles Estão e como a Ciência Tenta Encontrá-los-Editora Abril, Super Interessante (2014) · pasta `Revistas/Superinteressante`
+- periodico: Super Interessante - as Revoluções das Três Últimas Décadas em 16 Reportagens Históricas - e Atualizadas-Editora Abril (2017) · pasta `Revistas/Superinteressante`
 
 ## Fora desta importação
 
@@ -520,3 +606,4 @@ O que existe na biblioteca virtual e não foi conferido arquivo por arquivo.
 
 - Edições dentro das pastas de séries: de cada uma das 104 pastas de séries de quadrinhos só o nome é conhecido. Quantas e quais edições há dentro delas não foi conferido.
 - Subpasta sem listagem: `HQs e Graphic Novels/Mangás`. Só o nome dela é conhecido; o que há dentro não entrou. Para entrar, gere a listagem dela e ponha em `biblioteca-virtual/listagens/`.
+- Pastas do inventário sem listagem (nada foi conferido nelas): `HQs e Graphic Novels`.

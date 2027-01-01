@@ -15,6 +15,12 @@ import importar_digital as imp
 
 erros = []
 
+# Os cenários desta parte são fictícios: as estantes conhecidas e o inventário são os que o teste declara, para o
+# resultado não depender do acervo do repositório. O cenário de categoria, no fim, monta as suas de propósito.
+G.estantes_do_inventario = lambda: []
+cobertura_real = G._cobertura
+G._cobertura = lambda entradas: {}
+
 
 def confere(cond, msg, extra=''):
     print(('ok    ' if cond else 'FALHOU'), msg + (f' — {extra}' if extra != '' and not cond else ''))
@@ -175,6 +181,154 @@ corpo = imp.texto_inventario([dict(pasta='poesia/No arquivo', arquivo='Dois.epub
                                   autor='B', catalogo='', eixo='8', genero='poesia', marcadores='', obs='')])
 confere(corpo.splitlines()[0] == '\t'.join(imp.COLUNAS) and 'poesia/No arquivo\tDois.epub' in corpo,
         'o caminho com subpasta cabe na coluna `pasta` do inventário, sem coluna nova')
+
+
+# ───────────── prateleira de categorias, nome canônico e estante mais funda ─────────────
+# Árvore falsa que imita o computador do Lucas: a raiz tem 7 pastas, as categorias moram um nível abaixo de duas
+# delas, uma subcategoria funda não é estante, uma pasta está vazia e há mangás.
+ESTANTES = ['Contos & Crônicas', 'Terror & Horror', 'Clássicos & Épicos', 'Suspense & Thriller', 'Filosofia',
+            'Psicologia', 'Psicanálise', 'HQs', 'Livros (revisar)', 'Revistas']
+pa, pd = tmp / 'pc', tmp / 'listagens-pc'
+toca(pa / 'Ficção e Literatura' / 'Contos & Cronicas', 'Conto Um.epub')
+toca(pa / 'Ficção e Literatura' / 'Terror e horror', 'Terror Um.epub')
+toca(pa / 'Ficção e Literatura' / 'Clássicos & Épicos', 'Epico.epub')
+toca(pa / 'Ficção e Literatura' / 'Ficcção cientifica & Fantasia', 'Junta.epub')
+(pa / 'Ficção e Literatura' / 'Suspense & Thriller').mkdir(parents=True)
+toca(pa / 'Não Ficção' / 'Filosofia', 'Filosofia Um.epub')
+toca(pa / 'Não Ficção' / 'Filosofia' / 'Subcategoria', 'Fundo.epub')
+toca(pa / 'Não Ficção' / 'Psicologia', 'Psicologia Um.epub')
+toca(pa / 'Não Ficção' / 'Psicologia' / 'Psicanálise', 'Skinner - Sobre o Comportamento.epub')
+toca(pa / 'HQs', 'solto.cbr')
+toca(pa / 'HQs' / '100 Balas', '100 Balas #01.cbz')
+toca(pa / 'NovasHQs', 'novo.cbz')
+toca(pa / 'Livros', 'Livro Solto.epub')
+toca(pa / 'Revistas', 'Revista 1.pdf')
+toca(pa / 'RAMATIS', 'Ramatis.epub')
+pd.mkdir(parents=True)
+(pd / 'Contos e cronicas.txte').write_bytes('Conto Antigo.epub\r\n'.encode('cp850'))
+(pd / 'Suspense & Thriller.txte').write_bytes('Suspense Antigo.epub\r\n'.encode('cp850'))
+
+G.estantes_do_inventario = lambda: list(ESTANTES)                     # as estantes que o inventário chamaria assim
+G._cobertura = lambda entradas: {}
+notas = {}
+mapa_pc = G.mapa_de_pastas(pa, conhecidas=ESTANTES, notas=notas)
+confere(set(mapa_pc) == {'Contos & Crônicas', 'Terror & Horror', 'Clássicos & Épicos', 'Suspense & Thriller',
+                         'Filosofia', 'Psicologia', 'Psicanálise', 'HQs', 'NovasHQs', 'Revistas'},
+        'a prateleira de categorias não vira listagem: quem vira é cada categoria, com o nome canônico', sorted(mapa_pc))
+confere('Ficção e Literatura' not in mapa_pc and 'Não Ficção' not in mapa_pc,
+        'a prateleira em si fica de fora das listagens')
+confere(mapa_pc['Contos & Crônicas'] == pa / 'Ficção e Literatura' / 'Contos & Cronicas'
+        and mapa_pc['Terror & Horror'] == pa / 'Ficção e Literatura' / 'Terror e horror',
+        'Contos & Cronicas vira Contos & Crônicas e Terror e horror vira Terror & Horror (acento e caixa não criam listagem nova)')
+confere('Ficcção cientifica & Fantasia' not in mapa_pc and 'ficcao cientifica e fantasia' not in mapa_pc
+        and any('Ficcção cientifica & Fantasia' in n for _c, n, _m in notas.get('pendentes', [])),
+        'pasta que junta duas estantes do inventário não é gerada nem adivinhada: fica pendente e é dita', notas)
+confere(mapa_pc['Psicanálise'] == pa / 'Não Ficção' / 'Psicologia' / 'Psicanálise',
+        'estante conhecida que mora mais fundo continua estante, em vez de virar caminho dentro da mãe')
+confere('Livros (revisar)' not in mapa_pc and 'Livros' not in mapa_pc
+        and any(n == 'Livros' for _c, n, _m in notas.get('pendentes', [])),
+        'a pasta Livros fica pendente de triagem: não é gerada como Livros (revisar) com outro conteúdo', notas.get('pendentes'))
+confere('RAMATIS' not in mapa_pc and any(n == 'RAMATIS' for _c, n, _m in notas.get('pendentes', [])),
+        'RAMATIS fica pendente (destino por assunto, sem estante própria nesta rodada)', notas.get('pendentes'))
+chaves = [G.chave_de_nome(n) for n in mapa_pc]
+confere(len(set(chaves)) == len(chaves), 'nenhum nome de listagem duplica outro só pela grafia', sorted(chaves))
+
+proprias = set(mapa_pc.values())
+entradas_psicologia = G.entradas_da_pasta(pa / 'Não Ficção' / 'Psicologia', 'Psicologia', {}, True, proprias)
+confere(entradas_psicologia == ['Psicologia Um.epub'],
+        'o arquivo de Psicanálise não entra em Psicologia: sem isso ele viraria proposta duplicada', entradas_psicologia)
+confere(G.entradas_da_pasta(pa / 'Não Ficção' / 'Psicologia' / 'Psicanálise', 'Psicanálise', {}, True, proprias)
+        == ['Skinner - Sobre o Comportamento.epub'], 'o arquivo de Psicanálise entra na listagem de Psicanálise')
+confere(G.entradas_da_pasta(pa / 'Não Ficção' / 'Filosofia', 'Filosofia', {}, True, proprias)
+        == ['Filosofia Um.epub', 'Subcategoria/Fundo.epub'],
+        'subcategoria que não é estante entra com o caminho dentro da listagem da mãe')
+confere(G.entradas_da_pasta(pa / 'HQs', 'HQs', {}, True, proprias) == ['100 Balas', 'solto.cbr'],
+        'em pasta de quadrinhos a série continua entrando pelo nome')
+
+rel_pc = G.gerar(pa, pd, conferir=True)
+confere(rel_pc['vazias'] == ['Suspense & Thriller']
+        and (pd / 'Suspense & Thriller.txte').read_bytes() == 'Suspense Antigo.epub\r\n'.encode('cp850'),
+        'pasta vazia não sobrescreve listagem que tem conteúdo', rel_pc['vazias'])
+confere(('Contos e cronicas', 'Contos & Crônicas', False) in rel_pc['orfas'] and (pd / 'Contos e cronicas.txte').exists(),
+        'a listagem antiga que o nome novo substitui é anunciada como órfã e não é apagada', rel_pc['orfas'])
+confere(pd.exists() and sorted(p.name for p in pd.glob('*.txte')) == ['Contos e cronicas.txte', 'Suspense & Thriller.txte'],
+        '--conferir não grava listagem nenhuma', sorted(p.name for p in pd.glob('*.txte')))
+confere(not any(p.name.endswith('.tmp') for p in pd.iterdir()), '--conferir não deixa temporário')
+
+G.gerar(pa, pd)
+lidas_pc = imp.ler_listagens(pd)
+confere(lidas_pc['Contos & Crônicas'] == ['Conto Um.epub'] and 'Contos & Cronicas' not in lidas_pc,
+        'a listagem gravada usa o nome canônico', sorted(lidas_pc))
+# Livro Solto.epub (pasta Livros) e Ramatis.epub (pasta RAMATIS) ficam fora de propósito: as duas pastas são
+# pendentes de triagem/destino e não são geradas (assertivas acima); os demais plantados têm que aparecer.
+plantados = {'Conto Um.epub', 'Terror Um.epub', 'Epico.epub', 'Filosofia Um.epub', 'Fundo.epub',
+             'Psicologia Um.epub', 'Skinner - Sobre o Comportamento.epub', 'solto.cbr', 'novo.cbz',
+             'Revista 1.pdf'}
+vistos_nas_listas = {linha.rsplit('/', 1)[-1] for linhas in lidas_pc.values() for linha in linhas}
+confere(plantados <= vistos_nas_listas, 'nenhum arquivo plantado fica fora de todas as listagens',
+        sorted(plantados - vistos_nas_listas))
+
+antes_pc = {p.name: p.read_bytes() for p in pd.glob('*.txte')}
+rel_pc2 = G.gerar(pa, pd)
+confere(not rel_pc2['novas'] and not rel_pc2['alteradas'] and {p.name: p.read_bytes() for p in pd.glob('*.txte')} == antes_pc,
+        'rodar de novo com categoria e nome canônico não muda nada', rel_pc2['alteradas'])
+
+# --como-antes reproduz o comportamento antigo: cada pasta imediata da origem vira uma listagem só
+mapa_antes = G.mapa_de_pastas(pa, categorias=[], mapear=False, descobrir=False)
+confere(set(mapa_antes) == {'Ficção e Literatura', 'Não Ficção', 'HQs', 'NovasHQs', 'Livros', 'Revistas', 'RAMATIS'},
+        '--como-antes volta a fazer uma listagem por pasta imediata', sorted(mapa_antes))
+
+# o aviso que faltava: a listagem nova deixaria linhas do inventário sem conferência
+imp.ler_inventario = lambda: [dict(pasta='Contos & Crônicas', arquivo='Conto Um.epub'),
+                              dict(pasta='Contos & Crônicas', arquivo='Conto Que Sumiu.epub'),
+                              dict(pasta='Psicologia', arquivo='Psicologia Um.epub'),
+                              dict(pasta='Revistas', arquivo='Outro.epub')]
+G._cobertura = cobertura_real
+rel_cob = G.gerar(pa, pd, conferir=True)
+confere(rel_cob['cobertura'].get('Contos & Crônicas') == (1, 2)
+        and rel_cob['cobertura'].get('Psicologia') == (1, 1),
+        'a prévia conta quantas linhas do inventário cada listagem cobriria', rel_cob['cobertura'])
+confere(any('Conto Que Sumiu' in l or ('Contos & Crônicas' in l and '1 de 2' in l)
+            for l in G.texto_relatorio(rel_cob, conferir=True).splitlines()),
+        'a prévia avisa, com número, quantas linhas ficariam ausente')
+confere('Filosofia' in rel_cob['sem_inventario'] and 'Contos & Crônicas' not in rel_cob['sem_inventario'],
+        'a prévia separa a listagem nova sem nenhuma linha no inventário (viraria proposta dobrada) da que tem',
+        rel_cob['sem_inventario'])
+confere(rel_cob['cobertura'].get('Revistas') == (0, 1),
+        'a linha do inventário que a listagem nova não cobre também é contada, mesmo valendo zero', rel_cob['cobertura'])
+imp.ler_inventario = lambda: []
+
+# ───────────── variantes de nome (tabela), pendências por série/coleção e Volumes únicos como soltos ─────────────
+pb = tmp / 'pc-variantes'
+toca(pb / 'Não Ficção' / 'Psicologia' / 'História Fundamentos e Introduções', 'HistFund.epub')
+toca(pb / 'Não Ficção' / 'Ciências' / 'I.A', 'Ia Livro.epub')
+toca(pb / 'Não Ficção' / '90 minutos', 'Serie 90.epub')
+toca(pb / 'Não Ficção' / 'O Livro D', 'Colecao D.epub')
+toca(pb / 'Não Ficção' / 'Negócios e Gestão', 'Negocios Livro.epub')
+toca(pb / 'HQs' / 'Volumes únicos', 'Grossa Um.pdf', 'Grossa Dois.cbz')
+toca(pb / 'HQs' / 'Serie Exemplo', 'Edicao 01.cbr')
+toca(pb / 'Revistas' / 'Cult', 'Revista Cult.epub')
+ESTANTES2 = ['Psicologia', 'Ciências', 'História, Fundamentos e Introduções (Psicologia)', 'Inteligência Artificial',
+             'HQs', 'Revistas']
+notas2 = {}
+mapa_v = G.mapa_de_pastas(pb, conhecidas=ESTANTES2, notas=notas2)
+confere(mapa_v.get('História, Fundamentos e Introduções (Psicologia)')
+        == pb / 'Não Ficção' / 'Psicologia' / 'História Fundamentos e Introduções',
+        'variante de nome sem o sufixo (Psicologia) é descoberta com o nome canônico', sorted(mapa_v))
+confere('Inteligência Artificial' not in mapa_v
+        and any(n == 'I.A' for _c, n, _m in notas2.get('pendentes', [])),
+        'pasta I.A incompleta fica pendente explícita (Via A): não gera Inteligência Artificial pela metade', notas2.get('pendentes'))
+confere('Negócios e Gestão' not in mapa_v
+        and any(n == 'Negócios e Gestão' for _c, n, _m in notas2.get('pendentes', [])),
+        'Negócios e Gestão incompleta fica pendente explícita (Via A): listagem antiga mantida, nenhum ausente novo', notas2.get('pendentes'))
+confere(not any(k in mapa_v for k in ('90 minutos', 'O Livro D', 'I.A'))
+        and {n for _c, n, _m in notas2.get('pendentes', [])} >= {'90 minutos', 'O Livro D'},
+        'pastas por série/coleção (90 minutos, O Livro D) ficam pendentes e não viram listagem própria', notas2.get('pendentes'))
+entradas_v = G.entradas_da_pasta(pb / 'HQs', 'HQs', {}, True, set(mapa_v.values()))
+confere(entradas_v == ['Grossa Dois.cbz', 'Grossa Um.pdf', 'Serie Exemplo'],
+        'Volumes únicos emite os basenames dos arquivos soltos; série continua entrando pelo nome', entradas_v)
+confere(not any('/' in e for e in entradas_v),
+        'arquivo solto de Volumes únicos não ganha prefixo de pasta (casa com a linha plana do inventário)', entradas_v)
 
 shutil.rmtree(tmp, ignore_errors=True)
 print('ERROS:', len(erros))

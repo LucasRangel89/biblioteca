@@ -75,7 +75,7 @@ def linha_de(n, i, book, nome_eixo, obras):
         if extras:
             onde += f" + {extras} outro(s)"
     elif series:
-        onde = f"pasta `{series[0]}/` dentro de `{pastas[0]}`" + (f" (série: {len(series)} arquivo(s))" if len(series) > 1 else '')
+        onde = f"pasta `{pastas[0]}/{series[0]}`" + (f" (série: {len(series)} arquivo(s))" if len(series) > 1 else '')
     elif pastas:
         onde = f"pasta `{pastas[0]}`"
     else:
