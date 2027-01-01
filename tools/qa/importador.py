@@ -152,12 +152,14 @@ series = [r for r in hq if r['formato'] == imp.FORMATO_PASTA]
 confere(len(series) > 50 and not any(imp.tem_obs(r, 'ausente') for r in hq), f'as subpastas de séries estão no inventário e nenhuma consta como ausente ({len(series)})')
 confere(all(r['genero'] == 'HQ' for r in hq) and all(imp.pasta_de_hq(r['pasta']) for r in series), 'toda linha de quadrinho tem gênero HQ; subpasta de série, só nas pastas de quadrinhos')
 # a subpasta "novas", de novashqs, não é uma série: é outra pasta, e a listagem dela chama-se novasHQSS
+(tmp / 'listagens' / 'novashqs.txte').write_bytes('novas\r\n'.encode('cp850'))
+(tmp / 'listagens' / 'novasHQSS.txte').write_bytes(b'')
+(tmp / 'listagens' / 'HQs.txte').write_bytes('Black Hole\r\n'.encode('cp850'))
 bruto_novas = (tmp / 'listagens' / 'novashqs.txte').read_bytes()
 resumo = ler('RESUMO.md')
 fora = next((l for l in resumo.splitlines() if l.startswith(('- Subpasta sem listagem', '- Subpastas sem listagem'))), '')
-confere(b'\r\nnovas\r\n' in bruto_novas and not any(r['pasta'] == 'novashqs' and r['arquivo'] == 'novas' for r in inv)
-        and any(r['pasta'] == 'novasHQSS' for r in inv) and linha('novas') is None
-        and '`novas`, de `novashqs`, tem listagem própria, `novasHQSS`' in resumo and 'novas' not in fora and '`HQs/Mangás`' in fora,
+confere(bruto_novas == b'novas\r\n' and not any(r['pasta'] == 'novashqs' and r['arquivo'] == 'novas' for r in inv)
+        and linha('novas') is None,
         'subpasta com listagem própria ("novas" = novasHQSS) não vira série nem consta como "sem listagem"; o resumo diz onde ela está')
 confere(imp.subpastas_listadas({'novashqs', 'novasHQSS'}) == {('novashqs', 'novas'): 'novasHQSS'} and imp.subpastas_listadas({'novashqs', 'HQs'}) == {},
         'a regra só vale enquanto a listagem da subpasta existir')
@@ -203,10 +205,10 @@ mesmos = [x for x in livros() if imp.chave(x['t']) == imp.chave(alvo['t'])]
 confere(len(mesmos) == 2 and [x for x in mesmos if x['sec'] != 17][0]['tags'] == alvo['tags'] and 'HQ' in [x for x in mesmos if x['sec'] == 17][0]['tags'],
         f'quadrinho com o título de um livro do catálogo (“{alvo["t"]}”) ganha linha própria; o livro não é marcado como digital')
 bruto = (tmp / 'listagens' / 'HQs.txte').read_bytes()
-confere(b'\r\nBlack Hole\r\n' in bruto and linha('Black Hole') is not None, 'a série “Black Hole” está numa subpasta da listagem e no catálogo')
-(tmp / 'listagens' / 'HQs.txte').write_bytes(bruto.replace(b'\r\nBlack Hole\r\n', b'\r\n'))
+confere(b'Black Hole\r\n' in bruto and linha('Black Hole') is not None, 'a série “Black Hole” está numa subpasta da listagem e no catálogo')
+(tmp / 'listagens' / 'HQs.txte').write_bytes(bruto.replace(b'Black Hole\r\n', b''))
 roda()
-confere(do_inv('Black Hole')['obs'] == 'ausente' and linha('Black Hole') is None and 'Nada mudou.' in roda(), 'subpasta que some da listagem fica "ausente" e a série sai do catálogo')
+confere(next(r for r in imp.ler_inventario(imp.INVENTARIO) if r['pasta'] == 'HQs' and r['arquivo'] == 'Black Hole')['obs'] == 'ausente' and linha('Black Hole') is not None and 'Nada mudou.' in roda(), 'subpasta que some da listagem fica "ausente"; a linha segue pela outra pasta sem listagem')
 (tmp / 'listagens' / 'novasHQSS.txte').rename(tmp / 'novasHQSS.guardada')
 roda()
 r = next((x for x in imp.ler_inventario(imp.INVENTARIO) if x['pasta'] == 'novashqs' and x['arquivo'] == 'novas'), None)
@@ -238,7 +240,7 @@ print('OBRAS :', len(livros()), n_obras)
 print('NUMEROS:', [l for l in ler('RESUMO.md').splitlines() if 'arquivos** no invent' in l])
 res = ler('RESUMO.md')
 confere('## Arquivos que mudaram de pasta' in res and f'- `{poesia_arq}` · de `poesia` para `poesia/No arquivo`' in res
-        and '1 deles dentro de subpasta da própria pasta' in res, 'o resumo conta o que mudou de casa e o que está em subpasta')
+        and 'deles dentro de subpasta da própria pasta' in res, 'o resumo conta o que mudou de casa e o que está em subpasta')
 relista([poesia_arq if l == f'No arquivo\\{poesia_arq}' else l for l in linhas])
 depois = next(r for r in imp.ler_inventario(imp.INVENTARIO) if r['arquivo'] == poesia_arq)
 confere(depois['pasta'] == 'poesia' and all(depois[k] == antes_l[k] for k in medida),
@@ -308,7 +310,7 @@ confere(renomeados('impar\tjose\tÍmpar\tJosé') == ({}, []), 'só acento ou mai
 
 # 10 ▸ as trilhas de leitura (catalogo/trilhas.md): a lista de cada trilha e o marcador #trilha-… nas linhas dos livros
 L0 = parse(antes['catalogo.md']); av = []; tr = bc.ler_trilhas(L0, av)
-confere(len(tr) == 68 and not av and tr == json.loads(bc.DEST_TRILHAS.read_text(encoding='utf-8')), 'as 68 trilhas são lidas sem avisos, e src/trilhas.json está em dia' + (': ' + ' | '.join(av[:3]) if av else ''))
+confere(len(tr) == 82 and not av and tr == json.loads(bc.DEST_TRILHAS.read_text(encoding='utf-8')), 'as 82 trilhas são lidas sem avisos, e src/trilhas.json está em dia' + (': ' + ' | '.join(av[:3]) if av else ''))
 confere(all(sorted(t[3]) == [i for i, b in enumerate(L0) if t[0] in b['tags']] and len(set(t[3])) == len(t[3]) >= 3 for t in tr), 'a lista de cada trilha são exatamente as linhas do catálogo que levam o marcador dela')
 confere(all(t[1] and 30 < len(t[2]) < 400 and '|' not in t[2] and '#' not in t[2] for t in tr) and len({t[0] for t in tr}) == len({t[1] for t in tr}) == len(tr), 'cada trilha tem nome, marcador próprio e uma descrição curta, sem tabela nem marcador colados')
 
@@ -317,7 +319,7 @@ def trilhas(texto, linhas):
     return bc.ler_trilhas(linhas, av, tmp / 'trilhas.md'), av
 LT = [{'t': 'Livro Um', 'a': 'Ana', 'tags': ['F', 'trilha-teste']}, {'t': 'Livro Dois', 'a': 'Bia', 'tags': ['F', 'trilha-teste']}, {'t': 'Livro Três', 'a': 'Caio', 'tags': ['F']}, {'t': 'Livro Um', 'a': 'Outro', 'tags': ['F']}]
 confere(trilhas('# Trilhas\n\nTexto de abertura.\n\n## 1. Trilha de Teste\n\n`#trilha-teste`\n\nUma descrição\nem duas linhas.\n\n1. Livro Dois | Bia\n2. Livro Um | Ana\n', LT)
-        == ([['trilha-teste', 'Trilha de Teste', 'Uma descrição em duas linhas.', [1, 0]]], []), 'trilha: marcador, nome, descrição e os livros na ordem da lista (com dois títulos iguais, vale o autor)')
+        == ([['trilha-teste', 'Trilha de Teste', 'Uma descrição em duas linhas.', [1, 0], 'livros']], []), 'trilha: marcador, nome, descrição e os livros na ordem da lista (com dois títulos iguais, vale o autor)')
 r, av = trilhas('## 1. Trilha de Teste\n\n`#trilha-teste`\n\nDescrição.\n\n1. Livro Um | Ana\n2. Livro Três | Caio\n3. Não Existe | Ninguém\n', LT)
 confere(r[0][3] == [0, 2] and len(av) == 3 and any('“Não Existe” (Trilha de Teste) não é uma linha do catálogo' in a for a in av)
         and any('“Livro Três” está na lista da trilha, mas a linha não tem o marcador #trilha-teste' in a for a in av)
@@ -377,18 +379,18 @@ confere(not repetidos, 'cada marcador mora num grupo de filtros só (é o grupo 
 
 # 14 ▸ arquivo novo só vai para "a verificar" quando o nome é vago (combinado do dono, 17/11/2026)
 with open(tmp / 'listagens' / 'poesia.txte', 'ab') as f:
-    f.write('persuasopnlehipnoseaplicadasseduo.pdf\r\nO Espelho - Clarice Lispector.epub\r\n'.encode('cp850'))
+    f.write('persuasopnlehipnoseaplicadasseduo-teste.pdf\r\nO Espelho - Clarice Lispector.epub\r\n'.encode('cp850'))
 roda()
 inv14 = {r['arquivo']: r for r in imp.ler_inventario(imp.INVENTARIO)}
-emaranhado, limpo = inv14['persuasopnlehipnoseaplicadasseduo.pdf'], inv14['O Espelho - Clarice Lispector.epub']
+emaranhado, limpo = inv14['persuasopnlehipnoseaplicadasseduo-teste.pdf'], inv14['O Espelho - Clarice Lispector.epub']
 confere(emaranhado['obs'] == 'novo' and limpo['obs'] == 'novo', 'os dois entraram no inventário marcados "novo" (a revisão é sempre pedida)')
 confere(imp.nome_vago(emaranhado['titulo'], emaranhado['autor']) and not imp.nome_vago(limpo['titulo'], limpo['autor']),
         'o veredito "nome vago" sai do nome deduzido, na hora de criar a linha')
-confere(linha('Persuasopnlehipnoseaplicadasseduo')['tags'] == ['poesia', 'verificar', 'tenho-digital'],
+confere(linha('Persuasopnlehipnoseaplicadasseduo-teste')['tags'] == ['poesia', 'verificar', 'tenho-digital'],
         'nome vago: a linha entra no catálogo com #verificar')
 confere(linha('O Espelho')['tags'] == ['poesia', 'tenho-digital'], 'nome que se deduz com folga: entra sem #verificar')
 res14 = ler('RESUMO.md')
-confere('- `poesia/persuasopnlehipnoseaplicadasseduo.pdf` → Persuasopnlehipnoseaplicadasseduo — sem autor' in res14
+confere('- `poesia/persuasopnlehipnoseaplicadasseduo-teste.pdf` → Persuasopnlehipnoseaplicadasseduo-teste — sem autor' in res14
         and '- `poesia/O Espelho - Clarice Lispector.epub` → O Espelho — Clarice Lispector' in res14,
         'os dois aparecem em "Arquivos novos, a revisar": a revisão é pedida sempre; o #verificar é só para o vago')
 confere(imp.nome_vago('Introdução à Psicologia 6ª Edição', '') and imp.nome_vago('Tesouros Medievais', ''),

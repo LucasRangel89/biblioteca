@@ -52,7 +52,7 @@ for l in linhas_md:
     celulas = [c.strip() for c in l.strip().strip('|').split('|')]
     n, livro, arquivo, tema, dif, ext = celulas
     m = re.match(r'“(.+)” \((.+?)\)', livro)
-    achadas = [i for i, b in por_linha.items() if m and b['t'] == m.group(1)]
+    achadas = [i for i, b in por_linha.items() if m and b['t'] == m.group(1) and b['a'] == m.group(2)] or [i for i, b in por_linha.items() if m and b['t'] == m.group(1)]
     if not achadas:
         fora += 1
         continue
