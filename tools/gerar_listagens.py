@@ -63,7 +63,10 @@ CATEGORIAS_CONHECIDAS = ('Ficção e Literatura', 'Não Ficção')
 # Nomes de pasta do computador que o inventário chama de outro jeito, e que o casamento automático por chave não
 # alcança (a chave é o nome sem acento, sem caixa, sem pontuação e com `&` lido como `e`).
 TABELA_DE_NOMES = {
-    'livros': 'Livros (revisar)',       # mesma pasta; o inventário guarda as 170 linhas dela com o marcador `(revisar)`
+    # A pasta no PC é `História Fundamentos e Introduções`; o sufixo `(Psicologia)` do nome canônico quebraria a chave.
+    'historia fundamentos e introducoes': 'História, Fundamentos e Introduções (Psicologia)',
+    'i a': 'Inteligência Artificial',   # pasta `I.A` dentro de Ciências; `I.A` é listagem obsoleta, não nome canônico
+    # Nota: `livros` não fica mais aqui — a pasta Livros entrou em pendência de triagem (ver NOMES_PENDENTES).
 }
 
 # Pastas cujo nome não dá para decidir sozinho: o script não gera nada para elas e diz por quê. Decidir isso é do
@@ -71,9 +74,20 @@ TABELA_DE_NOMES = {
 _JUNTA_CIENCIA_E_FANTASIA = ('a pasta do computador junta duas estantes do inventário (Ficção Científica e Fantasia); '
                              'repartir exigiria adivinhar a estante de cada arquivo, e uma listagem só com o nome '
                              'juntado duplicaria as duas que já existem')
+_PENDENTE_LIVROS = ('a pasta Livros do PC hoje tem 60 arquivos esotéricos/gnósticos planos, um conjunto disjunto '
+                    'das 170 linhas do inventário em `Livros (revisar)` (redistribuídas pelas categorias); gerar '
+                    'essas 60 como `Livros (revisar)` gravaria cobertura zero e derrubaria as 170 — pendência de '
+                    'triagem até os 170 serem classificados um a um (estante esotérica nova só depois disso)')
+_PENDENTE_POR_SERIE = ('a pasta é recorte por série/coleção/autor, enquanto o inventário cataloga por assunto; '
+                       'gerar como estante própria duplicaria linhas já inventariadas por assunto — pendente até '
+                       'os arquivos serem movidos por assunto no PC (movimentação é do dono do acervo, não do gerador)')
 NOMES_PENDENTES = {
     'ficcao cientifica e fantasia': _JUNTA_CIENCIA_E_FANTASIA,
     'ficccao cientifica e fantasia': _JUNTA_CIENCIA_E_FANTASIA,   # a pasta no computador do Lucas tem três `c`
+    'livros': _PENDENTE_LIVROS,
+    '90 minutos': _PENDENTE_POR_SERIE,       # Strathern "em 90 minutos": inventário por assunto (Filosofia/Ciências/Física)
+    'o livro d': _PENDENTE_POR_SERIE,        # coleção "O Livro da/do...": inventário por assunto, 9/9 já catalogados
+    'ramatis': _PENDENTE_POR_SERIE,          # destino Religião, Espiritualidade e Mitologia por assunto; sem estante própria
 }
 
 AVISO_OBSOLETA = '# listagem obsoleta'
@@ -156,7 +170,13 @@ def entradas_da_pasta(pasta, listagem, subpastas_proprias, descer=True, pastas_p
             if nome in proprias or _abs(filho) in pular:
                 continue
             if hq:
-                nomes.append(nome)
+                if chave_de_nome(nome) == 'volumes unicos':
+                    # Pasta de arquivos soltos dentro de HQs (graphic novels avulsas), não uma série: emite os
+                    # basenames dos arquivos, sem prefixo — é o formato plano que o inventário usa para elas.
+                    # As outras subpastas continuam entrando pelo nome (série), sem mudar a semântica.
+                    nomes += [livro.rsplit('/', 1)[-1] for livro in arquivos_em_subpasta(filho, pular)]
+                else:
+                    nomes.append(nome)
             elif descer and not subpasta_ignorada(nome):
                 nomes += [f'{nome}/{livro}' for livro in arquivos_em_subpasta(filho, pular)]
             continue

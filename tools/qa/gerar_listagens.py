@@ -213,8 +213,7 @@ G._cobertura = lambda entradas: {}
 notas = {}
 mapa_pc = G.mapa_de_pastas(pa, conhecidas=ESTANTES, notas=notas)
 confere(set(mapa_pc) == {'Contos & Crônicas', 'Terror & Horror', 'Clássicos & Épicos', 'Suspense & Thriller',
-                         'Filosofia', 'Psicologia', 'Psicanálise', 'HQs', 'NovasHQs', 'Livros (revisar)', 'Revistas',
-                         'RAMATIS'},
+                         'Filosofia', 'Psicologia', 'Psicanálise', 'HQs', 'NovasHQs', 'Revistas'},
         'a prateleira de categorias não vira listagem: quem vira é cada categoria, com o nome canônico', sorted(mapa_pc))
 confere('Ficção e Literatura' not in mapa_pc and 'Não Ficção' not in mapa_pc,
         'a prateleira em si fica de fora das listagens')
@@ -226,8 +225,11 @@ confere('Ficcção cientifica & Fantasia' not in mapa_pc and 'ficcao cientifica 
         'pasta que junta duas estantes do inventário não é gerada nem adivinhada: fica pendente e é dita', notas)
 confere(mapa_pc['Psicanálise'] == pa / 'Não Ficção' / 'Psicologia' / 'Psicanálise',
         'estante conhecida que mora mais fundo continua estante, em vez de virar caminho dentro da mãe')
-confere(mapa_pc['Livros (revisar)'] == pa / 'Livros',
-        'a pasta Livros é gerada com o nome que o inventário usa para ela')
+confere('Livros (revisar)' not in mapa_pc and 'Livros' not in mapa_pc
+        and any(n == 'Livros' for _c, n, _m in notas.get('pendentes', [])),
+        'a pasta Livros fica pendente de triagem: não é gerada como Livros (revisar) com outro conteúdo', notas.get('pendentes'))
+confere('RAMATIS' not in mapa_pc and any(n == 'RAMATIS' for _c, n, _m in notas.get('pendentes', [])),
+        'RAMATIS fica pendente (destino por assunto, sem estante própria nesta rodada)', notas.get('pendentes'))
 chaves = [G.chave_de_nome(n) for n in mapa_pc]
 confere(len(set(chaves)) == len(chaves), 'nenhum nome de listagem duplica outro só pela grafia', sorted(chaves))
 
@@ -257,9 +259,11 @@ G.gerar(pa, pd)
 lidas_pc = imp.ler_listagens(pd)
 confere(lidas_pc['Contos & Crônicas'] == ['Conto Um.epub'] and 'Contos & Cronicas' not in lidas_pc,
         'a listagem gravada usa o nome canônico', sorted(lidas_pc))
+# Livro Solto.epub (pasta Livros) e Ramatis.epub (pasta RAMATIS) ficam fora de propósito: as duas pastas são
+# pendentes de triagem/destino e não são geradas (assertivas acima); os demais plantados têm que aparecer.
 plantados = {'Conto Um.epub', 'Terror Um.epub', 'Epico.epub', 'Filosofia Um.epub', 'Fundo.epub',
              'Psicologia Um.epub', 'Skinner - Sobre o Comportamento.epub', 'solto.cbr', 'novo.cbz',
-             'Livro Solto.epub', 'Revista 1.pdf', 'Ramatis.epub'}
+             'Revista 1.pdf'}
 vistos_nas_listas = {linha.rsplit('/', 1)[-1] for linhas in lidas_pc.values() for linha in linhas}
 confere(plantados <= vistos_nas_listas, 'nenhum arquivo plantado fica fora de todas as listagens',
         sorted(plantados - vistos_nas_listas))
@@ -278,7 +282,7 @@ confere(set(mapa_antes) == {'Ficção e Literatura', 'Não Ficção', 'HQs', 'No
 imp.ler_inventario = lambda: [dict(pasta='Contos & Crônicas', arquivo='Conto Um.epub'),
                               dict(pasta='Contos & Crônicas', arquivo='Conto Que Sumiu.epub'),
                               dict(pasta='Psicologia', arquivo='Psicologia Um.epub'),
-                              dict(pasta='RAMATIS', arquivo='Outro.epub')]
+                              dict(pasta='Revistas', arquivo='Outro.epub')]
 G._cobertura = cobertura_real
 rel_cob = G.gerar(pa, pd, conferir=True)
 confere(rel_cob['cobertura'].get('Contos & Crônicas') == (1, 2)
@@ -290,9 +294,36 @@ confere(any('Conto Que Sumiu' in l or ('Contos & Crônicas' in l and '1 de 2' in
 confere('Filosofia' in rel_cob['sem_inventario'] and 'Contos & Crônicas' not in rel_cob['sem_inventario'],
         'a prévia separa a listagem nova sem nenhuma linha no inventário (viraria proposta dobrada) da que tem',
         rel_cob['sem_inventario'])
-confere(rel_cob['cobertura'].get('RAMATIS') == (0, 1),
+confere(rel_cob['cobertura'].get('Revistas') == (0, 1),
         'a linha do inventário que a listagem nova não cobre também é contada, mesmo valendo zero', rel_cob['cobertura'])
 imp.ler_inventario = lambda: []
+
+# ───────────── variantes de nome (tabela), pendências por série/coleção e Volumes únicos como soltos ─────────────
+pb = tmp / 'pc-variantes'
+toca(pb / 'Não Ficção' / 'Psicologia' / 'História Fundamentos e Introduções', 'HistFund.epub')
+toca(pb / 'Não Ficção' / 'Ciências' / 'I.A', 'Ia Livro.epub')
+toca(pb / 'Não Ficção' / '90 minutos', 'Serie 90.epub')
+toca(pb / 'Não Ficção' / 'O Livro D', 'Colecao D.epub')
+toca(pb / 'HQs' / 'Volumes únicos', 'Grossa Um.pdf', 'Grossa Dois.cbz')
+toca(pb / 'HQs' / 'Serie Exemplo', 'Edicao 01.cbr')
+toca(pb / 'Revistas' / 'Cult', 'Revista Cult.epub')
+ESTANTES2 = ['Psicologia', 'Ciências', 'História, Fundamentos e Introduções (Psicologia)', 'Inteligência Artificial',
+             'HQs', 'Revistas']
+notas2 = {}
+mapa_v = G.mapa_de_pastas(pb, conhecidas=ESTANTES2, notas=notas2)
+confere(mapa_v.get('História, Fundamentos e Introduções (Psicologia)')
+        == pb / 'Não Ficção' / 'Psicologia' / 'História Fundamentos e Introduções',
+        'variante de nome sem o sufixo (Psicologia) é descoberta com o nome canônico', sorted(mapa_v))
+confere(mapa_v.get('Inteligência Artificial') == pb / 'Não Ficção' / 'Ciências' / 'I.A',
+        'pasta I.A dentro de Ciências é descoberta como Inteligência Artificial', sorted(mapa_v))
+confere(not any(k in mapa_v for k in ('90 minutos', 'O Livro D', 'I.A'))
+        and {n for _c, n, _m in notas2.get('pendentes', [])} >= {'90 minutos', 'O Livro D'},
+        'pastas por série/coleção (90 minutos, O Livro D) ficam pendentes e não viram listagem própria', notas2.get('pendentes'))
+entradas_v = G.entradas_da_pasta(pb / 'HQs', 'HQs', {}, True, set(mapa_v.values()))
+confere(entradas_v == ['Grossa Dois.cbz', 'Grossa Um.pdf', 'Serie Exemplo'],
+        'Volumes únicos emite os basenames dos arquivos soltos; série continua entrando pelo nome', entradas_v)
+confere(not any('/' in e for e in entradas_v),
+        'arquivo solto de Volumes únicos não ganha prefixo de pasta (casa com a linha plana do inventário)', entradas_v)
 
 shutil.rmtree(tmp, ignore_errors=True)
 print('ERROS:', len(erros))
