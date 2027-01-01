@@ -119,7 +119,7 @@ with sync_playwright() as p:
     print('B. O número ao lado de cada botão')
     fora = {c[0]: (c[2], quantos(tem(c[0]))) for _, cs in grupos for c in cs if c[2] != quantos(tem(c[0]))}
     ok(f'visão geral: os {len(slugs)} números batem com o catálogo', not fora and len(slugs) > 190, fora)
-    ok('os números da psicologia: 152 de psicanálise, 9 de psicometria, 101 de autoconhecimento', [c[2] for c in psi] == [quantos(tem(s)) for s in SLUGS_PSI] and (psi[0][2], psi[7][2], psi[9][2]) == (152, 9, 101), [c[2] for c in psi])
+    ok('os números da psicologia: 152 de psicanálise, 9 de psicometria, 102 de autoconhecimento', [c[2] for c in psi] == [quantos(tem(s)) for s in SLUGS_PSI] and (psi[0][2], psi[7][2], psi[9][2]) == (152, 9, 102), [c[2] for c in psi])
     r = botao('cenario-russia')
     ok('o número aparece no botão e é dito a quem usa leitor de tela', r['txt'] == str(r['n']) and r['nome'] == f'Rússia: {r["n"]} livros' and not r['zero'], r)
     outros = pg.evaluate(TODOS_BOTOES)
@@ -182,7 +182,7 @@ with sync_playwright() as p:
     ok('o eixo da psicologia (440 livros) visto pelas dez portas', aba() == 440 and portas == [quantos(tem(s), lambda i: EIXO[i] == 14) for s in SLUGS_PSI] and portas[0] == 138, portas)
     for s in SLUGS_PSI: pg.evaluate(CLICA, ['tags', s])
     pg.wait_for_timeout(500)
-    ok('as dez juntas alcançam 341 dos 440; os outros 99 só têm a psicologia geral', aba() == quantos(algum(*SLUGS_PSI), lambda i: EIXO[i] == 14) == 341, aba())
+    ok('as dez juntas alcançam 342 livros do eixo de psicologia', aba() == quantos(algum(*SLUGS_PSI), lambda i: EIXO[i] == 14) == 342, aba())
     limpar()
 
     print('D. A chave "qualquer um / todos"')
