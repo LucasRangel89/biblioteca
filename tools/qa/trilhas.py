@@ -66,7 +66,7 @@ with sync_playwright() as p:
     ok('Recomendações ganhou "O que comprar primeiro" e "Trilhas de leitura"', paineis == ['p-eixos-recs', 'p-matriz', 'p-compra', 'p-trilhas-atalho', 'p-tipo-recs', 'p-temas', 'p-sugestoes', 'p-tab-recs'], paineis)
     ir('trilhas'); ts = pg.evaluate(TRILHAS)
     ok('as 68 trilhas, na ordem do catálogo', [t[0] for t in ts] == [str(i) for i in range(1, 69)] and ts[0][1] == 'Antes da Palavra' and ts[19][1] == 'Sexta à Noite' and ts[20][1] == 'Formação do Terapeuta' and ts[35][1] == 'Terreiro e Encruzilhada', [t[1] for t in ts])
-    ok('cada uma diz quanto já está no acervo e quanto falta', trilha('Divã e Martelo')[2] == 'tenho 7 de 8 · falta 1' and trilha('Das Estrelas à Rede')[2] == 'tenho 9 de 10 · falta 1' and trilha('Cidades Estranhas')[2] == 'tenho 4 de 11 · faltam 7', (trilha('Divã e Martelo'), trilha('Cidades Estranhas')))
+    ok('cada uma diz quanto já está no acervo e quanto falta', trilha('Divã e Martelo')[2] == 'tenho 7 de 8 · falta 1' and trilha('Das Estrelas à Rede')[2] == 'tenho 12 de 14 · faltam 2' and trilha('Cidades Estranhas')[2] == 'tenho 4 de 11 · faltam 7', (trilha('Divã e Martelo'), trilha('Cidades Estranhas')))
     ok('livro lido que não está no acervo conta como feito, não como falta', trilha('Aço e Fé')[2] == 'tenho 7 de 8 · li 1 · nenhum por comprar' and trilha('Bisturi e Fé')[2] == 'tenho 3 de 8 · li 1 · faltam 4', (trilha('Aço e Fé'), trilha('Bisturi e Fé')))
     sub = pg.inner_text('#p-trilhas .card-s'); leg = pg.evaluate("() => [...document.querySelectorAll('#p-trilhas .card-f .leg')].map(l => l.textContent)")
     ok('o subtítulo conta as completas e a legenda explica a barra', sub.startswith('68 de 68 roteiros') and leg == ['lidos', 'no acervo, por ler', 'faltam'], (sub, leg))
@@ -113,7 +113,7 @@ with sync_playwright() as p:
     pg.click('#gv-acoes [data-acao=editar]'); pg.wait_for_timeout(500)
     pg.fill('#dlg [data-f=tags]', pg.input_value('#dlg [data-f=tags]') + ' trilha-yalom-nietzsche'); pg.click('#dlg footer .pri'); pg.wait_for_timeout(800)
     cam = pg.evaluate(CAMADAS); fechar(); ir('trilhas')
-    ok('o marcador da trilha posto à mão põe o livro no fim dela (ele já estava em outra trilha: a ficha mostra as duas)', cam.get('Trilhas de leitura') == ['Divã e Martelo 9º de 9', 'Filosofia em Doses 7º de 9'] and trilha('Divã e Martelo')[2] == 'tenho todos os 9', (titulo9, {c: cam[c] for c in cam if c.startswith('Trilha')}, trilha('Divã e Martelo')))
+    ok('o marcador da trilha posto à mão põe o livro no fim dela (ele já estava em outra trilha: a ficha mostra as duas)', cam.get('Trilhas de leitura') == ['Divã e Martelo 9º de 9', 'Filosofia em Doses 8º de 13'] and trilha('Divã e Martelo')[2] == 'tenho todos os 9', (titulo9, {c: cam[c] for c in cam if c.startswith('Trilha')}, trilha('Divã e Martelo')))
 
     print('CAMADAS NA FICHA E NOS FILTROS')
     abrir('O Nome da Rosa', 'O Nome da Rosa'); cam = pg.evaluate(CAMADAS)
@@ -167,7 +167,7 @@ with sync_playwright() as p:
     ok('na tabela o motivo vem resumido, com o texto inteiro na dica', linhas[0][2] == 'prioridade sua · 2 trilhas' and linhas[0][3].startswith('prioridade sua (#top) · trilha “Sexta à Noite”: faltam 5 de 10 (e mais uma trilha)'), linhas[0])
     LINHA_OC = "t => { const r = [...document.querySelectorAll('#p-tab-recs tbody tr')].find(r => r.querySelector('.tt b').textContent.trim() === t); return r ? [t, r.querySelector('td.c-oc b') ? r.querySelector('td.c-oc b').textContent : '—', r.querySelector('td.c-oc .sub') ? r.querySelector('td.c-oc .sub').textContent : '', r.querySelector('td.c-oc .sub') ? r.querySelector('td.c-oc .sub').title : ''] : null; }"
     pg.fill('#p-tab-recs input[type=search]', '2001 Odisseia'); pg.wait_for_timeout(600); dois = pg.evaluate(LINHA_OC, '2001: Uma Odisseia no Espaço')
-    ok('quem fecha uma trilha vem bem colocado, e o motivo diz qual', dois is not None and int(dois[1][:-1]) <= 40 and dois[2] == 'fecha uma trilha' and dois[3] == 'é o que falta para fechar a trilha “Das Estrelas à Rede”', dois)
+    ok('2001 mostra a posição e o novo progresso da trilha ampliada', dois is not None and int(dois[1][:-1]) <= 40 and dois[2] == 'trilha' and dois[3] == 'trilha “Das Estrelas à Rede”: faltam 2 de 14', dois)
     pg.fill('#p-tab-recs input[type=search]', 'Arqueiro Graal'); pg.wait_for_timeout(600); lido = pg.evaluate(LINHA_OC, 'O Arqueiro (Busca do Graal, vol. 1)')
     ok('recomendação já lida não entra na ordem de compra', lido == ['O Arqueiro (Busca do Graal, vol. 1)', '—', '', ''], lido)
     pg.fill('#p-tab-recs input[type=search]', ''); pg.wait_for_timeout(600)

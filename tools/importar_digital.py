@@ -406,7 +406,8 @@ def sincronizar(inventario, listagens):
     usadas = {par for par in por_par if par in nas_listas}
     com_listagem = set(listagens)                          # uma pasta sem listagem não empresta nem pede linha
     sobrando = collections.Counter(r['arquivo'] for r in inventario
-                                   if (r['pasta'], r['arquivo']) not in usadas and raiz(r['pasta']) in com_listagem)
+                                   if (r['pasta'], r['arquivo']) not in usadas and raiz(r['pasta']) in com_listagem
+                                   and not tem_obs(r, 'confirmado-lote'))
     novos, movidos = [], []
     for pasta, nome in entradas:
         par = (pasta, nome)
@@ -414,7 +415,7 @@ def sincronizar(inventario, listagens):
             continue
         if sobrando.get(nome) == 1:
             candidatas = [x for x in inventario if x['arquivo'] == nome and (x['pasta'], x['arquivo']) not in usadas
-                          and raiz(x['pasta']) in com_listagem]
+                          and raiz(x['pasta']) in com_listagem and not tem_obs(x, 'confirmado-lote')]
             if len(candidatas) == 1:
                 antiga = candidatas[0]
                 par_antigo = (antiga['pasta'], nome)
@@ -435,6 +436,13 @@ def sincronizar(inventario, listagens):
         if raiz(r['pasta']) not in listagens:
             continue                                        # pasta sem listagem: nada foi conferido nela
         presente = (r['pasta'], r['arquivo']) in nas_listas
+        # Um lote confirmado pelo dono pode ser posterior às listagens históricas.
+        # Não declarar ausente até que ele apareça numa listagem atualizada; depois
+        # disso, volta a valer a detecção normal de arquivos desaparecidos.
+        if tem_obs(r, 'confirmado-lote'):
+            if not presente:
+                continue
+            _muda_obs(r, 'confirmado-lote', False)
         if not presente and not tem_obs(r, 'ausente'):
             _muda_obs(r, 'ausente', True)
             ausentes.append(r)
