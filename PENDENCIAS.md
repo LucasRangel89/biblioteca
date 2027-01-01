@@ -312,6 +312,43 @@ ou **sempre o mesmo arquivo atualizado**, com o histórico só no Git?
 
 ---
 
+## 16. O que trava a publicação: as listagens das pastas
+
+- **Esforço:** meia hora, uma vez só · **Lugar:** no seu computador, onde ficam as pastas · Relatório completo:
+  **`relatorios/inventario-guardiao-listagens.md`**
+
+**A pergunta.** O painel publica hoje, mas o robô que confere antes de publicar está segurando duas mudanças que já
+estão prontas (os lotes de 23/12 e de 01/01). Ele segura por um motivo só: as **listagens das pastas** — os arquivos
+`biblioteca-virtual/listagens/*.txte`, que são a fotografia do que existe dentro de cada pasta — estão atrasadas em
+relação ao inventário. Enquanto isso não fechar, qualquer mudança de dado é bloqueada.
+
+Três coisas, todas conferidas arquivo por arquivo no relatório:
+
+1. **Oito listagens ainda levam o nome antigo da pasta.** O inventário já usa o nome novo (o do Drive). Como o nome não
+   bate, o importador acha que **480 arquivos** são novos — quando já estão todos no inventário. **Nenhum livro novo
+   aparece nesses 480.**
+2. **Duas listagens são só um aviso de "obsoleta"** (`novashqs` e `novasHQSS`), e o importador as lê como se fossem
+   duas séries de quadrinhos.
+3. **Faltam arquivos nessas listagens:** 119 linhas do inventário não estão na listagem da própria pasta. Conferi 19
+   no Google Drive e **todas as 19 existem** — a listagem é que está atrasada.
+
+**Por que eu não consertei sozinho.** Renomear as oito listagens parece a solução óbvia, mas eu testei: ao renomear,
+os 119 arquivos que faltam passam a contar como *desaparecidos*, saem do catálogo e **quebram trilhas** (foi
+exatamente o que travou o lote de 23/12, no item 5 da trilha *Catedrais e Cortes*). Só regerar as listagens a partir
+das pastas reais resolve as três coisas de uma vez — e as pastas reais só existem na sua máquina.
+
+**Como responder.** Na raiz do repositório, dois cliques em **`Gerar listagens.bat`**, informe o caminho da pasta
+raiz da biblioteca virtual, e responda `S` para gravar. Ele mostra a prévia antes. Depois mande as listagens.
+
+→ ou responda `regero as listagens` / `não regero agora`. Sem resposta, nada muda e a publicação continua como está.
+
+**O que fica esperando o seu sim, no mesmo relatório:** apagar as **28 listagens obsoletas de 109 bytes** (lista
+pronta, nenhuma apagada); o que fazer com o *Hamnet* e com *A Chegada*, que dependem de um arquivo que mudou de pasta
+ou não está mais no Drive; e o caso do box *Kingsbridge* e do box *Artur*, em que um arquivo só responde por três
+volumes.
+
+---
+
 ## Modelo para responder tudo de uma vez
 
 Copie, complete, mande. Linha em branco = fica como está:

@@ -1,0 +1,11 @@
+conjunto	main	pr34	pr35	classificacao
+importador	falha (7 verificações)	falha (não chega a rodar)	falha (7 verificações)	falha preexistente, idêntica nas três
+gerar_listagens	ok	ok	ok	—
+busca_capas	2 erros	5 erros	2 erros	2 preexistentes + 3 novas no #34 (derivados atrasados)
+auditoria_capas	1 erro	1 erro (2655 livros)	1 erro	preexistente; no #34 o número muda por derivado atrasado
+fluxo_capas	1 erro	1 erro	1 erro	falha preexistente
+capa_digital	ok	ok	ok	—
+fluxo_ci	ok	ok	ok	—
+amostragem	2 falhas	2 falhas	2 falhas	"falha preexistente; reclassificada como nova pela regra ""dados mudaram"""
+trilhas_integridade	ok (82 trilhas, 713 itens)	AssertionError (item 9: 530 x 529)	ok (90 trilhas, 825 itens)	exclusiva do #34 - derivado src/trilhas.json atrasado
+conferencia_publicacao_test	ok	ok	ok	—
