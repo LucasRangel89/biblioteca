@@ -8,7 +8,7 @@ Cada item é `Título | Autor`, como aparece no catálogo ou no painel. Esta lis
 Mestre, sem editá-lo à mão. Referências ausentes ou ambíguas interrompem a atualização antes de gravar. Os marcadores
 antigos no inventário não determinam mais as trilhas; as demais classificações continuam vindo do inventário.
 
-As trilhas 1 a 20 vieram da "versão 3" do catálogo e ficam como chegaram. As trilhas 21 a 36 foram montadas em 11/11/2026
+As trilhas 1 a 20 vieram da "versão 3" do catálogo e ficam como chegaram, com exceção da trilha 8, ampliada a pedido de Lucas em 01/01/2027. As trilhas 21 a 36 foram montadas em 11/11/2026
 a partir do acervo. As trilhas 37 em diante acrescentam os roteiros e alternativas aprovados; há listas curtas e livres,
 e as trilhas 62 e 63 oferecem versões baseadas no acervo sem alterar as trilhas 18 e 15. Em 20/12/2026,
 os livros novos do PC foram encaixados (36, 35, 47 e as novas 69–73), os pares 62/18 e 63/15 foram
@@ -131,7 +131,7 @@ Do subsolo à sociedade: psicologia, fé, culpa e poder em ordem de dificuldade 
 
 `#trilha-ficcao-cientifica-classica`
 
-Reaproveita a prateleira de FC clássica e a leva até o cyberpunk e a FC chinesa. Boa para sentir a evolução do gênero.
+Reaproveita a prateleira de FC clássica e a leva até o cyberpunk e a FC chinesa. Boa para sentir a evolução do gênero: autores clássicos, romances de ideias e virada cyberpunk, até a ficção científica chinesa.
 
 1. Fundação | Isaac Asimov
 2. As Cavernas de Aço | Isaac Asimov
@@ -139,10 +139,14 @@ Reaproveita a prateleira de FC clássica e a leva até o cyberpunk e a FC chines
 4. Contos da Taberna | Arthur C. Clarke
 5. 2001: Uma Odisseia no Espaço | Arthur C. Clarke
 6. O Fim da Infância | Arthur C. Clarke
-7. Duna | Frank Herbert
-8. Neuromancer | William Gibson
-9. Solaris | Stanisław Lem
-10. O Problema dos Três Corpos | Cixin Liu
+7. Os Próprios Deuses | Isaac Asimov
+8. A Cidade e as Estrelas | Arthur C. Clarke
+9. Encontro com Rama | Arthur C. Clarke
+10. O Fim da Eternidade | Isaac Asimov
+11. Duna | Frank Herbert
+12. Neuromancer | William Gibson
+13. Solaris | Stanisław Lem
+14. O Problema dos Três Corpos | Cixin Liu
 
 ## 9. Do Aviso ao Espelho: distopias
 
@@ -356,7 +360,7 @@ Dez livros curtos para alternar ficção e ensaio sem se comprometer com semanas
 
 `#trilha-formacao-do-terapeuta`
 
-Um percurso pela sua própria biblioteca de psicologia: a visão geral, os manuais que estão na estante, as abordagens e, por fim, o ofício contado por quem o exerce. Só os dois últimos faltam comprar.
+Um percurso pela sua própria biblioteca de psicologia: a visão geral, os manuais que estão na estante, as abordagens e, por fim, o ofício contado por quem o exerce. Fundamentos, psicopatologia, abordagens, clínica e relato: uma progressão do primeiro semestre ao consultório.
 
 1. História da Psicologia sem as Partes Chatas | Joel Levy
 2. Psicologias: Uma Introdução ao Estudo de Psicologia | Ana Mercês Bahia Bock, Odair Furtado e Maria de Lourdes Trassi Teixeira
@@ -364,10 +368,14 @@ Um percurso pela sua própria biblioteca de psicologia: a visão geral, os manua
 4. Teorias da Personalidade | Hall, Lindzey e Campbell
 5. Manual de Psicopatologia | Elie Cheniaux
 6. Psicoterapias: Abordagens Atuais | Aristides Volpato Cordioli e Eugenio Horacio Grevet (orgs.)
-7. Cartas a um Jovem Terapeuta | Contardo Calligaris
-8. Os Desafios da Terapia | Irvin D. Yalom
-9. O Carrasco do Amor | Irvin D. Yalom
-10. Uma Hora de Conexão | Irvin D. Yalom e Benjamin Yalom
+7. Psicopatologia | David H. Barlow e V. Mark Durand
+8. Terapia Cognitivo-Comportamental na Prática Psiquiátrica | Paulo Knapp
+9. O Corpo Guarda as Marcas | Bessel van der Kolk
+10. A Vida Examinada | Stephen Grosz
+11. Cartas a um Jovem Terapeuta | Contardo Calligaris
+12. Os Desafios da Terapia | Irvin D. Yalom
+13. O Carrasco do Amor | Irvin D. Yalom
+14. Uma Hora de Conexão | Irvin D. Yalom e Benjamin Yalom
 
 ## 22. Freud Explica, Lacan Complica: a psicanálise em degraus
 
@@ -469,17 +477,21 @@ Há dezesseis Borges nos seus arquivos; este é um mapa. Os contos primeiro, dep
 
 `#trilha-filosofia-em-doses`
 
-Do panorama aos próprios filósofos, sempre em livros de poucas páginas: um guia, um volume da coleção de 90 minutos e, logo em seguida, o texto original. Tudo já é seu.
+Do panorama aos próprios filósofos, sempre em livros de poucas páginas: um guia, volumes da coleção de 90 minutos e textos originais. Uma aproximação por cronologia e dificuldade crescente, de Platão a Camus.
 
 1. O Mundo de Sofia | Jostein Gaarder
 2. Uma Breve História da Filosofia | Nigel Warburton
 3. Platão em 90 Minutos | Paul Strathern
 4. Apologia de Sócrates | Platão
-5. Meditações | Marco Aurélio
-6. Nietzsche em 90 Minutos | Paul Strathern
-7. Crepúsculo dos Ídolos | Friedrich Nietzsche
-8. Sartre em 90 Minutos | Paul Strathern
-9. O Mito de Sísifo | Albert Camus
+5. Box Platão | Platão
+6. Meditações | Marco Aurélio
+7. Nietzsche em 90 Minutos | Paul Strathern
+8. Crepúsculo dos Ídolos | Friedrich Nietzsche
+9. Idealismo Alemão | Will Dudley
+10. Heidegger: Ser e Tempo | Benedito Nunes
+11. 10 lições sobre Beauvoir | Fernanda Lemos
+12. Sartre em 90 Minutos | Paul Strathern
+13. O Mito de Sísifo | Albert Camus
 
 ## 29. Do Quark ao Cosmos
 
@@ -665,18 +677,22 @@ Da fonte antiga aos mitos brasileiros, à interpretação e à reinvenção em q
 
 `#trilha-oficina-do-escritor`
 
-Leitura, ofício, exercícios, mito, poética e ensaio para quem escreve ficção.
+Leitura, ofício, exercícios, mito, poética e ensaio para quem escreve ficção. A ordem passa por ler, estruturar, roteirizar e criar, com exercícios e reflexões sobre a escrita.
 
 1. Como Ler Livros: O Guia Clássico para a Leitura Inteligente | Mortimer J. Adler e Charles Van Doren
 2. Como Criar Histórias: Um Guia Prático para Escritores | Ursula K. Le Guin
 3. 100 Exercícios de Escrita Criativa, vol. 1: Iniciantes | Mário Falcão
 4. O Herói de Mil Faces | Joseph Campbell
-5. Sem Tempo a Perder | Ursula K. Le Guin
-6. Ensaio Autobiográfico | Jorge Luis Borges
-7. Ensaios e Anseios Crípticos | Paulo Leminski
-8. Clases de Literatura | Julio Cortázar
-9. O Ato Criativo | Rick Rubin
-10. Questão de Ênfase | Susan Sontag
+5. A Jornada do Escritor | Christopher Vogler
+6. Manual do roteiro | Syd Field
+7. Spiritus Mundi: ensaios sobre literatura, mito e sociedade | Northrop Frye
+8. Storytelling: A Arte de Contar Histórias | Jéssica Milato
+9. Sem Tempo a Perder | Ursula K. Le Guin
+10. Ensaio Autobiográfico | Jorge Luis Borges
+11. Ensaios e Anseios Crípticos | Paulo Leminski
+12. Clases de Literatura | Julio Cortázar
+13. O Ato Criativo | Rick Rubin
+14. Questão de Ênfase | Susan Sontag
 
 ## 41. Pesadelos de Papel: do gótico ao horror contemporâneo
 
@@ -1302,3 +1318,155 @@ A ficção científica atravessando formatos: Lem, Gibson e Dick em prosa, Dick 
 5. Akira | Katsuhiro Otomo
 6. Os Futuros de Liu Cixin | Liu Cixin e outros
 7. Duna | Frank Herbert
+
+## 83. Fanon e a Psicologia Política
+
+`#trilha-fanon-psicologia-politica`
+
+Parte do problema da raça, atravessa colonialismo e clínica, e chega às questões de libertação.
+
+1. Pele Negra, Máscaras Brancas | Frantz Fanon
+2. Racismo e Cultura | Frantz Fanon
+3. Escritos Políticos | Frantz Fanon
+4. Os Condenados da Terra | Frantz Fanon
+5. O Pacto da Branquitude | Cida Bento
+6. A Personalidade Autoritária | Adorno, Frenkel-Brunswik, Levinson e Sanford
+7. Colonialismo Digital: Por uma Crítica Hacker-Fanoniana | Deivison Faustino e Walter Lippold
+8. Alienação e Liberdade | Frantz Fanon
+9. A era do pensamento mágico | Amanda Montell
+
+## 84. Filosofia Política: poder, liberdade e revolução
+
+`#trilha-filosofia-politica`
+
+Um percurso pela cronologia do pensamento político, do poder à liberdade e à revolução.
+
+1. O Príncipe | Nicolau Maquiavel
+2. Maquiavel | Newton Bignotto
+3. Leviatã | Thomas Hobbes
+4. Discurso sobre a Origem da Desigualdade entre os Homens | Jean-Jacques Rousseau
+5. O Manifesto Comunista | Karl Marx e Friedrich Engels
+6. 10 Lições sobre Marx | Fernando Magalhães
+7. Sobre a Liberdade | John Stuart Mill
+8. 10 lições sobre Gramsci | Cezar Luiz De Mari
+9. Sobre a Violência | Hannah Arendt
+10. Kant e o Direito | Ricardo Terra
+
+## 85. História da Ciência Moderna
+
+`#trilha-historia-ciencia-moderna`
+
+Panorama, série histórica, fontes e desdobramentos: cronologia e escala da ciência moderna.
+
+1. A História da Ciência para Quem Tem Pressa | Nicola Chalton e Meredith MacArdle
+2. A História da Ciência por seus Grandes Nomes | John Farndon
+3. Breve história da ciência moderna 1 | Marco Braga
+4. Breve história da ciência moderna 2 | Marco Braga
+5. Breve história da ciência moderna, volume sem número | Marco Braga
+6. Breve história da ciência moderna 4 | Marco Braga
+7. A Origem das Espécies | Charles Darwin
+8. A Estrutura das Revoluções Científicas | Thomas S. Kuhn
+9. Uma História do Cérebro | Matthew Cobb
+10. Natureza humana | Yago Stephano
+11. O Universo Consciente | Amit Goswami
+12. Os Anjos Bons da Nossa Natureza | Steven Pinker
+
+## 86. Estética e História da Arte
+
+`#trilha-estetica-historia-arte`
+
+Do panorama aos modos de ver, às questões de estética e a casos de literatura e arte.
+
+1. A História da Arte | E.H. Gombrich
+2. Maneiras de Ver | John Berger
+3. Tudo sobre arte | Stephen Farthing
+4. Estética | Kathrin H. Rosenfield
+5. Arte, ordem e símbolo 1 | Diogo Cruxen
+6. Beleza na literatura e na arte italiana 2 | Marcus Boeira
+7. Beleza na literatura e na arte italiana 3 | Marcus Boeira
+8. Estética e sociologia da arte | Walter Benjamin
+9. Estética: fundamentos e questões de filosofia da arte | Peter Kivy
+10. O Poder da Arte | Simon Schama
+11. Sófocles e Antígona | Kathrin Rosenfield
+
+## 87. Brandon Sanderson: mundos e sistemas
+
+`#trilha-brandon-sanderson`
+
+Organização por séries: Elantris, Mistborn, Arquivo das Tempestades e Executores, com o romance independente ao final.
+
+1. Elantris | Brandon Sanderson
+2. O Império Final (Mistborn, vol. 1) | Brandon Sanderson
+3. O Poço da Ascensão (Mistborn, vol. 2) | Brandon Sanderson
+4. A Liga da Lei (Mistborn: Segunda Era, vol. 1) | Brandon Sanderson
+5. As Sombras de Si Mesmo (Mistborn: Segunda Era, vol. 2) | Brandon Sanderson
+6. Os Braceletes da Perdição (Mistborn: Segunda Era, vol. 3) | Brandon Sanderson
+7. O caminho dos reis | Brandon Sanderson
+8. Palavras de radiância | Brandon Sanderson
+9. Sacramentadora | Brandon Sanderson
+10. Coração de Aço | Brandon Sanderson
+11. Calamidade | Brandon Sanderson
+12. Tormenta de Fogo | Brandon Sanderson
+13. O Manual do Mago Frugal para Sobrevivência na Inglaterra Medieval | Brandon Sanderson
+
+## 88. África e Diáspora: histórias que se contam
+
+`#trilha-africa-diaspora`
+
+Do clássico ao conto, romance, ensaio e mito: histórias africanas e da diáspora em diálogo.
+
+1. O Mundo se Despedaça | Chinua Achebe
+2. Quatro Contos de Sabedoria dos Povos Africanos | Fabrice Alodji
+3. A Cegueira do Rio | Mia Couto
+4. A Confissão da Leoa | Mia Couto
+5. Meio Sol Amarelo | Chimamanda Ngozi Adichie
+6. A contagem dos sonhos | Chimamanda Ngozi Adichie
+7. O Perigo de uma História Única | Chimamanda Ngozi Adichie
+8. Filosofias Africanas: Uma Introdução | Nei Lopes e Luiz Antonio Simas
+9. Lendas Africanas dos Orixás | Pierre Verger
+
+## 89. Super-heróis em Crise: Marvel e DC
+
+`#trilha-super-herois-em-crise`
+
+Clássicos, crises e eventos de universo em quadrinhos da Marvel e da DC.
+
+1. Reino do Amanhã | Mark Waid e Alex Ross
+2. Grandes Clássicos DC | Vários autores
+3. Coleção Oficial de Graphic Novels Marvel (Salvat) | Vários autores
+4. História do Universo Marvel | Mark Waid e Javier Rodríguez
+5. Crise Infinita | Geoff Johns e Phil Jimenez
+6. Crise Final | Grant Morrison e J.G. Jones
+7. Infinito | Jonathan Hickman
+8. Era de Ultron | Brian Michael Bendis e Bryan Hitch
+9. Guerra Civil II | Brian Michael Bendis e David Marquez
+10. Heróis em Crise | Tom King e Clay Mann
+11. Patrulha do Destino | Vários autores
+12. Quarteto Fantástico | Vários autores
+
+## 90. Paul Strathern em 90 Minutos: Filosofia
+
+`#trilha-paul-strathern-90-minutos`
+
+Introduções organizadas pela época do filósofo retratado.
+
+1. Platão em 90 Minutos | Paul Strathern
+2. Aristóteles em 90 Minutos | Paul Strathern
+3. Santo Agostinho em 90 Minutos | Paul Strathern
+4. São Tomás de Aquino em 90 Minutos | Paul Strathern
+5. Maquiavel em 90 Minutos | Paul Strathern
+6. Berkeley em 90 Minutos | Paul Strathern
+7. Hume em 90 Minutos | Paul Strathern
+8. Leibniz em 90 Minutos | Paul Strathern
+9. Spinoza em 90 Minutos | Paul Strathern
+10. Rousseau em 90 Minutos | Paul Strathern
+11. Hegel em 90 Minutos | Paul Strathern
+12. Schopenhauer em 90 Minutos | Paul Strathern
+13. Kierkegaard em 90 Minutos | Paul Strathern
+14. Marx em 90 Minutos | Paul Strathern
+15. Nietzsche em 90 Minutos | Paul Strathern
+16. Heidegger em 90 Minutos | Paul Strathern
+17. Sartre em 90 Minutos | Paul Strathern
+18. Foucault em 90 Minutos | Paul Strathern
+19. Derrida em 90 Minutos | Paul Strathern
+20. Wittgenstein em 90 Minutos | Paul Strathern

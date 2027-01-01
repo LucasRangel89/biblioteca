@@ -8,8 +8,8 @@ Nada aqui consulta a internet. Para saber se as imagens ainda abrem: `python too
 
 ## Resumo
 
-- 2.768 livros no catálogo · 1.585 com capa (57%) · 1.183 sem capa
-- 226 livros na fila de revisão · 0 ainda sem linha no capas.tsv · 1 linhas de livros que saíram do catálogo
+- 2.766 livros no catálogo · 1.585 com capa (57%) · 1.181 sem capa
+- 226 livros na fila de revisão · 5 ainda sem linha no capas.tsv · 1 linhas de livros que saíram do catálogo
 
 ## De onde vêm as capas
 
@@ -18,9 +18,10 @@ Nada aqui consulta a internet. Para saber se as imagens ainda abrem: `python too
 | `nao-achei-2` | 955 | Procurada na Open Library e na Apple, sem resultado |
 | `apple` | 786 | Apple Books: capa do livro digital no Brasil |
 | `edicao` | 752 | Open Library: capa da edição com o nosso título |
-| `nao-achei` | 129 | Procurada só na Open Library, sem resultado |
-| `sem-autor` | 99 | Não procurada: sem autor certo |
+| `nao-achei` | 123 | Procurada só na Open Library, sem resultado |
+| `sem-autor` | 98 | Não procurada: sem autor certo |
 | `obra` | 44 | Open Library: capa da obra (pode ser de outra edição) |
+| (sem linha) | 5 | Ainda não procurada |
 | `manual` | 3 | Escolhida à mão |
 
 ## Por parte da biblioteca
@@ -29,7 +30,7 @@ Nada aqui consulta a internet. Para saber se as imagens ainda abrem: `python too
 |---|---|---|---|---|
 | Estante física | 97 | 61 | 36 | 63% |
 | Recomendações | 610 | 509 | 101 | 83% |
-| Biblioteca virtual | 2.061 | 1.015 | 1.046 | 49% |
+| Biblioteca virtual | 2.059 | 1.015 | 1.044 | 49% |
 
 ## Por eixo temático
 
@@ -43,14 +44,14 @@ Da pior para a melhor cobertura: onde vale a pena procurar primeiro.
 | 13. Ciência, tecnologia e futuro | 277 | 140 | 137 | 51% |
 | 16. Artes, escrita, cinema e parentalidade | 81 | 41 | 40 | 51% |
 | 10. Mente, consciência e neurociência | 91 | 50 | 41 | 55% |
-| 11. Política, poder, autoritarismo e economia | 215 | 128 | 87 | 60% |
+| 11. Política, poder, autoritarismo e economia | 214 | 128 | 86 | 60% |
 | 9. Filosofia, ética e existência (não ficção) | 256 | 155 | 101 | 61% |
 | 12. Sociedade, antropologia, cultura e história | 176 | 108 | 68 | 61% |
 | 7. Horror, weird fiction e mistério | 188 | 119 | 69 | 63% |
 | 6. Romances históricos | 102 | 65 | 37 | 64% |
 | 5. Ficção contemporânea e mundial | 89 | 65 | 24 | 73% |
 | 1. Pré-história, neandertais e origens | 19 | 14 | 5 | 74% |
-| 3. Clássicos universais e romances de ideias | 101 | 78 | 23 | 77% |
+| 3. Clássicos universais e romances de ideias | 100 | 78 | 22 | 78% |
 | 8. Poesia e cartas | 15 | 12 | 3 | 80% |
 | 4. América Latina, Brasil e lusofonia (ficção) | 153 | 124 | 29 | 81% |
 
@@ -58,8 +59,8 @@ Da pior para a melhor cobertura: onde vale a pena procurar primeiro.
 
 | Tipo | Livros | Com capa | Sem capa | Com capa (%) |
 |---|---|---|---|---|
-| Ficção | 786 | 604 | 182 | 77% |
-| Não ficção | 1.688 | 898 | 790 | 53% |
+| Ficção | 785 | 604 | 181 | 77% |
+| Não ficção | 1.687 | 898 | 789 | 53% |
 | Poesia | 22 | 16 | 6 | 73% |
 | Quadrinhos e mangás | 246 | 58 | 188 | 24% |
 | Antologias e coletâneas | 26 | 9 | 17 | 35% |
@@ -354,7 +355,7 @@ quebrado, depois o que pode estar errado, por último o que é pendência do cat
 | Deus | José Laércio do Egito | Biblioteca virtual · eixo 15 | (sem capa) | marcado #verificar no catálogo |
 | Transurfing | Vadim Zeland | Biblioteca virtual · eixo 15 | 8729438 | marcado #verificar no catálogo |
 
-## Sem capa: onde estão (1.183 livros)
+## Sem capa: onde estão (1.181 livros)
 
 Não é erro: é o que ainda falta. Quem já passou pelas fontes e não foi achado precisa de outra fonte ou de
 uma escolha à mão; quem está sem autor certo precisa de correção no Catálogo Mestre antes de qualquer busca.
@@ -362,10 +363,11 @@ uma escolha à mão; quem está sem autor certo precisa de correção no Catálo
 | Situação | Livros | O que falta |
 |---|---|---|
 | Procurada na Open Library e na Apple, sem resultado | 955 | outra fonte, ou escolher à mão |
-| Procurada só na Open Library, sem resultado | 129 | outra fonte, ou escolher à mão |
-| Não procurada: sem autor certo | 99 | corrigir o autor no catálogo |
+| Procurada só na Open Library, sem resultado | 123 | outra fonte, ou escolher à mão |
+| Não procurada: sem autor certo | 98 | corrigir o autor no catálogo |
+| Ainda não procurada | 5 | rodar a busca |
 
-### Sem autor certo (99)
+### Sem autor certo (98)
 
 Estes dependem do catálogo, não da busca: com o autor certo, a próxima execução já procura a capa.
 
@@ -406,7 +408,6 @@ Estes dependem do catálogo, não da busca: com o autor certo, a próxima execu�
 | Vingadores vs. X-Men | Vários autores | Biblioteca virtual · eixo 2 |
 | WildC.A.T.s/X-Men | Vários autores | Biblioteca virtual · eixo 2 |
 | X-Men: Massacre | Vários autores | Biblioteca virtual · eixo 2 |
-| A Cidade das Damas | etc | Biblioteca virtual · eixo 3 |
 | A Ilha do Tesouro (em quadrinhos) | Robert Louis Stevenson | Biblioteca virtual · eixo 3 |
 | A Odisseia (em quadrinhos) | Homero | Biblioteca virtual · eixo 3 |
 | A Volta ao Mundo em 80 Dias (em quadrinhos) | Júlio Verne | Biblioteca virtual · eixo 3 |
@@ -470,6 +471,18 @@ Estes dependem do catálogo, não da busca: com o autor certo, a próxima execu�
 | O Livro das Religiões | Vários autores | Biblioteca virtual · eixo 15 |
 | Zen em Quadrinhos | Tsai Chih Chung | Biblioteca virtual · eixo 15 |
 | O Livro da Literatura | Vários autores | Biblioteca virtual · eixo 16 |
+
+## Ainda sem linha no capas.tsv (5)
+
+Livros novos no catálogo: a próxima busca de capas olha para eles.
+
+| Livro | Autor | Onde |
+|---|---|---|
+| Idealismo Alemão | Will Dudley | Biblioteca virtual |
+| Os Anjos Bons da Nossa Natureza | Steven Pinker | Biblioteca virtual |
+| Breve história da ciência moderna, volume sem número | Marco Braga | Biblioteca virtual |
+| Natureza humana | Yago Stephano | Biblioteca virtual |
+| Manual do roteiro | Syd Field | Biblioteca virtual |
 
 ## Linhas de livros que saíram do catálogo (1)
 

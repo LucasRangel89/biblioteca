@@ -3,6 +3,8 @@
 
     python tools/atualizar.py              importa a biblioteca virtual, refaz os dados e o painel
     python tools/atualizar.py --conferir   só mostra o que a importação mudaria; não grava nada
+    python tools/atualizar.py --lote ARQ   importa somente os pares pasta/arquivo do lote e gera o painel
+    python tools/atualizar.py --lote ARQ --conferir   confere o lote sem gravar
 
 Passos (cada um também roda sozinho):
   1. importar_digital.py   listagens + inventário → Catálogo Mestre (seção 17 e marcadores #tenho-digital) e RESUMO.md
@@ -12,7 +14,7 @@ Passos (cada um também roda sozinho):
                            catalogo/antes-da-vistoria.tsv → src/antes.json; catalogo/sinopses.tsv → src/sinopses.json
   3. build.py              src/ → Biblioteca_Lucas_Dashboard.html
 """
-import pathlib, subprocess, sys
+import argparse, pathlib, subprocess, sys
 
 AQUI = pathlib.Path(__file__).resolve().parent
 
@@ -25,10 +27,16 @@ def rodar(script, *args):
 
 
 if __name__ == '__main__':
-    desconhecidos = [a for a in sys.argv[1:] if a != '--conferir']
-    if desconhecidos:
-        sys.exit(__doc__)
-    if '--conferir' in sys.argv[1:]:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--conferir', action='store_true')
+    parser.add_argument('--lote', help='TSV de pasta e arquivo selecionados no inventário')
+    args = parser.parse_args()
+    if args.lote:
+        rodar('importar_lote.py', args.lote, *(['--conferir'] if args.conferir else []))
+        if not args.conferir:
+            rodar('build_catalog.py')
+            rodar('build.py')
+    elif args.conferir:
         rodar('importar_digital.py', '--conferir')
     else:
         rodar('importar_digital.py')

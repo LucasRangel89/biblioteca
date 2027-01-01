@@ -429,7 +429,8 @@ def sincronizar(inventario, listagens):
     usadas = {par for par in por_par if par in nas_listas}
     com_listagem = set(listagens)                          # uma pasta sem listagem não empresta nem pede linha
     sobrando = collections.Counter(r['arquivo'] for r in inventario
-                                   if (r['pasta'], r['arquivo']) not in usadas and raiz(r['pasta']) in com_listagem)
+                                   if (r['pasta'], r['arquivo']) not in usadas and raiz(r['pasta']) in com_listagem
+                                   and not tem_obs(r, 'confirmado-lote'))
     novos, movidos = [], []
     for pasta, nome in entradas:
         par = (pasta, nome)
@@ -437,7 +438,7 @@ def sincronizar(inventario, listagens):
             continue
         if sobrando.get(nome) == 1:
             candidatas = [x for x in inventario if x['arquivo'] == nome and (x['pasta'], x['arquivo']) not in usadas
-                          and raiz(x['pasta']) in com_listagem]
+                          and raiz(x['pasta']) in com_listagem and not tem_obs(x, 'confirmado-lote')]
             if len(candidatas) == 1:
                 antiga = candidatas[0]
                 par_antigo = (antiga['pasta'], nome)

@@ -223,8 +223,18 @@ para revisar adições e remoções e depois `python tools/atualizar.py` para ge
 corresponder unicamente a título e autor; se não corresponder, a atualização para antes de gravar. O script não altera
 as outras tags nem o inventário para aplicar trilhas. Tags de trilha antigas no inventário são ignoradas na geração.
 
-São 68 trilhas. As 20 primeiras vieram da "versão 3" e foram preservadas; as de 21 a 36 foram montadas a partir do
-acervo; as posteriores incluem novas propostas, listas curtas e alternativas de Roma e cérebro. Uma mesma obra pode
+**Lote isolado de 01/01/2027:** devido à divergência anterior das listagens, não execute a importação geral sem revisar
+as mudanças. Os 46 arquivos confirmados estão no inventário e relacionados em `biblioteca-virtual/lotes/2027-01-01.tsv`.
+Para gerar apenas o lote e as trilhas, use `python tools/atualizar.py --lote biblioteca-virtual/lotes/2027-01-01.tsv --conferir`
+e depois, sem `--conferir`, `python tools/atualizar.py --lote biblioteca-virtual/lotes/2027-01-01.tsv`. Esse caminho atualiza
+o catálogo e gera os derivados, mas não sincroniza as demais listagens nem o resumo. Nessas listagens há arquivos fora
+do lote que ainda exigem revisão. O marcador `confirmado-lote` evita marcar os arquivos como ausentes por causa de uma
+listagem antiga; quando aparecerem numa listagem atualizada, o marcador será removido e a detecção normal voltará a valer.
+A conferência antiga de publicação continua bloqueada até a divergência ser resolvida; não se deve ignorar o bloqueio.
+
+São 90 trilhas. As 20 primeiras vieram da "versão 3" e foram preservadas, exceto a trilha 8 ampliada a pedido de Lucas
+em 01/01/2027; as de 21 a 36 foram montadas a partir do acervo; as posteriores incluem novas propostas, listas curtas,
+HQs e alternativas de Roma e cérebro. Uma mesma obra pode
 entrar em mais de uma trilha. Para uma revisão somente de leitura, execute
 `python tools/revisar_trilhas.py --abaixo-posse 0.67`: o relatório mostra posse, sobreposições, sinopses, saltos de
 dificuldade e títulos com volume a conferir. Ele não decide se uma série está completa nem compra ou reordena livros.

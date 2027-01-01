@@ -7,8 +7,8 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 - **2703 arquivos** no inventário (1341 epub, 1203 pdf, 84 cbr, 45 cbz, 13 rar, 6 mobi, 5 azw3, 5 zip, 1 txt) e **104 pastas de séries** de quadrinhos (cada uma guarda as edições de uma série), em 43 pastas — 42 deles dentro de subpasta da própria pasta.
 - **2262 obras** diferentes: **2017 livros** e **245 quadrinhos**. O mesmo livro em dois formatos, ou em duas pastas, conta uma vez; uma série de quadrinhos conta uma vez, sejam quantas forem as edições.
 - **25** delas também estão na estante física (`#tenho-fisico #tenho-digital`).
-- **176** estavam entre as recomendações do catálogo e agora aparecem como `#tenho-digital`.
-- **2061** são novas no catálogo: entraram na seção 17.
+- **178** estavam entre as recomendações do catálogo e agora aparecem como `#tenho-digital`.
+- **2059** são novas no catálogo: entraram na seção 17.
 - Ficaram só no inventário, fora do catálogo: 12 apostila, 3 artigo, 8 outro, 33 periodico (linhas do inventário).
 
 ## Seção 17, por eixo
@@ -17,7 +17,7 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 |---|---|---|
 | 1. Pré-história, neandertais e origens | 1 | 0 |
 | 2. Ficção científica, fantasia e distopia | 164 | 150 |
-| 3. Clássicos universais e romances de ideias | 36 | 11 |
+| 3. Clássicos universais e romances de ideias | 35 | 11 |
 | 4. América Latina, Brasil e lusofonia (ficção) | 81 | 11 |
 | 5. Ficção contemporânea e mundial | 40 | 14 |
 | 6. Romances históricos | 35 | 8 |
@@ -25,7 +25,7 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 | 8. Poesia e cartas | 9 | 0 |
 | 9. Filosofia, ética e existência (não ficção) | 200 | 1 |
 | 10. Mente, consciência e neurociência | 68 | 0 |
-| 11. Política, poder, autoritarismo e economia | 161 | 3 |
+| 11. Política, poder, autoritarismo e economia | 160 | 3 |
 | 12. Sociedade, antropologia, cultura e história | 111 | 2 |
 | 13. Ciência, tecnologia e futuro | 238 | 1 |
 | 14. Psicologia, psicanálise e comportamento | 416 | 0 |
@@ -143,6 +143,7 @@ Estavam no catálogo como recomendação; continuam na seção de origem, agora 
 - Pedro Páramo — Juan Rulfo (seção 4)
 - Torto Arado — Itamar Vieira Junior (seção 4)
 - Um Defeito de Cor — Ana Maria Gonçalves (seção 4)
+- A Cidade das Damas — Christine de Pizan (seção 5)
 - A Vegetariana — Han Kang (seção 5)
 - Crônica do Pássaro de Corda — Haruki Murakami (seção 5)
 - Maus — Art Spiegelman (seção 5)
@@ -195,6 +196,7 @@ Estavam no catálogo como recomendação; continuam na seção de origem, agora 
 - Como Funciona o Fascismo — Jason Stanley (seção 11)
 - Neoliberalismo como Gestão do Sofrimento Psíquico (orgs.) — Safatle, Silva Junior e Dunker (seção 11)
 - O Caminho da Servidão — Friedrich Hayek (seção 11)
+- O Fascismo Eterno — Umberto Eco (seção 11)
 - O Medo à Liberdade — Erich Fromm (seção 11)
 - O Ódio como Política (org.) — Esther Solano (seção 11)
 - Origens do Totalitarismo — Hannah Arendt (seção 11)
