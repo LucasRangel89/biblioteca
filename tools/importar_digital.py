@@ -85,7 +85,16 @@ PASTAS = {
     'Infraestrutura, Redes e Segurança': (13, 'NF', 'tecnologia'), 'Sobrevivencialismo': (12, 'NF', 'sobrevivencia'),
     'Gnose': (15, 'NF', 'religiao esoterismo'), 'Biologia e Evolução': (13, 'NF', 'ciencia biologia'),
     'Medicina e Saúde': (13, 'NF', 'medicina'), 'Física & Astronomia': (13, 'NF', 'ciencia fisica'),
-    'Contos & Crônicas': (None, 'F', 'contos'),
+    'Contos & Crônicas': (4, 'F', 'contos'),
+    'Artes e Cultura': (16, 'NF', 'arte'), 'Autoconhecimento & Desenvolvimento Pessoal': (14, 'NF', 'autoconhecimento'),
+    'Biografias e Memórias': (12, 'NF', 'biografia'), 'Ciências': (13, 'NF', 'ciencia'),
+    'Clássicos & Épicos': (3, 'F', 'classico'), 'Ficção de Guerra & Histórica': (6, 'F', 'romance-historico'),
+    'História': (12, 'NF', 'historia'), 'Literatura Contemporânea & Estrangeira': (5, 'F', 'contemporaneo'),
+    'Poesia': (8, 'poesia', ''), 'Psicanálise': (14, 'NF', 'psicanalise'), 'Psicologia': (14, 'NF', 'psicologia'),
+    'Religião, Espiritualidade e Mitologia': (15, 'NF', 'religiao'), 'Revistas': (12, 'NF', 'revista'),
+    'Sociedade e Política': (11, 'NF', 'politica'), 'Sociologia e Antropologia': (12, 'NF', ''),
+    'Suspense & Thriller': (7, 'F', 'thriller'), 'Tecnologia e Informação': (13, 'NF', 'tecnologia'),
+    'Terror & Horror': (7, 'F', 'horror'),
 }
 
 PALAVRA_TAG = {'sociologia e antropologia': (('antropolog', 'antropologia'), ('sociolog', 'sociologia'))}   # nestas pastas o marcador sai do título
@@ -126,12 +135,17 @@ def ler_texto(caminho):
     b = pathlib.Path(caminho).read_bytes()
     if b[:2] in (b'\xff\xfe', b'\xfe\xff'):
         return b.decode('utf-16')
-    for cod in ('utf-8-sig', 'cp850'):
+    try:
+        return b.decode('utf-8-sig')
+    except UnicodeDecodeError:
+        pass
+    linhas = []
+    for linha in b.splitlines():
         try:
-            return b.decode(cod)
+            linhas.append(linha.decode('utf-8-sig'))
         except UnicodeDecodeError:
-            pass
-    return b.decode('cp850', errors='replace')
+            linhas.append(linha.decode('cp850', errors='replace'))
+    return '\n'.join(linhas) + ('\n' if b.endswith((b'\n', b'\r')) else '')
 
 
 def gravar(caminho, texto, conferir):

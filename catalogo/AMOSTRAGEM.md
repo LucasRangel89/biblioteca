@@ -31,46 +31,46 @@ Se você desconfiar do sorteio, é só dizer "sorteia de novo" e eu refaço com 
 
 | # | Livro | Arquivo (na sua pasta da biblioteca virtual) | Tema gravado | Dificuldade | Tamanho |
 | --- | --- | --- | --- | --- | --- |
-| 1 | “A Nuvem” (Neal Shusterman) — pdf | `ficcao cientifica e fantasia/A Nuvem - Neal Shusterman.pdf` | Ficção científica, fantasia e distopia | leve | média (~250–500 p.) |
-| 2 | “Asgard” (Xavier Dorison e Ralph Meyer) — cbr | `novashqs/Asgard.01de02.Pe.de.Ferro(Yugifan).cbr` | Ficção científica, fantasia e distopia | leve | curta (até ~250 p.) |
-| 3 | “Gamora” (Nicole Perlman e Marco Checchetto) — pasta | pasta `Gamora/` dentro de `HQs` | Ficção científica, fantasia e distopia | leve | curta (até ~250 p.) |
-| 4 | “Saída Estratégica” (Martha Wells) — epub | `pasta livros/Saída estratégica (Martha Wells) (z-library.sk, 1lib.sk, z-lib.sk).epub` | Ficção científica, fantasia e distopia | leve | curta (até ~250 p.) |
-| 5 | “Sword of Ages” (Gabriel Rodríguez) — pasta | pasta `Sword of Ages/` dentro de `HQs` | Ficção científica, fantasia e distopia | leve | curta (até ~250 p.) |
-| 6 | “Torneio dos Campeões” (Vários autores) — pasta | pasta `Torneio dos Campeões/` dentro de `HQs` | Ficção científica, fantasia e distopia | leve | curta (até ~250 p.) |
-| 7 | “Watchmen” (Alan Moore e Dave Gibbons) — zip | `HQs/Watchmen (1986-2018)-20241229T204425Z-001.zip` + 1 outro(s) | Ficção científica, fantasia e distopia | exigente | média (~250–500 p.) |
-| 8 | “A Cartomante (Literatura Brasileira em Quadrinhos, vol. 4)” (Machado de Assis e Jô Fevereiro) — pdf | `novasHQSS/Literatura Brasileira em Quadrinhos - 04 - A Cartomante (Machado de Assis) (z-library.sk, 1lib.sk, z-lib.sk).pdf` | América Latina, Brasil e lusofonia (ficção) | leve | curta (até ~250 p.) |
-| 9 | “Os Chefes / Os Filhotes” (Mario Vargas Llosa) — pdf | `Contos e cronicas/Os Chefes - Os Filhotes - Mario Vargas Llosa.pdf` | América Latina, Brasil e lusofonia (ficção) | média | curta (até ~250 p.) |
-| 10 | “A Dissociação” (Nadia Yala Kisukidi) — epub | `Filosofia/A dissociação (Nadia Yala Kisukidi) (Z-Library).epub` | Ficção contemporânea e mundial | média | média (~250–500 p.) |
-| 11 | “A Fábrica” (Hiroko Oyamada) — epub | `literatura contemporanea e estrangeira/A Fábrica (Hiroko Oyamada) (Z-Library).epub` | Ficção contemporânea e mundial | média | curta (até ~250 p.) |
-| 12 | “Sobrevidas” (Abdulrazak Gurnah) — epub | `pasta livros/Sobrevidas (Abdulrazak Gurnah) (z-library.sk, 1lib.sk, z-lib.sk).epub` + 1 outro(s) | Ficção contemporânea e mundial | média | média (~250–500 p.) |
-| 13 | “Sono” (Haruki Murakami) — epub | `Contos e cronicas/Sono - Haruki Murakami.epub` + 1 outro(s) | Ficção contemporânea e mundial | leve | curta (até ~250 p.) |
-| 14 | “Missa Negra: Ascensão” (Theo Prasidis e Jodie Muir) — cbr | `novashqs/Missa Negra - Ascensão #01[Ndrangheta & Yugifan].cbr` | Horror, weird fiction e mistério | leve | curta (até ~250 p.) |
-| 15 | “O Sacrifício” (Joe Hill) — epub | `pasta livros/O sacrificio (Joe Hill) (z-library.sk, 1lib.sk, z-lib.sk).epub` | Horror, weird fiction e mistério | leve | longa (500+ p. ou série) |
-| 16 | “Servidão Mental” (Robin Cook) — epub | `suspense e thriller/Servidão Mental - Robin Cook.epub` | Horror, weird fiction e mistério | leve | média (~250–500 p.) |
-| 17 | “Severed” (Scott Snyder, Scott Tuft e Attila Futaki) — pasta | pasta `Severed/` dentro de `HQs` | Horror, weird fiction e mistério | leve | curta (até ~250 p.) |
-| 18 | “Filosofia da Biologia” (Karla Chediak) — epub | `Filosofia/Filosofia da Biologia (Karla Chediak) (Z-Library).epub` | Filosofia, ética e existência (não ficção) | média | curta (até ~250 p.) |
-| 19 | “Filosofia da História” (Rossano Pecoraro) — epub | `Filosofia/(Filosofia Passo-a-Passo 88) Rossano Pecoraro - Filosofia da História-Zahar (2009).epub` + 1 outro(s) | Filosofia, ética e existência (não ficção) | média | curta (até ~250 p.) |
-| 20 | “Hegelianismo” (Robert Sinnerbrink) — epub | `Filosofia/Hegelianismo (Coleção Pensamento Moderno) (Robert Sinnerbrink) (Z-Library).epub` | Filosofia, ética e existência (não ficção) | exigente | média (~250–500 p.) |
-| 21 | “Tudo o que Você Precisa Saber sobre Filosofia” (Paul Kleinman) — pdf | `Filosofia/Tudo o Que Voce Precisa Saber S - Paul Kleinman.pdf` + 1 outro(s) | Filosofia, ética e existência (não ficção) | leve | média (~250–500 p.) |
-| 22 | “Geografia e Geopolítica: Ensaios e Resenhas” (José William Vesentini) — epub | `Sociedade e politica/Geografia e Geopolítica_ Ensaios e Resenhas - José William Vesentini.epub` | Política, poder, autoritarismo e economia | média | média (~250–500 p.) |
-| 23 | “História da Paz” (Demétrio Magnoli) — epub | `Sociedade e politica/Demétrio Magnoli (org.) - História da paz-Editora Contexto (2012).epub` | Política, poder, autoritarismo e economia | média | longa (500+ p. ou série) |
-| 24 | “O Capital para Crianças” (Liliana Fortuny e Joan Riera) — epub | `Sociedade e politica/O Capital Para Crianças (Liliana Fortuny, Joan Riera) (Z-Library).epub` | Política, poder, autoritarismo e economia | leve | curta (até ~250 p.) |
-| 25 | “Tudo o que Você Precisou Desaprender para Virar um Idiota” (Meteoro Brasil) — pdf | `autoconhecimento e desenvolvimento pessoal/Tudo o que voce precisou desaprender para - Meteoro Brasil.pdf` | Política, poder, autoritarismo e economia | leve | média (~250–500 p.) |
-| 26 | “Introdução à Linguística, vol. 2: Domínios e Fronteiras” (Fernanda Mussalim e Anna Christina Bentes (orgs.)) — pdf | `Filosofia/Introdução à Linguística, Vol. 2 - Domínios e Fronteiras - Fernanda Mussalim e Anna Christina Bentes (Orgs.) ( etc.) (Z-Library).pdf` | Sociedade, antropologia, cultura e história | média | média (~250–500 p.) |
-| 27 | “Mulheres” (Eduardo Galeano) — epub | `historia/Mulheres - Eduardo Galeano.epub` | Sociedade, antropologia, cultura e história | leve | curta (até ~250 p.) |
-| 28 | “Ciência no Cotidiano” (Natalia Pasternak) — epub | `ciencias/Ciência No Cotidiano - Natalia Pasternak.epub` | Ciência, tecnologia e futuro | leve | curta (até ~250 p.) |
-| 29 | “Gestão Digital” (Ellen Salomão) — epub | `tecnologia e informacao/Ellen Salomão - Gestão Digital (2021).epub` | Ciência, tecnologia e futuro | leve | média (~250–500 p.) |
-| 30 | “Python na Prática, vol. 2: Aprenda Python Através de Exercícios Comentados” (Fernando Feltrin) — epub | `tecnologia e informacao/Python na Prática Vol. 2 Aprenda Python Através de Exercícios Comentados (Feltrin, Fernando) (Z-Library).epub` | Ciência, tecnologia e futuro | leve | média (~250–500 p.) |
-| 31 | “Tecnologias de Redes sem Fio” (Omar Branquinho) — pdf | `tecnologia e informacao/Tecnologias de Redes sem Fio (Omar Branquinho) (Z-Library).pdf` | Ciência, tecnologia e futuro | média | curta (até ~250 p.) |
-| 32 | “Cada Dia Mais Perto” (Irvin D. Yalom e Ginny Elkin) — epub | `autoconhecimento e desenvolvimento pessoal/Cada dia mais perto (Irvin D. Yalom Ginny Elkin) (Z-Library).epub` | Psicologia, psicanálise e comportamento | leve | média (~250–500 p.) |
-| 33 | “Evasivas Admiráveis” (Theodore Dalrymple) — pdf | `psicologia/Evasivas Admiraveis - Theodore Dalrymple.pdf` + 1 outro(s) | Psicologia, psicanálise e comportamento | média | curta (até ~250 p.) |
-| 34 | “Imitação: Seu Lugar na Psicanálise” (Paulo de Carvalho Ribeiro) — pdf | `psicanalise/Paulo de Carvalho Ribeiro - Imitação_ seu Lugar na Psicanálise-CASA DO PSICÓLOGO (2011).pdf` | Psicologia, psicanálise e comportamento | exigente | média (~250–500 p.) |
-| 35 | “Tudo o que Você Precisa Saber sobre Psicologia” (Paul Kleinman) — epub | `historia fundamentos e introducoes psico/Tudo o que você precisa saber sobre Psicologia ( PDFDrive ).epub` | Psicologia, psicanálise e comportamento | leve | média (~250–500 p.) |
-| 36 | “O Poder do Silêncio” (Carlos Castaneda) — pdf | `autoconhecimento e desenvolvimento pessoal/O Poder do Silencio - Carlos Castaneda.pdf` | Espiritualidade, espiritismo e mistérios da consciência | média | média (~250–500 p.) |
-| 37 | “O Ser” (José Laércio do Egito) — pdf | `pasta livros/O Ser (José Laércio do Egito) (Z-Library).pdf` | Espiritualidade, espiritismo e mistérios da consciência | média | média (~250–500 p.) |
-| 38 | “Como Criar Histórias: Um Guia Prático para Escritores” (Ursula K. Le Guin) — epub | `autoconhecimento e desenvolvimento pessoal/Como criar histórias um guia prático para escritores (Ursula K. Le Guin) (Z-Library).epub` | Artes, escrita, cinema e parentalidade | leve | curta (até ~250 p.) |
-| 39 | “Como Ver um Filme” (Ana Maria Bahiana) — epub | `artes e cultura/Como Ver um Filme - Ana Maria Bahiana.epub` | Artes, escrita, cinema e parentalidade | leve | curta (até ~250 p.) |
-| 40 | “O Guia Completo do Storytelling” (Fernando Palacios e Martha Terenzzo) — pdf | `autoconhecimento e desenvolvimento pessoal/O Guia Completo do Storytelling (Palacios, Fernando  , Terenzzo, Martha) (Z-Library).pdf` | Artes, escrita, cinema e parentalidade | leve | média (~250–500 p.) |
+| 1 | “Antologia da Literatura Fantástica” (Jorge Luis Borges, Adolfo Bioy Casares e Silvina Ocampo) — epub/pdf | `Contos & Crônicas/Antologia da literatura fantástica (Jorge Luis Borges, Adolfo Bioy Casares etc.) (Z-Library).epub` + 1 outro(s) | Ficção científica, fantasia e distopia | média | média (~250–500 p.) |
+| 2 | “Deuses Americanos (em quadrinhos)” (Neil Gaiman, P. Craig Russell e Scott Hampton) — pasta | pasta `HQs e Graphic Novels/Deuses Americanos` | Ficção científica, fantasia e distopia | leve | longa (500+ p. ou série) |
+| 3 | “Saga” (Brian K. Vaughan e Fiona Staples) — pasta | pasta `HQs e Graphic Novels/Saga (1-4 de 9)` | Ficção científica, fantasia e distopia | leve | longa (500+ p. ou série) |
+| 4 | “Um Cântico para Leibowitz” (Walter M. Miller Jr.) — epub/pdf | `Ficção Científica/Um Cântico para Leibowitz - Walter M. Miller Jr..epub` + 2 outro(s) | Ficção científica, fantasia e distopia | média | média (~250–500 p.) |
+| 5 | “WildC.A.T.s/X-Men” (Vários autores) — pasta | pasta `HQs e Graphic Novels/Wild CATS & X-Men` | Ficção científica, fantasia e distopia | leve | curta (até ~250 p.) |
+| 6 | “A Briga dos Dois Ivans” (Nikolai Gógol) — epub | `Clássicos & Épicos/A Briga dos Dois Ivans - Nikolai Gógol.epub` | Clássicos universais e romances de ideias | leve | curta (até ~250 p.) |
+| 7 | “Paraísos Artificiais” (Charles Baudelaire) — pdf | `Religião, Espiritualidade e Mitologia/Paraisos Artificiais - Charles Baudelaire.pdf` | Clássicos universais e romances de ideias | média | curta (até ~250 p.) |
+| 8 | “Essa História Está Diferente” (Ronaldo Bressane (org.)) — epub | `Contos & Crônicas/Essa Historia Esta Diferente - Ronaldo Bressane.epub` | América Latina, Brasil e lusofonia (ficção) | leve | curta (até ~250 p.) |
+| 9 | “Nossa Senhora do Nilo” (Scholastique Mukasonga) — epub | `Literatura Contemporânea & Estrangeira/Nossa senhora do Nilo (Scholastique Mukasonga [Mukasonga etc.) (Z-Library).epub` | Ficção contemporânea e mundial | média | curta (até ~250 p.) |
+| 10 | “Noturnos: Histórias de Música e Anoitecer” (Kazuo Ishiguro) — epub | `Livros (revisar)/Noturnos - Histórias De Música E Anoitecer (Kazuo Ishiguro) (z-library.sk, 1lib.sk, z-lib.sk).epub` + 1 outro(s) | Ficção contemporânea e mundial | leve | curta (até ~250 p.) |
+| 11 | “O Relatório de Brodeck” (Manu Larcenet) — pdf | `HQs e Graphic Novels/O Relatório de Brodeck - Volume Único Exclusivo Amazon (Manu Larcenet) (Z-Library).pdf` | Ficção contemporânea e mundial | média | média (~250–500 p.) |
+| 12 | “Box Trilogia Kingsbridge os Pilares da Terra • Mundo sem Fim • Coluna de Fogo” (Ken Follett) — epub | `Ficção de Guerra & Histórica/Box Trilogia Kingsbridge Os pilares da Terra • Mundo sem fim • Coluna de fogo (Ken Follett) (z-library.sk, 1lib.sk, z-lib.sk).epub` | Romances históricos | média | longa (500+ p. ou série) |
+| 13 | “Kingmaker: Uma Jornada no Inverno” (Toby Clements) — epub/pdf | `Ficção de Guerra & Histórica/Kingmaker - Toby Clements.pdf` + 1 outro(s) | Romances históricos | leve | longa (500+ p. ou série) |
+| 14 | “Rebelde” (Bernard Cornwell) — epub | `Ficção de Guerra & Histórica/Rebelde - Bernard Cornwell.epub` | Romances históricos | leve | média (~250–500 p.) |
+| 15 | “A Baía dos Mortos” (Edith Wharton) — epub | `Contos & Crônicas/A Baía dos Mortos (Edith Wharton) (Z-Library).epub` | Horror, weird fiction e mistério | média | curta (até ~250 p.) |
+| 16 | “Crise” (Robin Cook) — epub | `Suspense & Thriller/Crise - Robin Cook.epub` | Horror, weird fiction e mistério | leve | média (~250–500 p.) |
+| 17 | “Vida Assistida” (Tess Gerritsen) — pdf | `Suspense & Thriller/Vida Assistida - Tess Gerritsen.pdf` | Horror, weird fiction e mistério | leve | média (~250–500 p.) |
+| 18 | “Voo Fantasma” (Bear Grylls) — pdf | `Suspense & Thriller/Voo Fantasma - Bear Grylls.pdf` | Horror, weird fiction e mistério | leve | média (~250–500 p.) |
+| 19 | “A Teoria Crítica” (Marcos Nobre) — epub | `Filosofia/A Teoria Critica (Marcos Nobre) (Z-Library).epub` | Filosofia, ética e existência (não ficção) | média | curta (até ~250 p.) |
+| 20 | “Atrás do Pensamento: A Filosofia de Clarice Lispector” (Marcia Sá Cavalcante Schuback) — pdf | `Filosofia/Marcia Sá Cavalcante Schuback - Atrás do Pensamento - A Filosofia de Clarice Lispector (2022, Bazar do Tempo) - libgen.li.pdf` | Filosofia, ética e existência (não ficção) | exigente | média (~250–500 p.) |
+| 21 | “Iniciação à História da Filosofia: Dos Pré-Socráticos a Wittgenstein” (Danilo Marcondes) — epub | `Filosofia/Iniciação à História da Filosofia - Danilo Marcondes.epub` + 1 outro(s) | Filosofia, ética e existência (não ficção) | média | média (~250–500 p.) |
+| 22 | “O Anti-Édipo” (Gilles Deleuze e Félix Guattari) — epub | `Livros (revisar)/O Anti-Édipo (Gilles Deleuze e Félix Guattari) (z-library.sk, 1lib.sk, z-lib.sk).epub` + 1 outro(s) | Filosofia, ética e existência (não ficção) | exigente | longa (500+ p. ou série) |
+| 23 | “Tudo o que Você Precisa Saber sobre Filosofia” (Paul Kleinman) — pdf | `Filosofia/Tudo o Que Voce Precisa Saber S - Paul Kleinman.pdf` + 1 outro(s) | Filosofia, ética e existência (não ficção) | leve | média (~250–500 p.) |
+| 24 | “Wittgenstein e o Tractatus” (Edgar Marques) — epub | `Filosofia/Wittgenstein e o Tractatus (Edgar Marques) (Z-Library).epub` | Filosofia, ética e existência (não ficção) | exigente | curta (até ~250 p.) |
+| 25 | “A Arte da Quarentena para Principiantes” (Christian Dunker) — epub | `Sociedade e Política/A arte da quarentena para principiantes (Christian Ingo Lenz Dunker) (Z-Library).epub` | Política, poder, autoritarismo e economia | leve | curta (até ~250 p.) |
+| 26 | “A Era da Ilusão: A Diplomacia Nuclear em Tempos Traiçoeiros” (Mohamed ElBaradei) — epub | `Sociedade e Política/A era da ilusão _ a diplomacia nuclear em tempos traiçoeiros - Mohamed Elbaradei (2013).epub` | Política, poder, autoritarismo e economia | média | média (~250–500 p.) |
+| 27 | “Comunicação e Análise do Discurso” (Roseli Figaro) — pdf | `Filosofia/Comunicação e Análise do discurso (Roseli Figaro) (Z-Library).pdf` | Sociedade, antropologia, cultura e história | média | média (~250–500 p.) |
+| 28 | “O Poder da Identidade” (Manuel Castells) — pdf | `Psicologia/O Poder da Identidade ( PDFDrive ).pdf` | Sociedade, antropologia, cultura e história | exigente | longa (500+ p. ou série) |
+| 29 | “Sapiens (em quadrinhos)” (Yuval Noah Harari, David Vandermeulen e Daniel Casanave) — pdf | `HQs e Graphic Novels/Sapiens - Edicao em Quadrinhos (Em Portugues do Brasil) (Yuval Noah Harari) (Z-Library).pdf` | Sociedade, antropologia, cultura e história | leve | média (~250–500 p.) |
+| 30 | “Uma História Comestível da Humanidade” (Tom Standage) — epub | `História/Uma historia comestivel da huma - Tom Standage.epub` | Sociedade, antropologia, cultura e história | leve | média (~250–500 p.) |
+| 31 | “20 Episódios da História da Matemática: Dos Primeiros Artefatos à Invenção do Cálculo” (Frederico Andries Lopes) — epub | `Ciências/20 Episódios da História da Matemática_ dos Primeiros Artefatos à Invenção do Cálculo - Frederico Andries Lopes.epub` | Ciência, tecnologia e futuro | média | curta (até ~250 p.) |
+| 32 | “50 Ideias de Física Quântica” (Joanne Baker) — epub | `Ciências/50 Ideias de Física Quântica - Joanne Baker.epub` | Ciência, tecnologia e futuro | leve | média (~250–500 p.) |
+| 33 | “Guia Brasileiro de Análise de Dados” (Cláudio D. Shikida e Leonardo Monasterio) — pdf | `Dados e Banco de Dados/Guia Brasileiro de Análise de Dados (Cláudio D. Shikida, Leonardo Monasterio etc.) (Z-Library).pdf` | Ciência, tecnologia e futuro | média | média (~250–500 p.) |
+| 34 | “O Design do Futuro” (Donald A. Norman) — pdf | `Design e UX/O Design do Futuro (Donald A. Norman) (Z-Library).pdf` | Ciência, tecnologia e futuro | leve | curta (até ~250 p.) |
+| 35 | “O Guia Completo das Plantas Medicinais” (David Hoffmann) — epub | `Ciências/O Guia Completo das Plantas Medicinais - David Hoffmann.epub` | Ciência, tecnologia e futuro | leve | média (~250–500 p.) |
+| 36 | “Redes de Computadores” (José Wagner Bungart) — epub | `Infraestrutura, Redes e Segurança/Redes de Computadores (Tecnologia da Informação) (José Wagner Bungart) (Z-Library).epub` | Ciência, tecnologia e futuro | média | curta (até ~250 p.) |
+| 37 | “Imitação: Seu Lugar na Psicanálise” (Paulo de Carvalho Ribeiro) — pdf | `Psicanálise/Paulo de Carvalho Ribeiro - Imitação_ seu Lugar na Psicanálise-CASA DO PSICÓLOGO (2011).pdf` | Psicologia, psicanálise e comportamento | exigente | média (~250–500 p.) |
+| 38 | “As Grandes Histórias da Mitologia Greco-Romana” (A.S. Franchini e Carmen Seganfredo) — pdf | `Religião, Espiritualidade e Mitologia/As grandes historias da mitolog - A. S. Franchini.pdf` | Espiritualidade, espiritismo e mistérios da consciência | leve | média (~250–500 p.) |
+| 39 | “Fisiologia da Alma” (Ramatís / Hercílio Maes) — pdf | `Livros (revisar)/Fisiologia da alma (Ramatis, Swami Sri) (Z-Library).pdf` | Espiritualidade, espiritismo e mistérios da consciência | média | média (~250–500 p.) |
+| 40 | “Os Quatro Compromissos” (Don Miguel Ruiz) — epub | `Autoconhecimento & Desenvolvimento Pessoal/Os Quatro Compromissos - Don Miguel Ruiz.epub` | Espiritualidade, espiritismo e mistérios da consciência | leve | curta (até ~250 p.) |
 
 ## De quebra: três coisas que dá para responder na mesma hora
 
@@ -97,6 +97,6 @@ outros 1.870 livros têm o mesmo vício e corrijo em bloco. Refaço o painel, re
 
 ---
 
-*Como a tabela é feita: 40 sorteadas entre os 1.910 livros da seção 17, com `random.Random(20261117)`
+*Como a tabela é feita: 40 sorteadas entre os 2.061 livros da seção 17, com `random.Random(20261117)`
 sobre a ordem do catálogo; exibidas agrupadas por tema e, dentro do tema, por título. Arquivo por linha vem do
 `biblioteca-virtual/inventario.tsv`. Rodar o gerador de novo com a mesma semente reproduz esta tabela.*
