@@ -405,7 +405,8 @@ Formato das linhas: `Título | Autor | Tags`. As tags usam `#` (compatível com 
 | Mundo sem Fim | Ken Follett | #F #romance-historico #medieval #medicina #d1 #e3 #rel-cornwell #tenho-digital #trilha-bisturi-e-fe #trilha-catedrais-e-cortes |
 | A Coluna de Fogo | Ken Follett | #F #romance-historico #religiao #d1 #e3 #rel-cornwell #tenho-digital #trilha-catedrais-e-cortes |
 | Crônicas Saxônicas (começa em O Último Reino) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital #clima-aventura #trilha-aco-e-fe |
-| Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital |
+| O Inimigo de Deus (Crônicas de Artur, vol. 2) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital |
+| Excalibur (Crônicas de Artur, vol. 3) | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e3 #rel-cornwell #tenho-digital |
 | Azincourt | Bernard Cornwell | #F #romance-historico #medieval #guerra #d1 #e2 #rel-cornwell #tenho-digital #clima-aventura #trilha-aco-e-fe #trilha-rosas-e-espadas |
 | Série Sharpe | Bernard Cornwell | #F #romance-historico #guerra #d1 #e3 #rel-cornwell #tenho-digital #clima-aventura #trilha-aco-e-fe |
 | O Último Judeu | Noah Gordon | #F #romance-historico #medieval #religiao #d1 #e2 #rel-cornwell #trilha-bisturi-e-fe |
@@ -1426,6 +1427,7 @@ Livros e quadrinhos da biblioteca virtual que não estavam nas seções anterior
 | Cães do Rei | Martin Jensen | #F #romance-historico #medieval #misterio #d1 #e2 #tenho-digital |
 | Civilizações | Laurent Binet | #F #historia-alternativa #d2 #e2 #tenho-digital |
 | Como Tigres na Neve | Juhea Kim | #F #romance-historico #asia #d2 #e2 #tenho-digital |
+| Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur) | Bernard Cornwell | #F #romance-historico #medieval #d1 #e3 #tenho-digital |
 | Desafiando a Morte | David Gilman | #F #romance-historico #medieval #guerra #d1 #e2 #tenho-digital #trilha-rosas-e-espadas |
 | Hamnet | Maggie O'Farrell | #F #romance-historico #renascimento #d2 #e2 #tenho-digital #trilha-catedrais-e-cortes |
 | Hamnet | Maggie OFarrell | #F #romance-historico #luto #familia #d2 #e2 #tenho-digital |
