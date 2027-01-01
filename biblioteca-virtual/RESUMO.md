@@ -5,10 +5,10 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 ## Números
 
 - **2703 arquivos** no inventário (1341 epub, 1203 pdf, 84 cbr, 45 cbz, 13 rar, 6 mobi, 5 azw3, 5 zip, 1 txt) e **104 pastas de séries** de quadrinhos (cada uma guarda as edições de uma série), em 43 pastas — 42 deles dentro de subpasta da própria pasta.
-- **2260 obras** diferentes: **2015 livros** e **245 quadrinhos**. O mesmo livro em dois formatos, ou em duas pastas, conta uma vez; uma série de quadrinhos conta uma vez, sejam quantas forem as edições.
+- **2262 obras** diferentes: **2017 livros** e **245 quadrinhos**. O mesmo livro em dois formatos, ou em duas pastas, conta uma vez; uma série de quadrinhos conta uma vez, sejam quantas forem as edições.
 - **25** delas também estão na estante física (`#tenho-fisico #tenho-digital`).
-- **175** estavam entre as recomendações do catálogo e agora aparecem como `#tenho-digital`.
-- **2060** são novas no catálogo: entraram na seção 17.
+- **176** estavam entre as recomendações do catálogo e agora aparecem como `#tenho-digital`.
+- **2061** são novas no catálogo: entraram na seção 17.
 - Ficaram só no inventário, fora do catálogo: 12 apostila, 3 artigo, 8 outro, 33 periodico (linhas do inventário).
 
 ## Seção 17, por eixo
@@ -20,7 +20,7 @@ Gerado por `tools/importar_digital.py`. Não edite: é refeito a cada execução
 | 3. Clássicos universais e romances de ideias | 36 | 11 |
 | 4. América Latina, Brasil e lusofonia (ficção) | 81 | 11 |
 | 5. Ficção contemporânea e mundial | 40 | 14 |
-| 6. Romances históricos | 34 | 8 |
+| 6. Romances históricos | 35 | 8 |
 | 7. Horror, weird fiction e mistério | 86 | 41 |
 | 8. Poesia e cartas | 9 | 0 |
 | 9. Filosofia, ética e existência (não ficção) | 200 | 1 |
@@ -156,9 +156,10 @@ Estavam no catálogo como recomendação; continuam na seção de origem, agora 
 - A Escolha da Dra. Cole — Noah Gordon (seção 6)
 - A Menina que Roubava Livros — Markus Zusak (seção 6)
 - Azincourt — Bernard Cornwell (seção 6)
-- Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur) — Bernard Cornwell (seção 6)
 - Crônicas Saxônicas (começa em O Último Reino) — Bernard Cornwell (seção 6)
+- Excalibur (Crônicas de Artur, vol. 3) — Bernard Cornwell (seção 6)
 - Mundo sem Fim — Ken Follett (seção 6)
+- O Inimigo de Deus (Crônicas de Artur, vol. 2) — Bernard Cornwell (seção 6)
 - O Lobo das Planícies (série Gêngis Khan) — Conn Iggulden (seção 6)
 - O Nome da Rosa — Umberto Eco (seção 6)
 - Os Pilares da Terra — Ken Follett (seção 6)
@@ -253,8 +254,6 @@ O arquivo tem um título; a linha do catálogo, outro. Confira se é mesmo o mes
 - “Cartas do Inferno” → catálogo: **Cartas de um Diabo a seu Aprendiz**
 - “Contos de Edgar Allan Poe” → catálogo: **Contos (Edgar Allan Poe)**
 - “As Crônicas de Artur (box)” → catálogo: **Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur)**
-- “Excalibur (Crônicas de Artur, vol. 3)” → catálogo: **Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur)**
-- “O Inimigo de Deus (Crônicas de Artur, vol. 2)” → catálogo: **Crônicas de Artur, vols. 2 e 3 (O Inimigo de Deus · Excalibur)**
 - “A Canção da Espada (Crônicas Saxônicas, vol. 4)” → catálogo: **Crônicas Saxônicas (começa em O Último Reino)**
 - “A Espada dos Reis (Crônicas Saxônicas, vol. 12)” → catálogo: **Crônicas Saxônicas (começa em O Último Reino)**
 - “A Guerra do Lobo (Crônicas Saxônicas, vol. 11)” → catálogo: **Crônicas Saxônicas (começa em O Último Reino)**
@@ -268,11 +267,13 @@ O arquivo tem um título; a linha do catálogo, outro. Confira se é mesmo o mes
 - “O Último Reino (Crônicas Saxônicas, vol. 1)” → catálogo: **Crônicas Saxônicas (começa em O Último Reino)**
 - “Os Senhores do Norte (Crônicas Saxônicas, vol. 3)” → catálogo: **Crônicas Saxônicas (começa em O Último Reino)**
 - “Terra em Chamas (Crônicas Saxônicas, vol. 5)” → catálogo: **Crônicas Saxônicas (começa em O Último Reino)**
+- “Excalibur (Crônicas de Artur, vol. 3)” → catálogo: **Excalibur (Crônicas de Artur, vol. 3)**
 - “Trilogia Kingsbridge (box)” → catálogo: **Mundo sem Fim**
 - “Memórias do Subsolo” → catálogo: **Notas do Subsolo (Memórias do Subsolo)**
 - “Biblioteca Lovecraft, vol. 1: O Chamado de Cthulhu e Outras Histórias” → catálogo: **O Chamado de Cthulhu**
 - “El Perfil Emocional de tu Cerebro” → catálogo: **O Estilo Emocional do Cérebro**
 - “O Feiticeiro e a Sombra (Ciclo Terramar, vol. 1)” → catálogo: **O Feiticeiro de Terramar (Ciclo Terramar, vol. 1)**
+- “O Inimigo de Deus (Crônicas de Artur, vol. 2)” → catálogo: **O Inimigo de Deus (Crônicas de Artur, vol. 2)**
 - “O Lobo das Planícies (série Gêngis Khan, vol. 1)” → catálogo: **O Lobo das Planícies (série Gêngis Khan)**
 - “Os Ossos das Colinas (série Gêngis Khan, vol. 3)” → catálogo: **O Lobo das Planícies (série Gêngis Khan)**
 - “Os Senhores do Arco (série Gêngis Khan, vol. 2)” → catálogo: **O Lobo das Planícies (série Gêngis Khan)**
@@ -536,11 +537,11 @@ Entraram nesta execução ou numa anterior, com título e autor deduzidos do nom
 - `Terror & Horror/Os fantasmas da Baía Looking Glass (Catriona Ward) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Os Fantasmas da Baía Looking Glass — Catriona Ward
 - `Terror & Horror/Vendemos nossas almas (Grady Hendrix) (z-library.sk, 1lib.sk, z-lib.sk).epub` → Vendemos Nossas Almas — Grady Hendrix
 
-## Arquivos ausentes
+## Arquivos ausentes, faltantes e duplicados
 
-Estão no inventário, mas não aparecem mais na listagem da pasta. Se o arquivo foi apagado de propósito, apague a linha.
+Estão no inventário, mas sem arquivo conferido: sumiram da listagem (`ausente`), foram conferidos fora dela e não estavam lá (`faltante`) ou já têm outra linha classificada (`duplicada`). A linha fica e sai do catálogo; se o arquivo voltar à listagem da pasta, `ausente`/`faltante` saem sozinhos.
 
-- `Fantasia/Conan, O Cimério - Edição Definitiva (volume 1 de 4) (Robert E. Howard) (Z-Library).pdf` — Conan, o Cimério: Edição Definitiva, vol. 1
+- `Fantasia/Conan, O Cimério - Edição Definitiva (volume 1 de 4) (Robert E. Howard) (Z-Library).pdf` — Conan, o Cimério: Edição Definitiva, vol. 1 · `ausente`
 
 ## Itens que não são livros
 
